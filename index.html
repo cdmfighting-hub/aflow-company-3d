@@ -1951,7 +1951,7 @@ const NPC_SCRIPTS = {
       { t: '4층 AI 비주얼 스튜디오 & 2026 전략 랩에 잘 오셨어요! 저는 AI 매니저 "에이아이(A-I)"예요.' },
       { t: '"기술은 도구일 뿐, 결과는 전문가가 만듭니다." — 에이플로우는 AI 비주얼 엔진으로 제작 비용은 낮추고 브랜드 가치는 높여요.' },
       {
-        t: '가운데 3PL 스마트 물류 컨베이어에서 E키를 누르면 자동 출고 속도를 비교해 보실 수도 있어요!',
+        t: '왼쪽 벽의 AI 비주얼 엔진(PDF p.16)과 오른쪽 벽의 2026년 500억 사업계획(PDF p.17)을 가까이서 확인해 보세요!',
         choices: [
           { label: '📈 2026년 500억 목표 전략 요약', next: 'plan' },
           { label: '✉️ 옥상 협업제안(R)으로 바로 이동', action: 'goto4' },
@@ -3046,7 +3046,7 @@ wall(-2.7, 2.7, CZ1 - 0.3, CZ1, PH_TOP, cabWallMat, { cast: false });
 
 const cab = new THREE.Group(); scene.add(cab); ADD_PARENT = cab;
 const cabDoorM = toon(0xD8E4F2);
-const cabDoors = [-1, 1].map(sx => add(rbox(1.26, 2.8, 0.05, 0.01), cabDoorM, [sx * 0.62, 1.4, -BD - 0.48], { occ: true }));
+const cabDoors = [-1, 1].map(sx => add(rbox(1.26, 2.8, 0.05, 0.01), cabDoorM, [sx * 0.62, 1.4, -BD - 0.48]));
 add(rbox(2.6, 0.04, 0.2, 0.01), toon(0x94A3B8), [0, 0.02, -BD - 0.5], { cast: false });
 add(rbox(4.8, 0.8, 0.05, 0.01), cabWallMat, [0, 3.18, -BD - 0.58], { cast: false });
 [-1, 1].forEach(sx => add(rbox(1.2, 2.8, 0.05, 0.01), cabWallMat, [sx * 1.82, 1.4, -BD - 0.58], { cast: false }));
@@ -3156,7 +3156,7 @@ FY.forEach((y0, f) => {
   const btn = add(new THREE.CircleGeometry(0.085, 24), new THREE.MeshBasicMaterial({ color: 0x93C5FD }), [1.9, y0 + 1.38, -BD + 0.075], { cast: false });
   add(rbox(1.1, 0.5, 0.06, 0.06), blueTrimMat, [0, y0 + 3.4, -BD + 0.04], { cast: false });
   add(new THREE.PlaneGeometry(0.98, 0.4), ledM, [0, y0 + 3.4, -BD + 0.075], { cast: false });
-  const doors = [-1, 1].map(sx => add(rbox(1.24, 2.8, 0.08, 0.02), cabDoorM, [sx * 0.62, y0 + 1.4, -BD - 0.2], { occ: true }));
+  const doors = [-1, 1].map(sx => add(rbox(1.24, 2.8, 0.08, 0.02), cabDoorM, [sx * 0.62, y0 + 1.4, -BD - 0.2]));
   const col = solid(0, -BD - 0.2, 2.5, 0.3);
   halls[f] = { btn, doors, col };
 });
@@ -3426,60 +3426,37 @@ aiBubble.scale.set(0.72, 0.72, 1);
 scene.add(aiBubble);
 clickTargets.push({ mesh: aiBot.body, floor: 3, onClick: () => openDialog(NPC_AIBOT) });
 
-// Bright Friendly Smart 3PL Conveyor Simulation
-const lab = { auto: true, boxes: [], shipped: 0, spawnT: 0 };
+// Center Creative Strategy Table & AI Visual Studio Lounge (Cozy bright startup workspace)
 {
-  const z0 = -5.8, len = 7.6;
-  add(rbox(len, 0.16, 1.15, 0.06), toon(0xFFFFFF), [0, Y4 + 0.82, z0], { occ: true });
-  add(rbox(len - 0.14, 0.04, 0.92, 0.02), toon(0x7DA7D9), [0, Y4 + 0.92, z0], { cast: false });
-  [-3.0, 0, 3.0].forEach(x => {
-    [-0.44, 0.44].forEach(dz => add(new THREE.CylinderGeometry(0.05, 0.05, 0.82, 8), toon(PAL.oak), [x, Y4 + 0.41, z0 + dz]));
+  const cx = 0, cz = -5.9;
+  add(rbox(5.4, 0.03, 3.6, 0.02), toon(PAL.bluePale), [cx, Y4 + 0.024, cz], { cast: false });
+  // Warm oak studio conference table
+  add(rbox(3.8, 0.09, 1.5, 0.06), toon(PAL.oakLight), [cx, Y4 + 0.78, cz]);
+  [[-1.65, -0.55], [1.65, -0.55], [-1.65, 0.55], [1.65, 0.55]].forEach(([lx, lz]) => {
+    add(new THREE.CylinderGeometry(0.04, 0.04, 0.76, 10), toon(0xFFFFFF), [cx + lx, Y4 + 0.38, cz + lz]);
   });
-  // Bright Cobalt AI Scanner Gate
-  [-0.65, 0.65].forEach(dz => add(rbox(0.24, 1.5, 0.14, 0.06), softBlueMat, [0.2, Y4 + 1.55, z0 + dz]));
-  add(rbox(0.32, 0.24, 1.48, 0.08), blueTrimMat, [0.2, Y4 + 2.34, z0]);
-  add(rbox(0.08, 0.05, 1.24, 0.02), glow(0x7FF5DF), [0.2, Y4 + 2.21, z0], { cast: false });
-  add(rbox(1.05, 0.84, 1.38, 0.1), toon(PAL.mint), [len / 2 + 0.56, Y4 + 0.42, z0]);
-  solid(0.2, z0, len + 1.5, 1.5);
+  // Dual creative iMac displays + color swatch board + coffee cups on table
+  [-0.9, 0.9].forEach((ox, idx) => {
+    add(rbox(0.86, 0.56, 0.04, 0.03), toon(idx === 0 ? PAL.blueSoft : PAL.mint), [cx + ox, Y4 + 1.24, cz]);
+    add(new THREE.PlaneGeometry(0.78, 0.44), glow(0xF8FCFF), [cx + ox, Y4 + 1.28, cz + 0.025], { cast: false });
+    add(new THREE.PlaneGeometry(0.78, 0.44), glow(0xF8FCFF), [cx + ox, Y4 + 1.28, cz - 0.025], { cast: false }).rotation.y = Math.PI;
+    add(rbox(0.22, 0.28, 0.04, 0.01), toon(0xE2E8F0), [cx + ox, Y4 + 0.95, cz]);
+  });
+  add(new THREE.CylinderGeometry(0.055, 0.045, 0.12, 12), toon(PAL.mustard), [cx - 1.55, Y4 + 0.88, cz + 0.36]);
+  add(new THREE.CylinderGeometry(0.055, 0.045, 0.12, 12), toon(PAL.coral), [cx + 1.55, Y4 + 0.88, cz - 0.36]);
+  // Modern startup chairs around the strategy table
+  [-1.0, 1.0].forEach(ox => {
+    [-1.12, 1.12].forEach(oz => {
+      const ch = new THREE.Group(); ch.position.set(cx + ox, Y4, cz + oz); ch.rotation.y = oz > 0 ? Math.PI : 0; scene.add(ch);
+      add(rbox(0.5, 0.09, 0.48, 0.06), toon(0xFFFFFF), [0, 0.46, 0], { parent: ch });
+      add(rbox(0.5, 0.48, 0.08, 0.06), toon(oz > 0 ? PAL.blueSoft : PAL.mustard), [0, 0.74, -0.21], { parent: ch });
+      add(new THREE.CylinderGeometry(0.03, 0.03, 0.44, 8), toon(PAL.oak), [0, 0.22, 0], { parent: ch });
+    });
+  });
+  solid(cx, cz, 4.1, 2.4);
 }
-
 const labHud = document.getElementById('labHud');
-function updateLabHud() {
-  labHud.innerHTML = `<b class="${lab.auto ? 'on' : 'off'}">${lab.auto ? 'AFLOW 스마트 3PL 가동 중' : '일반 수동 물류 비교 중'}</b><span class="sep"></span><span>출고 처리: <strong>${lab.shipped}건</strong></span><span class="sep"></span><span class="k"><kbd>E</kbd>모드 전환</span>`;
-}
-function toggleLabAuto() {
-  lab.auto = !lab.auto;
-  updateLabHud();
-  playChime(lab.auto ? 740 : 440, 0.15);
-  toast(lab.auto ? 'AFLOW 스마트 3PL 가동! (고속 WMS 스캔 · 당일 출고)' : '일반 수동 물류 속도와 비교 중입니다.');
-}
-function updateLab(dt) {
-  if (playerFloor !== 3) { labHud.classList.remove('show'); return; }
-  labHud.classList.add('show');
-  lab.spawnT -= dt;
-  const interval = lab.auto ? 1.15 : 2.9;
-  if (lab.spawnT <= 0 && lab.boxes.length < 7) {
-    lab.spawnT = interval;
-    const isCold = Math.random() > 0.5;
-    const b = new THREE.Mesh(rbox(0.45, 0.35, 0.45, 0.05), toon(isCold ? 0x7DD3FC : 0xE6BD8E));
-    b.position.set(-3.5, Y4 + 1.12, -5.8);
-    b.userData = { x: -3.5, isCold };
-    floorGroups[3].add(b);
-    lab.boxes.push(b);
-  }
-  const spd = lab.auto ? 2.4 : 0.72;
-  for (let i = lab.boxes.length - 1; i >= 0; i--) {
-    const b = lab.boxes[i];
-    b.userData.x += spd * dt;
-    b.position.x = b.userData.x;
-    if (b.userData.x > 3.75) {
-      floorGroups[3].remove(b);
-      lab.boxes.splice(i, 1);
-      lab.shipped++;
-      updateLabHud();
-    }
-  }
-}
+if (labHud) labHud.classList.remove('show');
 
 // Left Wall: AI Visual Engine (PDF p.16)
 addExhibit({
@@ -4058,11 +4035,15 @@ function jumpToFloor(f) {
 floorNavBtns.forEach(btn => btn.addEventListener('click', () => { initAudio(); jumpToFloor(+btn.dataset.floor); }));
 panelBtns.forEach(btn => btn.addEventListener('click', () => goFloor(+btn.dataset.f)));
 
+function resetJoy() {
+  jid = null; jv.x = 0; jv.y = 0;
+  if (knobEl) knobEl.style.transform = '';
+}
 function showPanel(v) {
   panelShown = v;
   panelEl.style.display = v ? 'block' : 'none';
   document.body.classList.toggle('panelopen', v);
-  if (v) updateFloorUI(curFloor);
+  if (v) { resetJoy(); updateFloorUI(curFloor); }
 }
 
 const sleep = ms => new Promise(r => setTimeout(r, ms));
@@ -4076,17 +4057,26 @@ function rideTo(to) {
 async function goFloor(i) {
   if (riding) return;
   if (i === curFloor) { toast(`현재 ${FLOORS_INFO[i].k}입니다.`); showPanel(false); panelReq = false; return; }
-  riding = true; panelReq = false; showPanel(false);
+  riding = true; panelReq = false; showPanel(false); resetJoy();
+  for (const k in keys) keys[k] = false;
+  // Keep avatar safely centered inside cabin during ride
+  player.position.x = Math.max(-1.8, Math.min(1.8, player.position.x));
+  player.position.z = Math.max(-BD - 3.8, Math.min(-BD - 1.15, player.position.z));
   litFloor = i; btnTex.redraw();
   elTarget = 0; await sleep(750);
   arrow = i > curFloor ? '▲' : '▼';
   await rideTo(i);
   arrow = ''; curFloor = i; playerFloor = i;
+  cab.position.y = FY[i] - FY[0];
+  player.position.y = FY[i];
   dispTex.redraw(); updateFloorUI(i); moveLightsTo(i);
   litFloor = -1; btnTex.redraw();
+  // Face out toward the new floor & reset camera cleanly so 3rd-person avatar stays clearly visible
+  heading = 0; camYaw = Math.PI; camPitch = 0.24;
   playDing();
   elTarget = 1; await sleep(650);
   riding = false;
+  resetJoy();
   toast(`${FLOORS_INFO[i].k} ${FLOORS_INFO[i].n}에 도착했습니다.`);
 }
 
@@ -4329,7 +4319,7 @@ function update(dt, t) {
   if (keys.f) fwd += 1; if (keys.b) fwd -= 1;
   if (keys.r) strafe += 1; if (keys.l) strafe -= 1;
   if (jid !== null) { fwd += -jv.y; strafe += jv.x; }
-  if (dlgOpen || viewerOpen || recMode || paused || document.getElementById('start')) { fwd = 0; strafe = 0; }
+  if (dlgOpen || viewerOpen || recMode || paused || riding || document.getElementById('start')) { fwd = 0; strafe = 0; }
   if (sitting && Math.hypot(fwd, strafe) > 0.25) standUp();
   if (sitting) { fwd = 0; strafe = 0; }
 
@@ -4416,7 +4406,6 @@ function update(dt, t) {
     aiBubble.position.set(aiBot.root.position.x, Y4 + 2.18 + Math.sin(t * 3) * 0.06, aiBot.root.position.z);
   }
 
-  updateLab(dt);
   updateRoof(dt);
 
   // Automatic Glass Entrance Doors
@@ -4459,7 +4448,7 @@ function update(dt, t) {
     if (k >= 1) { const r = rideAnim.res; rideAnim = null; r(); }
   }
   if (!sitting) {
-    const inCab = p.z < -BD - 0.35;
+    const inCab = riding || p.z < -BD - 0.35;
     p.y = inCab ? cab.position.y : FY[playerFloor];
   }
 
@@ -4478,7 +4467,6 @@ function update(dt, t) {
   const nearSofa = onLobby && Math.hypot(p.x - SOFA_SEAT.spot.x, p.z - SOFA_SEAT.spot.z) < 1.6;
   const nearCam = playerFloor === 2 && Math.hypot(p.x - CAM_SPOT.x, p.z - CAM_SPOT.z) < 1.65;
   const nearScope = playerFloor === 4 && Math.hypot(p.x - SCOPE_SPOT.x, p.z - SCOPE_SPOT.z) < 1.5;
-  const nearConveyor = playerFloor === 3 && Math.abs(p.x) < 4.4 && Math.abs(p.z + 5.8) < 1.85;
   let nearRoofSeat = null;
   if (playerFloor === 4 && !sitting) {
     let bd = 1.1;
@@ -4491,7 +4479,6 @@ function update(dt, t) {
   else if (nearCam) currentAction = { label: '라이브 스튜디오 카메라 보기', fn: enterRec };
   else if (nearScope) currentAction = { label: '옥상 망원경 보기', fn: enterScope };
   else if (ex) currentAction = { label: `${ex.title} 자세히 보기`, fn: () => openViewer(ex) };
-  else if (nearConveyor) currentAction = { label: lab.auto ? '일반 수동 물류 속도와 비교하기' : 'AFLOW 스마트 3PL 다시 켜기', fn: toggleLabAuto };
   else if (sitting) currentAction = { label: '일어나기', fn: standUp };
   else if (nearConcierge) currentAction = { label: '안내 매니저 FLOW에게 말 걸기', fn: () => openDialog(NPC_CONCIERGE) };
   else if (nearAiBot) currentAction = { label: 'AI 매니저 A-I에게 말 걸기', fn: () => openDialog(NPC_AIBOT) };
@@ -4558,10 +4545,17 @@ function update(dt, t) {
     if (dist > 0.01) {
       dir.normalize();
       ray.set(head.clone(), dir); ray.far = dist;
-      const hit = ray.intersectObjects(occluders, false)[0];
+      const visOcc = occluders.filter(o => {
+        let cur = o;
+        while (cur) { if (!cur.visible) return false; cur = cur.parent; }
+        return true;
+      });
+      const hit = ray.intersectObjects(visOcc, false)[0];
       if (hit) {
-        want = head.clone().addScaledVector(dir, Math.max(0.35, hit.distance - 0.25));
-        if (hit.distance < 1.35) fpView();
+        const pullDist = Math.max(0.75, hit.distance - 0.25);
+        want = head.clone().addScaledVector(dir, pullDist);
+        // Only hide avatar if camera is forced virtually inside the avatar's head (< 0.55m)
+        if (hit.distance < 0.55) av.root.visible = false;
       }
     }
   }
@@ -4599,7 +4593,6 @@ document.fonts?.ready.then(() => {
   [totemTex, roofSignTex, deskTex, dirTex, dispTex, btnTex].forEach(tx => tx.redraw());
 });
 updateFloorUI(0);
-updateLabHud();
 loop();
 
 addEventListener('resize', () => {
