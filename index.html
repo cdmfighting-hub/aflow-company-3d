@@ -11,7 +11,7 @@
   <meta property="og:site_name" content="AFLOW COMPANY">
   <meta property="og:title" content="AFLOW COMPANY · E-커머스 파트너십 3D 회사소개서">
   <meta property="og:description" content="2025년 160억 달성 · 연 300% 성장 · 2026년 500억 목표. 에이플로우컴퍼니 3D 사옥에서 핵심역량, 공식 파트너사, 성공사례, AI 비주얼 엔진을 직접 둘러보세요.">
-  <meta property="og:image" content="./assets/case-award-trophy.jpg">
+  <meta property="og:image" content="./assets/pdf/slide_01.jpg">
   <meta property="og:locale" content="ko_KR">
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
   <style>
@@ -431,9 +431,9 @@ canvas {
   align-items: center;
   justify-content: center;
   padding: 16px;
-  background: radial-gradient(circle at 20% 20%, rgba(22, 68, 160, 0.38), rgba(11, 21, 40, 0.72));
-  backdrop-filter: blur(8px);
-  -webkit-backdrop-filter: blur(8px);
+  background: radial-gradient(circle at 20% 20%, rgba(147, 197, 253, 0.36), rgba(22, 68, 160, 0.32));
+  backdrop-filter: blur(5px);
+  -webkit-backdrop-filter: blur(5px);
 }
 
 #start .card {
@@ -706,11 +706,11 @@ canvas {
 
 #dlg .bubble {
   position: relative;
-  padding: 28px 28px 24px;
-  border-radius: 28px;
-  background: rgba(11, 21, 40, 0.94);
-  border: 1.5px solid rgba(56, 189, 248, 0.35);
-  box-shadow: 0 14px 40px rgba(6, 14, 34, 0.38);
+  padding: 28px 30px 24px;
+  border-radius: 36px;
+  background: #FFFCF6;
+  border: 2px solid #DBEAFE;
+  box-shadow: 0 12px 34px rgba(22, 68, 160, 0.18);
   min-height: 76px;
   cursor: pointer;
 }
@@ -730,10 +730,10 @@ canvas {
 }
 
 #dlg .text {
-  font-size: 16px;
+  font-size: 16.5px;
   line-height: 1.65;
-  font-weight: 500;
-  color: #F1F5F9;
+  font-weight: 600;
+  color: #1E293B;
   white-space: pre-wrap;
   word-break: keep-all;
 }
@@ -835,9 +835,11 @@ canvas {
   border-radius: 16px;
   display: block;
   margin-bottom: 14px;
-  max-height: 310px;
-  object-fit: cover;
-  box-shadow: 0 6px 20px rgba(11, 21, 40, 0.12);
+  max-height: 360px;
+  object-fit: contain;
+  background: #FFFFFF;
+  border: 1px solid #E2EAF6;
+  box-shadow: 0 6px 20px rgba(11, 21, 40, 0.08);
 }
 
 .vcard {
@@ -1590,7 +1592,7 @@ body.viewopen #joy { display: none !important; }
         <span><b>저사양 모드</b> 모바일·구형 노트북에서 그림자/거울 생략</span>
       </label>
       <p class="tip">
-        🤖 1층 로비의 AI 컨시어지 <b>플로우(FLOW)</b>에게 말을 걸거나, 상단 <b>1F~R 층 버튼</b>을 눌러<br>
+        🐻 1층 웰컴 로비의 정장 곰돌이 매니저 <b>플로우(FLOW)</b>에게 말을 걸거나, 상단 <b>1F~R 층 버튼</b>을 눌러<br>
         파트너사(2F) · 성공사례(3F) · AI·2026 계획(4F) · 협업제안(R)으로 바로 이동할 수 있어요.
       </p>
     </div>
@@ -1674,7 +1676,7 @@ import * as THREE from 'three';
 import { RoundedBoxGeometry } from 'three/addons/geometries/RoundedBoxGeometry.js';
 import { Reflector } from 'three/addons/objects/Reflector.js';
 
-// AFLOW COMPANY PDF-Centered Corporate Data & Interactive Fast-View Content
+// AFLOW COMPANY — 100% PDF-Based Corporate Data (에이플로우컴퍼니 회사소개서_2606.pdf p.1~p.18)
 
 const COMPANY = {
   name: '주식회사 에이플로우컴퍼니',
@@ -1682,122 +1684,83 @@ const COMPANY = {
   tagline: 'E-커머스 파트너십 제안',
   heroDesc: '에이플로우컴퍼니는 푸드, 패션, 리빙, 가전 등 폭넓은 카테고리를 기반으로 성장하는 이커머스 전문 기업입니다.',
   visionTitle: '결과로 증명하는 성장 파트너',
-  visionSub: '우리는 단순 대행사가 아닌, 귀사의 "온라인 사업부"가 되어 압도적인 성과를 보장합니다.',
+  visionSub: '연 300% 성장을 만든 "결과"가 있습니다. 우리는 단순 대행사가 아닌, 귀사의 "온라인 사업부"가 되어 압도적인 성과를 보장합니다.',
   ceo: '이기룡',
   founded: '2018.08.22',
   business: 'E-커머스 영업 / 유통',
   address: '서울특별시 성동구 연무장5가길 7 현대테라스타워 301호',
-  logisticsCenter: '직영 3PL 및 냉장/냉동 물류 시스템 (안성 · 용인 2,000평+)',
+  logisticsNote: '3PL 및 냉장/냉동 물류 시스템 (WMS 창고 관리 · 재고 관리 · 배송 경로 최적화)',
   growth: [
-    { year: '2023년', label: '25억', val: 25, pct: 22, type: 'base' },
-    { year: '2024년', label: '50억', val: 50, pct: 38, type: 'base' },
-    { year: '2025년', label: '160억', val: 160, pct: 74, type: 'hi' },
-    { year: '2026 목표', label: '500억', val: 500, pct: 100, type: 'goal' },
+    { year: '2023년', label: '25억', pct: 22, type: 'base' },
+    { year: '2024년', label: '50억', pct: 40, type: 'base' },
+    { year: '2025년', label: '160억', pct: 76, type: 'hi' },
+    { year: '2026 목표', label: '500억', pct: 100, type: 'goal' },
   ]
 };
 
 const FLOORS_INFO = [
-  { k: '1F', n: '로비 · 회사소개', short: '로비', col: '#1644A0', badge: '#DBEAFE', icon: 'A' },
-  { k: '2F', n: '핵심역량 · 파트너사', short: '파트너', col: '#0078C8', badge: '#E0F2FE', icon: 'P' },
-  { k: '3F', n: '성공사례 · 어워즈', short: '성공사례', col: '#0F2D6B', badge: '#E2E8F0', icon: '★' },
-  { k: '4F', n: 'AI 엔진 · 2026 계획', short: 'AI·계획', col: '#0284C7', badge: '#E0F2FE', icon: 'AI' },
-  { k: 'R',  n: '스카이 라운지 · 협업제안', short: '협업제안', col: '#1E40AF', badge: '#DBEAFE', icon: '✉' },
+  { k: '1F', n: '웰컴 로비 · 회사소개', short: '로비', col: '#1644A0', badge: '#DBEAFE', icon: 'A' },
+  { k: '2F', n: '핵심역량 · 파트너사', short: '파트너', col: '#2563EB', badge: '#E0F2FE', icon: 'P' },
+  { k: '3F', n: '성공사례 · 어워즈', short: '성공사례', col: '#0284C7', badge: '#E0F2FE', icon: '★' },
+  { k: '4F', n: 'AI 엔진 · 2026 계획', short: 'AI·계획', col: '#0EA5E9', badge: '#E0F2FE', icon: 'AI' },
+  { k: 'R',  n: '스카이 가든 · 협업제안', short: '협업제안', col: '#1D4ED8', badge: '#DBEAFE', icon: '✉' },
 ];
+
+const PDF_SLIDES = {
+  cover:      'assets/pdf/slide_01.jpg',
+  index:      'assets/pdf/slide_02.jpg',
+  org:        'assets/pdf/slide_03.jpg',
+  vision:     'assets/pdf/slide_04.jpg',
+  expansion:  'assets/pdf/slide_05.jpg',
+  edge:       'assets/pdf/slide_06.jpg',
+  official:   'assets/pdf/slide_07.jpg',
+  fashion:    'assets/pdf/slide_08.jpg',
+  food:       'assets/pdf/slide_09.jpg',
+  case1:      'assets/pdf/slide_10.jpg',
+  case2:      'assets/pdf/slide_11.jpg',
+  case3:      'assets/pdf/slide_12.jpg',
+  case4:      'assets/pdf/slide_13.jpg',
+  award:      'assets/pdf/slide_14.jpg',
+  howCore:    'assets/pdf/slide_15.jpg',
+  howAI:      'assets/pdf/slide_16.jpg',
+  plan2026:   'assets/pdf/slide_17.jpg',
+  contact:    'assets/pdf/slide_18.jpg',
+};
 
 const ORG_CHART = {
   ceo: 'CEO (대표이사 이기룡)',
-  sides: ['기획실', '경영지원팀', '물류 (3PL)'],
+  sides: ['기획실', '경영지원팀', '물류'],
   division: '온라인사업본부',
   teams: [
-    { name: '신규영업사업부', sub: '브랜드 소싱 · 제휴 확대' },
-    { name: '영업팀', sub: '영업1파트 · 영업2파트 (30+ 채널 운영)' },
-    { name: '디자인파트', sub: '상세페이지 · AI 비주얼 콘텐츠' },
-    { name: 'CS파트', sub: '전담 고객 케어 · VOC 개선' },
+    { name: '신규영업사업부', sub: '신규 브랜드 파트너십 발굴 및 제휴' },
+    { name: '영업팀 (영업1파트 · 영업2파트)', sub: '30여 개 제휴 플랫폼 채널 영업·운영' },
+    { name: '디자인파트', sub: '상세페이지 · AI 비주얼 콘텐츠 제작' },
+    { name: 'CS파트', sub: '고객 문의·반품/교환 전담 및 VOC 개선' },
   ]
 };
 
 const CORE_EDGES = [
   {
-    id: 'edge_plan',
-    num: '01',
-    title: '상품기획 (Product Planning)',
-    sub: 'EDGE 01 · 데이터 기반 기획',
-    img: 'assets/step1-img1.jpg',
-    photos: [
-      { img: 'assets/step1-img1.jpg', cap: '전문 MD 현장 샘플 검수 & 실무 기획' },
-      { img: 'assets/step1-img2.jpg', cap: '소재 스와치 & 트렌드 컬러 분석' },
-      { img: 'assets/step1-img3.jpg', cap: '결제 데이터 기반 SKU 라인업 설계' },
-    ],
-    bullets: [
-      '시장 트렌드와 고객 데이터 분석',
-      '브랜드 맞춤형 상품 아이디어 발굴',
-      '매출 성장 달성을 위한 SKU 및 가격 전략 수립'
-    ],
-    tags: ['시장 트렌드 분석', '신규 상품 발굴', '매출 성장 전략']
-  },
-  {
-    id: 'edge_mkt',
-    num: '02',
-    title: '마케팅 (SEO · SNS · 라이브)',
-    sub: 'EDGE 02 · 퍼포먼스 & 라이브커머스',
-    img: 'assets/step2-img1.jpg',
-    photos: [
-      { img: 'assets/step2-img1.jpg', cap: '카카오쇼핑 LIVE · 11번가 다채널 라이브 방송' },
-      { img: 'assets/step2-img2.jpg', cap: '실시간 동시접속 & 전환 퍼널 관제' },
-      { img: 'assets/step2-img3.jpg', cap: '인스타그램 · 블로그 · 숏폼 디지털 마케팅' },
-    ],
-    bullets: [
-      '데이터 기반의 30여 개 제휴 채널 전략 수립',
-      '전문 마케터를 통한 SEO, SNS, 카카오쇼핑 LIVE 실행',
-      '브랜드 충성도를 높여 재구매 및 완판 파이프라인 구축'
-    ],
-    tags: ['SEO 최적화', 'SNS 바이럴', '카카오쇼핑 LIVE', '30+ 제휴 플랫폼']
-  },
-  {
-    id: 'edge_3pl',
-    num: '03',
-    title: '물류 (3PL · 콜드체인)',
-    sub: 'EDGE 03 · 직영 풀필먼트 시스템',
-    img: 'assets/step3-img1.jpg',
-    photos: [
-      { img: 'assets/step3-img1.jpg', cap: '직영 메가 랙 & WMS 실시간 재고 보관' },
-      { img: 'assets/step3-img2.jpg', cap: '자동 롤러 라인 패키징 & 바코드 출고' },
-      { img: 'assets/step3-img3.jpg', cap: '냉장/냉동 콜드체인 & 당일 출고 연계' },
-    ],
-    bullets: [
-      '체계적인 창고 관리(WMS) 및 실시간 재고 관리',
-      '패션 상온 및 신선식품 냉장/냉동 물류 시스템 완비',
-      '배송 경로 최적화 및 상품 관리를 통한 운영 효율성 극대화'
-    ],
-    tags: ['WMS 재고관리', '냉장/냉동 3PL', '배송 경로 최적화']
-  },
-  {
-    id: 'edge_cs',
-    num: '04',
-    title: '고객서비스 (CS)',
-    sub: 'EDGE 04 · 전담 브랜드 케어',
-    img: 'assets/step4-img1.jpg',
-    photos: [
-      { img: 'assets/step4-img1.jpg', cap: '본사급 1:1 전담 고객 케어 매니저' },
-      { img: 'assets/step4-img2.jpg', cap: '고객 VOC 분석 및 서비스 품질 개선 회의' },
-      { img: 'assets/step4-img3.jpg', cap: '다채널 실시간 문의 · 반품/교환 신속 처리' },
-    ],
-    bullets: [
-      '고객 문의, 불만 접수, 반품/교환 요청 전담 처리',
-      '다양한 이커머스 채널을 통합한 신속한 문제 해결',
-      '고객 피드백(VOC)을 수집하여 상품 및 서비스 지속 개선'
-    ],
-    tags: ['반품/교환 전담', '다채널 신속응대', 'VOC 피드백 개선']
+    id: 'edge_all',
+    title: '우리는 단순 판매 대행사가 아닙니다',
+    sub: 'EDGE · 4대 핵심역량 (PDF p.6)',
+    slide: PDF_SLIDES.edge,
+    pillars: [
+      { name: '상품기획 (PRODUCT PLANNING)', bullets: ['시장 트렌드와 고객 데이터 분석', '상품 아이디어 발굴', '매출 성장 달성을 위한 전략 수립'] },
+      { name: '마케팅 (SEO / 라이브)', bullets: ['데이터 기반의 채널 전략 수립', '웹사이트나 앱으로 잠재 고객 유입', '브랜드 충성도를 높여 재구매 촉진'] },
+      { name: '물류 (3PL)', bullets: ['창고 관리(WMS), 재고 관리', '배송 경로 최적화, 상품 관리', '운영 효율성 극대화'] },
+      { name: '고객서비스 (CS)', bullets: ['고객 문의, 불만 접수, 반품/교환 요청 전담', '다양한 채널을 통한 문제해결', '고객 피드백을 수집하여 서비스 개선'] },
+    ]
   }
 ];
 
 const OFFICIAL_PARTNERS = [
-  { name: 'E-LAND (이랜드)', period: '2018.09 ~ 현재', contract: '이랜드 패션사업부 사입벤더 계약', brands: '슈펜, 뉴발란스키즈, 미쏘, 에블린, 스파오, 로엠' },
-  { name: '동광인터내셔널', period: '2023.12 ~ 현재', contract: '동광인터내셔널 여성브랜드 온라인위탁 벤더 계약', brands: 'SOUP, VISIT IN NEWYORK' },
-  { name: '(주)꼬망스 본사', period: '2026.02 ~ 현재', contract: '공식 온라인위탁 벤더 계약', brands: '페리미츠, 레노마키즈, 꼬망스, 알텐유 등' },
-  { name: 'JC FAMILY', period: '2026.03 ~ 현재', contract: '에고이스트 공식 온라인위탁 벤더 계약', brands: 'EGOIST' },
-  { name: '농협안심축산', period: '2026.04 ~ 현재', contract: '농협안심축산 공식 온라인위탁 벤더 계약', brands: '농협안심한우, 농협안심한돈, 농협안심닭, 농협안심오리' },
-  { name: 'ROOM.9 (룸나인)', period: '2026.04 ~ 현재', contract: "'룸나인(ROOM9)' 브랜드 전용사용권 계약체결 및 운영 총괄", brands: 'ROOM.9' },
+  { name: 'E-LAND (이랜드)', period: '2018.09~현재', contract: '이랜드 패션사업부 사입벤더 계약', brands: 'SHOOPEN, new balance Kids, MIXXO, EBLIN, SPAO, ROEM' },
+  { name: '동광인터내셔널', period: '2023.12~현재', contract: '동광인터내셔널 여성브랜드 온라인위탁 벤더 계약', brands: 'SOUP, VISIT IN NEWYORK' },
+  { name: '(주)꼬망스 본사', period: '2026.02~현재', contract: '공식 온라인위탁 벤더 계약', brands: 'Perimitz, emor, R.ROBOT, renoma KIDS' },
+  { name: 'JC FAMILY', period: '2026.03~현재', contract: '에고이스트 공식 온라인위탁 벤더 계약', brands: 'EGOIST' },
+  { name: '농협안심축산', period: '2026.04~현재', contract: '농협안심축산 공식 온라인위탁 벤더 계약', brands: '농협안심한우, 농협안심한돈, 농협안심닭, 농협안심오리' },
+  { name: 'ROOM.9 (룸나인)', period: '2026.04~현재', contract: "'룸나인(ROOM9)' 브랜드 전용사용권 계약체결 및 운영 총괄", brands: 'ROOM.9' },
 ];
 
 const PARTNER_CATEGORIES = {
@@ -1813,125 +1776,81 @@ const PARTNER_CATEGORIES = {
     '투다리', '남가네 설악추어탕', '남씨보은', '하늘돼지'
   ],
   platforms: [
-    '11번가', 'G마켓', '옥션', 'GS SHOP', 'CJ ONSTYLE', '카카오 톡딜',
-    '카카오쇼핑 LIVE', '롯데온(LOTTE ON)', '네이버 스마트스토어', '하프클럽 외 30여 개 제휴 채널'
+    '11번가', 'GS SHOP', 'CJ ONSTYLE', '톡딜', 'LOTTE ON', '네이버 스마트스토어',
+    'Gmarket', 'halfclub', 'AUCTION.', '카카오쇼핑 LIVE'
   ]
 };
 
-// Polarity map for brand_01.png ~ brand_36.png on dark chip background
-const BRAND_LOGOS = [
-  [1,0],[2,1],[3,0],[4,1],[5,0],[6,0],[7,1],[8,0],[9,1],[10,1],[11,1],[12,0],
-  [13,0],[14,0],[15,1],[16,1],[17,0],[18,1],[19,1],[20,1],[21,1],[22,1],[23,1],[24,1],
-  [25,0],[26,1],[27,1],[28,0],[29,1],[30,0],[31,0],[32,1],[33,0],[34,0],[35,1],[36,1]
-];
-
 const CASE_STUDIES = [
   {
-    id: 'case_guess',
-    brand: 'GUESS KIDS',
-    badge: 'G마켓 브랜드데이 1위',
-    headline: '월 매출 1억 돌파 · 전월 대비 270%↑',
-    img: 'assets/hero-kids.jpg',
-    channel: 'Gmarket SUPER BRAND DAY',
+    id: 'case_kids',
+    brand: 'GUESS KIDS & NEW BALANCE KIDS',
+    badge: '키즈 1위 · 3개월 10억',
+    headline: '게스키즈 브랜드데이 월 1억(270%↑) · 뉴발란스키즈 3개월 10억 & 라이브 30만 뷰',
+    slide: PDF_SLIDES.case1,
+    channel: 'G마켓 · 11번가 · 카카오쇼핑 LIVE',
     metrics: [
-      { k: '브랜드데이 1회', v: '월 1억 돌파' },
-      { k: '성장률', v: '전월 대비 270%↑' },
-      { k: '카테고리 순위', v: '키즈 1위 (월 3회)' },
+      { k: 'GUESS KIDS', v: '월 1억 (270%↑)' },
+      { k: 'NEW BALANCE KIDS', v: '3개월 10억' },
+      { k: '라이브커머스 1회', v: '30만 뷰 · 일 2억' },
     ],
     points: [
-      'G마켓 슈퍼브랜드데이 1회 행사만으로 월 매출 1억 원 돌파',
-      '전월 대비 270% 폭발적 매출 성장 기록',
-      'G마켓 키즈 카테고리 베스트 1위 월 3회 석권'
+      'GUESS KIDS: G마켓 브랜드데이 1회 월 매출 1억 돌파(전월 대비 270%↑), 키즈 카테고리 1위(월 3회)',
+      'NEW BALANCE KIDS: 11번가 입점 3개월 만에 매출 10억 달성',
+      'NEW BALANCE KIDS: 카카오쇼핑 LIVE 1회 30만 뷰 & 일 매출 2억 달성'
     ]
   },
   {
-    id: 'case_nbkids',
-    brand: 'NEW BALANCE KIDS',
-    badge: '입점 3개월 10억 달성',
-    headline: '라이브 1회 30만 뷰 · 일 매출 2억',
-    img: 'assets/case-nb-kids.jpg',
-    channel: '11번가 · 카카오쇼핑 LIVE',
+    id: 'case_sports',
+    brand: 'NFL & LECAF (르까프)',
+    badge: '전환율 7% · 월 3억',
+    headline: 'NFL 라이브 1회 1.2억(전환율 7%, 업계 3.7배) · 르까프 오픈마켓 월 3억',
+    slide: PDF_SLIDES.case2,
+    channel: '카카오쇼핑 LIVE · 패션플러스 · 11번가 · G마켓 · 옥션',
     metrics: [
-      { k: '11번가 입점 성과', v: '3개월 10억' },
-      { k: '라이브 1회 조회', v: '30만 뷰' },
-      { k: '라이브 일 매출', v: '2억 달성' },
+      { k: 'NFL 라이브 1회', v: '1.2억 (6만 뷰)' },
+      { k: 'NFL 구매전환율', v: '7% (3.7배↑)' },
+      { k: 'LECAF 오픈마켓', v: '월 3억 · 1위' },
     ],
     points: [
-      '11번가 입점 후 단 3개월 만에 누적 매출 10억 원 달성',
-      '카카오쇼핑 LIVE 1회 방송으로 30만 뷰 및 일 매출 2억 원 기록',
-      '시즌 핵심 상품 기획과 라이브 퍼널 최적화의 결합 사례'
-    ]
-  },
-  {
-    id: 'case_nfl',
-    brand: 'NFL',
-    badge: '구매전환율 7.0% (3.7배↑)',
-    headline: '라이브 1회 1.2억 · 1회 행사 1억',
-    img: 'assets/case-livecommerce.jpg',
-    channel: '카카오쇼핑 LIVE · 11번가 · 패션플러스',
-    metrics: [
-      { k: '라이브 1회 매출', v: '1.2억 (6만 뷰)' },
-      { k: '구매전환율', v: '7.0% (업계 3.7배)' },
-      { k: '쇼핑몰별 1회 행사', v: '매출 1억 달성' },
-    ],
-    points: [
-      '라이브커머스 1회 총 매출 1.2억 원 완판 (6만 뷰)',
-      '구매전환율 7% 달성 — 의류 산업 평균(1.87%) 대비 3.7배',
-      '11번가, 패션플러스 등 주요 쇼핑몰별 1회 행사 매출 1억 원 달성'
-    ]
-  },
-  {
-    id: 'case_lecaf',
-    brand: 'LECAF (르까프)',
-    badge: '오픈마켓 월 3억 달성',
-    headline: '옥션/G마켓 채널 베스트 1위 (월 3회)',
-    img: 'assets/hero-sports.jpg',
-    channel: 'Gmarket · AUCTION',
-    metrics: [
-      { k: '오픈마켓 월 매출', v: '3억 달성' },
-      { k: '채널 베스트 순위', v: '1위 (월 3회)' },
-      { k: '운영 영역', v: '슈즈 · 의류 통합' },
-    ],
-    points: [
-      '오픈마켓 월 매출 3억 원 안정적 달성',
-      '옥션 · G마켓 채널 스포츠 카테고리 베스트 1위 월 3회 등극',
-      '가격·재고·기획전 통합 운영을 통한 브랜드 볼륨 확대'
+      'NFL: 라이브커머스 1회 총 매출 1.2억(6만 뷰), 구매전환율 7%(의류 산업 평균 1.87% 대비 3.7배)',
+      'NFL: 쇼핑몰별 1회 행사(11번가, 패션플러스 등) 매출 1억 달성',
+      'LECAF: 오픈마켓 월 매출 3억 달성, 옥션/G마켓 채널 베스트 1위(월 3회)'
     ]
   },
   {
     id: 'case_soup',
     brand: '남가네 설악추어탕',
-    badge: '누적 판매 600만 팩',
-    headline: '11번가 10분러시 7,000팩 완판',
-    img: 'assets/hero-soup.jpg',
+    badge: '누적 판매 600만팩',
+    headline: '40여 년 전통 · 11번가 10분러시 최고매출 3천만 원(7,000팩 판매)',
+    slide: PDF_SLIDES.case3,
     channel: '11번가 10분 러시 · 전국 70여 개 매장',
     metrics: [
-      { k: '누적 판매량', v: '600만 팩' },
+      { k: '누적 판매량', v: '600만팩' },
       { k: '11번가 10분러시', v: '3천만 원 (7,000팩)' },
-      { k: '브랜드 헤리티지', v: '40년 전통 · 70매장' },
+      { k: '오프라인 네트워크', v: '전국 70여 개 매장' },
     ],
     points: [
-      '40여 년 전통, 전국 70여 개 오프라인 매장을 보유한 대표 HMR 브랜드',
-      '온라인 누적 판매 600만 팩 돌파',
-      '11번가 10분러시 타임딜에서 최고 매출 3천만 원(7,000팩) 단기 완판'
+      '40여 년 전통, 전국 70여 개 매장을 보유한 대표 식품 브랜드',
+      '온라인 누적 판매 600만팩 돌파',
+      '11번가 10분러시 행사 최고매출 3천만 원(7,000팩 판매) 기록'
     ]
   },
   {
     id: 'case_pork',
     brand: '하늘돼지',
-    badge: '입점 3개월 333% 급성장',
-    headline: '월평균 매출 3,000만 → 1억 돌파',
-    img: 'assets/hero-meat.jpg',
-    channel: '농협안심축산 · 신선 콜드체인',
+    badge: '3개월 만에 333% 성장',
+    headline: '입점 3개월 만에 온라인 월평균 매출 333% 성장 (3,000만 → 1억)',
+    slide: PDF_SLIDES.case4,
+    channel: '신선식품 온라인 채널 · 냉장/냉동 3PL',
     metrics: [
       { k: '매출 성장률', v: '333% 성장 ↑' },
       { k: '입점 초기', v: '월 3,000만' },
       { k: '입점 3개월 후', v: '월 1억 달성' },
     ],
     points: [
-      '온라인 입점 3개월 만에 월평균 매출 333% 초고속 성장',
-      '월 3,000만 원 규모에서 월 1억 원대 프리미엄 한돈 브랜드로 안착',
-      '에이플로우 냉장/냉동 콜드체인 3PL과 라이브·기획전 결합 성과'
+      '온라인 입점 3개월 만에 월평균 매출 333% 성장 달성',
+      '월 매출 3,000만 원에서 월 1억 원 규모로 고속 스케일업'
     ]
   }
 ];
@@ -1939,59 +1858,53 @@ const CASE_STUDIES = [
 const AWARD_11ST = {
   id: 'award_11st',
   title: '11번가 2025 고객 최다 PICK 어워즈',
-  sub: 'AWARDS · 2025년 고객 최다 선택 파트너사 선정',
-  img: 'assets/case-award-trophy.jpg',
-  desc: '11번가 의류 카테고리에서 다수의 소비자 선택을 받아 "고객 최다 PICK 어워즈" 부문에 공식 선정되어 감사패를 수여받았습니다.',
-  note: '※ 해당 부문 선정은 11번가 행사 기간 중 실제 구매 및 고객 반응 데이터를 종합해 선정됩니다.'
+  sub: 'AWARDS · 11번가 최대 PICK 감사패 수여 (PDF p.14)',
+  slide: PDF_SLIDES.award,
+  desc: '11번가 의류 카테고리에서 다수의 소비자의 선택을 받아 "고객 최다 PICK 어워즈" 부문 선정.',
+  note: '* 해당 부문 선정은 11번가 행사 기간 중 실제 구매 및 고객 반응 데이터를 종합해 선정됩니다.'
 };
 
 const AI_ENGINE = {
   title: '기술은 도구일 뿐, 결과는 전문가가 만듭니다.',
-  quote: '물리적 한계를 넘어선 무한한 콘텐츠 생산력. 에이플로우는 AI 비주얼 엔진을 통해 제작 비용은 낮추고, 브랜드 가치는 높입니다.',
+  quote: '"물리적 한계를 넘어선 무한한 콘텐츠 생산력. 에이플로우는 AI 비주얼 엔진을 통해 제작 비용은 낮추고, 브랜드 가치는 높입니다."',
   tools: ['ChatGPT', 'Gemini', 'Adobe Firefly', 'Midjourney'],
-  gallery: [
-    { id: 'ai_women', title: '여성 컨템포러리', brands: 'SOUP · VISIT · EGOIST', img: 'assets/hero-fashion-women.jpg' },
-    { id: 'ai_kids', title: '프리미엄 키즈', brands: 'GUESS KIDS · NEW BALANCE KIDS', img: 'assets/hero-kids.jpg' },
-    { id: 'ai_sports', title: '스트리트 & 스포츠', brands: 'NFL · LECAF · 언더아머', img: 'assets/hero-sports.jpg' },
-    { id: 'ai_living', title: '뷰티 & 리빙', brands: '프래그런스 · 라이프스타일', img: 'assets/hero-perfume.jpg' },
-    { id: 'ai_food', title: 'K-푸드 & 신선 HMR', brands: '설악추어탕 · 농협안심축산', img: 'assets/hero-soup.jpg' },
-  ]
+  slide: PDF_SLIDES.howAI
 };
 
 const PLAN_2026 = [
   {
-    num: '01',
+    num: '1',
     title: '이커머스 유통 경쟁력 고도화',
     items: [
-      '브랜드 특성에 따른 플랫폼별 최적화 운영으로 매출 및 수익성 동시 개선',
-      '브랜드별 매출 · 마진 · 재고 회전 KPI 체계화',
-      '광고 효율 중심 운영 (ROAS / 전환율 기반 예산 정밀 집행)'
+      '브랜드 특성에 따른 플랫폼별 최적화 운영을 통한 매출 및 수익성 동시 개선',
+      '브랜드별 매출·마진·재고 회전 KPI 체계화',
+      '광고 효율 중심 운영 (ROAS/전환율 기반 예산 집행)'
     ]
   },
   {
-    num: '02',
+    num: '2',
     title: '신규 브랜드 & 카테고리 확장',
     items: [
-      '기존 운영 강점 카테고리(패션 · 식품) 고도화',
+      '기존 운영 강점 카테고리 고도화',
       '온라인 전용 브랜드 및 독점 유통 브랜드 확대',
-      '성장 가능성이 높은 리빙 · 뷰티 등 신규 카테고리 선제 진입'
+      '성장 가능성이 높은 신규 카테고리 선제 진입'
     ]
   },
   {
-    num: '03',
+    num: '3',
     title: 'B2B / 외부 협업 사업 확대',
     items: [
-      'B2B 유통 · 운영 파트너십 확대',
+      'B2B 유통·운영 파트너십 확대',
       '온라인 전문 벤더로서의 역할 강화',
-      '라이선스 운영으로 트렌드에 맞춘 생산 및 시그니처 아이템 발굴'
+      '라이선스 운영으로 트렌드에 맞춤 생산 및 시그니처 아이템 발굴'
     ]
   },
   {
-    num: '04',
+    num: '4',
     title: '2026년 목표: 거래액 500억 달성',
     items: [
       '2025년 160억 → 2026년 500억 목표로 거래액 300% 이상 성장',
-      '안정적인 브랜드 성장 파트너로서의 지위 강화'
+      '안정적인 브랜드 성장 파트너로서의 역할 강화'
     ]
   }
 ];
@@ -1999,126 +1912,118 @@ const PLAN_2026 = [
 const NPC_SCRIPTS = {
   concierge: {
     first: [
-      { t: '안녕하세요! 주식회사 에이플로우컴퍼니(AFLOW COMPANY) 본사 1층 로비에 오신 것을 환영합니다.' },
-      { t: '저는 AI 컨시어지 "플로우(FLOW)"예요. 에이플로우는 단순 판매 대행사가 아니라, 파트너사의 "온라인 사업부"가 되어 결과로 증명하는 이커머스 전문 기업입니다.' },
+      { t: '안녕하세요! 주식회사 에이플로우컴퍼니 웰컴 로비에 오신 것을 환영해요! 저는 안내 매니저 "플로우(FLOW)"입니다.' },
+      { t: '저희 에이플로우컴퍼니는 단순 판매 대행사가 아니라, 귀사의 "온라인 사업부"가 되어 결과로 증명하는 이커머스 전문 기업이에요.' },
       {
-        t: '2023년 25억에서 2025년 160억으로 연 300% 성장을 달성했고, 2026년 500억을 향해 도약하고 있어요. 어떤 층부터 안내해 드릴까요?',
+        t: '2023년 25억에서 2025년 160억으로 연 300% 성장을 이루었고, 2026년 500억 목표를 향해 달리고 있어요! 어느 층부터 둘러보실까요?',
         choices: [
           { label: '🏢 사옥 층별 구성을 알려줘', next: 'guide' },
-          { label: '🏆 대표 성공사례(3F)로 바로 이동할래', action: 'goto2' },
-          { label: '🤖 AI 엔진 & 2026 목표(4F)로 이동할래', action: 'goto3' },
-          { label: '천천히 직접 둘러볼게!', next: 'bye' }
+          { label: '🤝 2F 핵심역량 · 공식 파트너사로 이동', action: 'goto1' },
+          { label: '🏆 3F 성공사례 · 11번가 감사패 보러가기', action: 'goto2' },
+          { label: '천천히 직접 걸어볼게!', next: 'bye' }
         ]
       }
     ],
     again: [
       {
-        t: '다시 찾아주셨군요! 궁금한 층이나 정보가 있으신가요?',
+        t: '다시 오셨군요! 원하시는 층으로 바로 안내해 드릴까요?',
         choices: [
-          { label: '🏢 층별 안내 다시 보기', next: 'guide' },
-          { label: '🤝 2F 핵심역량 · 공식 파트너사로 이동', action: 'goto1' },
-          { label: '🏆 3F 성공사례 · 어워즈 홀로 이동', action: 'goto2' },
-          { label: '✉️ R 스카이 라운지 · 협업제안으로 이동', action: 'goto4' },
-          { label: '괜찮아, 계속 둘러볼게', next: 'bye' }
+          { label: '🏢 층별 안내 다시 듣기', next: 'guide' },
+          { label: '🤝 2F 핵심역량 · 공식 파트너사', action: 'goto1' },
+          { label: '🏆 3F 성공사례 · 어워즈 라운지', action: 'goto2' },
+          { label: '🎨 4F AI 비주얼 · 2026 사업계획', action: 'goto3' },
+          { label: '✉️ R 스카이 가든 · 협업제안', action: 'goto4' }
         ]
       }
     ],
     guide: [
-      { t: '1F 로비: 회사 개요, 25억→160억 성장 지표, 온라인 유통 A to Z 조직도를 확인하실 수 있어요.' },
-      { t: '2F 파트너 갤러리: 4대 핵심역량(상품기획·마케팅·3PL·CS)과 이랜드·동광·농협안심축산 등 공식 파트너사를 전시하고 있습니다.' },
-      { t: '3F 성공사례 홀: 11번가 2025 고객 최다 PICK 감사패와 게스키즈·뉴발란스키즈·NFL·설악추어탕·하늘돼지 실제 실적을 보실 수 있어요.' },
-      { t: '4F AI·테크 랩: AI 비주얼 엔진, 자동화 3PL 시뮬레이션, 2026년 500억 사업계획이 준비되어 있습니다. 옥상(R)에서는 협업 제안을 바로 남기실 수 있어요!' },
-      { t: '뒤쪽 유리 엘리베이터를 타시거나, 화면 상단의 층 버튼을 눌러 바로 이동해 보세요!' }
+      { t: '1F 로비: 회사 개요(대표 이기룡, 2018.08.22 설립), 조직도, 25억→160억 성장 비전 슬라이드를 보실 수 있어요.' },
+      { t: '2F 파트너 스튜디오: 4대 핵심역량(상품기획·마케팅·3PL물류·CS), 공식 파트너사 6곳, 의류/식품 브랜드, 30여 개 제휴 플랫폼을 전시했어요.' },
+      { t: '3F 성공사례 라운지: 11번가 2025 고객 최다 PICK 감사패와 게스키즈·뉴발란스키즈·NFL·르까프·설악추어탕·하늘돼지 실제 성과를 확인하세요!' },
+      { t: '4F AI·전략 랩: AI 비주얼 엔진과 2026년 500억 사업계획이 있고, 옥상(R) 스카이 가든에서는 협업 제안을 바로 남기실 수 있어요!' }
     ],
     bye: [
-      { t: '편안하게 사옥을 둘러보세요! 각 전시 보드 가까이에서 E키를 누르거나 클릭하시면 상세 자료를 크게 보실 수 있습니다.' }
+      { t: '편안하게 구경하세요! 벽면 회사소개서 슬라이드를 클릭하거나 가까이서 E키를 누르면 크게 열립니다.' }
     ]
   },
   aiDirector: {
     first: [
-      { t: '4층 AI 비주얼 & 스마트 3PL 테크 랩에 오신 것을 환영합니다. 저는 AI 전략 어시스턴트 "에이아이(A-I)"입니다.' },
-      { t: '에이플로우의 철학은 명확합니다. "기술은 도구일 뿐, 결과는 전문가가 만듭니다."' },
+      { t: '4층 AI 비주얼 스튜디오 & 2026 전략 랩에 잘 오셨어요! 저는 AI 매니저 "에이아이(A-I)"예요.' },
+      { t: '"기술은 도구일 뿐, 결과는 전문가가 만듭니다." — 에이플로우는 AI 비주얼 엔진으로 제작 비용은 낮추고 브랜드 가치는 높여요.' },
       {
-        t: '가운데 스마트 3PL 컨베이어에서 E키를 누르시면 일반 수동 물류와 AFLOW 자동화 3PL의 차이를 직접 비교해 보실 수 있어요!',
+        t: '가운데 3PL 스마트 물류 컨베이어에서 E키를 누르면 자동 출고 속도를 비교해 보실 수도 있어요!',
         choices: [
-          { label: '📈 2026년 500억 목표 전략을 알려줘', next: 'plan' },
-          { label: '🎨 AI 비주얼 엔진의 강점은 뭐야?', next: 'visual' },
-          { label: '✉️ 옥상 협업제안 라운지로 바로 이동', action: 'goto4' },
-          { label: '고마워, 직접 체험해 볼게!', next: 'bye' }
+          { label: '📈 2026년 500억 목표 전략 요약', next: 'plan' },
+          { label: '✉️ 옥상 협업제안(R)으로 바로 이동', action: 'goto4' },
+          { label: '고마워, 직접 둘러볼게!', next: 'bye' }
         ]
       }
     ],
     again: [
       {
-        t: 'AI 테크 랩에서 어떤 내용이 더 궁금하신가요?',
+        t: '궁금한 내용이 더 있으신가요?',
         choices: [
-          { label: '📈 2026년 500억 사업계획 요약', next: 'plan' },
-          { label: '🎨 AI 비주얼 엔진 강점', next: 'visual' },
-          { label: '✉️ 옥상 협업제안(R)으로 이동', action: 'goto4' },
+          { label: '📈 2026년 500억 사업계획 보기', next: 'plan' },
+          { label: '✉️ 옥상 스카이 가든(R)으로 이동', action: 'goto4' },
           { label: '계속 둘러볼게', next: 'bye' }
         ]
       }
     ],
     plan: [
-      { t: '2026년에는 4대 전략을 축으로 거래액 500억(전년 대비 300%+ 성장)을 목표합니다.' },
-      { t: '① 플랫폼별 최적화 및 ROAS 기반 KPI 체계화 ② 온라인 전용·독점 브랜드 및 신규 카테고리 확장 ③ B2B 유통·라이선스 시그니처 아이템 발굴입니다!' }
-    ],
-    visual: [
-      { t: 'ChatGPT, Gemini, Adobe Firefly, Midjourney 등을 결합한 자체 AI 비주얼 파이프라인으로, 물리적 촬영 한계를 넘어 제작 비용은 대폭 낮추고 브랜드 화보 퀄리티는 끌어올립니다.' }
+      { t: '2026년 4대 전략은 ① 플랫폼별 최적화·KPI·ROAS 운영 고도화 ② 온라인 전용·독점 브랜드 & 신규 카테고리 확장 ③ B2B·라이선스 시그니처 아이템 발굴 ④ 2025년 160억 → 2026년 500억(300%+ 성장) 달성입니다!' }
     ],
     bye: [
-      { t: '왼쪽 벽의 AI 화보 갤러리와 오른쪽 2026 사업계획 보드도 꼭 확인해 보세요!' }
+      { t: '양쪽 벽의 PDF 원본 슬라이드도 가까이서 꼭 클릭해 보세요!' }
     ]
   }
 };
 
-// Build Contact Inquiry Modal HTML (reusable in 3D viewer and Fast View)
 function buildContactHTML(prefix = 'modal') {
   return `
+    <img class="hero-photo" src="${PDF_SLIDES.contact}" alt="AFLOW COMPANY 협업제안" style="max-height:320px;object-fit:contain;background:#F4F7FC">
     <div class="vcard dark">
       <h3>COLLABORATION &amp; CONTACT</h3>
       <p style="font-size:18px;font-weight:900;color:#fff;margin-bottom:6px">귀사의 성공적인 온라인 시장 확장을 약속합니다.</p>
-      <p>단순 판매 대행이 아닌 귀사의 전담 온라인 사업부로서, 상품기획·마케팅·3PL 물류·CS까지 원스톱 성장을 함께합니다.</p>
+      <p>${COMPANY.visionSub}</p>
     </div>
     <div class="vcard">
-      <h3>기업 정보 및 오시는 길</h3>
+      <h3>회사 정보 및 본사 주소</h3>
       <p><b>기업명:</b> ${COMPANY.name} (${COMPANY.en})</p>
-      <p style="margin-top:4px"><b>대표이사:</b> ${COMPANY.ceo} &nbsp;|&nbsp; <b>설립일:</b> ${COMPANY.founded}</p>
-      <p style="margin-top:4px"><b>본사 주소:</b> ${COMPANY.address}</p>
-      <p style="margin-top:4px"><b>물류 인프라:</b> ${COMPANY.logisticsCenter}</p>
+      <p style="margin-top:4px"><b>대표이사:</b> ${COMPANY.ceo} &nbsp;|&nbsp; <b>설립일:</b> ${COMPANY.founded} &nbsp;|&nbsp; <b>사업영역:</b> ${COMPANY.business}</p>
+      <p style="margin-top:4px"><b>ADDRESS:</b> ${COMPANY.address}</p>
       <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:12px">
         <button type="button" class="action-btn sec" data-copy="${COMPANY.address}">📍 본사 주소 복사</button>
         <button type="button" class="action-btn sec" data-copy-url="1">🔗 소개서 URL 복사</button>
       </div>
     </div>
     <div class="vcard">
-      <h3>파트너십 · 입점 제휴 문의 작성</h3>
-      <p style="font-size:12.5px;color:#64748B">아래 내용을 입력하시면 영업 담당자에게 바로 전달할 수 있도록 제안서를 정리해 복사/메일 발송해 드립니다.</p>
+      <h3>E-커머스 파트너십 제휴 문의 작성</h3>
+      <p style="font-size:12.5px;color:#64748B">입력하신 내용을 깔끔하게 정리해 클립보드에 복사해 드립니다. 메일이나 메신저로 바로 전달하세요.</p>
       <form class="inq-form" id="inqForm_${prefix}">
         <input name="company" required placeholder="기업명 / 브랜드명 *">
         <select name="type">
           <option value="브랜드 입점 및 온라인 위탁판매 제휴">브랜드 입점 및 온라인 위탁판매 제휴</option>
-          <option value="대기업 / B2B 전략적 유통 파트너십">대기업 / B2B 전략적 유통 파트너십</option>
-          <option value="3PL 및 냉장/냉동 물류 제휴">3PL 및 냉장/냉동 물류 제휴</option>
-          <option value="AI 비주얼 엔진 및 상세페이지 제작 협업">AI 비주얼 엔진 및 상세페이지 제작 협업</option>
+          <option value="B2B 유통 · 운영 파트너십">B2B 유통 · 운영 파트너십</option>
+          <option value="3PL 및 냉장/냉동 물류 협업">3PL 및 냉장/냉동 물류 협업</option>
+          <option value="AI 비주얼 엔진 콘텐츠 제작 문의">AI 비주얼 엔진 콘텐츠 제작 문의</option>
           <option value="기타 협업 제안">기타 협업 제안</option>
         </select>
         <input name="contact" required placeholder="담당자 성함 / 연락처 (전화번호 또는 이메일) *">
-        <textarea name="message" rows="3" placeholder="운영 중인 브랜드, 카테고리 또는 협업 희망 내용을 간단히 적어주세요."></textarea>
-        <button type="submit" class="action-btn">✉️ 제휴 제안 내용 복사 &amp; 접수 준비</button>
+        <textarea name="message" rows="3" placeholder="운영 중인 브랜드, 카테고리 또는 제안 내용을 간단히 적어주세요."></textarea>
+        <button type="submit" class="action-btn">✉️ 제휴 제안 내용 정리 &amp; 복사하기</button>
       </form>
     </div>
   `;
 }
 
-// Render Fast View (Executive 1-Minute Summary)
-function renderFastView(container, tabsEl, onOpenCase, onGoTour, showToast) {
+// 100% PDF-Only Fast View (1-Minute Executive Summary)
+function renderFastView(container, tabsEl, onOpenExhibit, onGoTour, showToast) {
   const sections = [
-    { id: 'fv_overview', k: '01', label: '회사소개' },
-    { id: 'fv_edge', k: '02', label: '핵심역량' },
-    { id: 'fv_partners', k: '03', label: '파트너사' },
+    { id: 'fv_intro', k: '01', label: '회사소개' },
+    { id: 'fv_kpi', k: '02', label: '핵심성과·역량' },
+    { id: 'fv_partners', k: '03', label: '공식 파트너사' },
     { id: 'fv_cases', k: '04', label: '성공사례' },
-    { id: 'fv_ai', k: '05', label: 'AI·2026계획' },
+    { id: 'fv_plan', k: '05', label: '운영·2026계획' },
     { id: 'fv_contact', k: '06', label: '협업제안' },
   ];
 
@@ -2127,121 +2032,83 @@ function renderFastView(container, tabsEl, onOpenCase, onGoTour, showToast) {
   ).join('');
 
   container.innerHTML = `
-    <div class="hero" id="fv_overview">
+    <div class="hero" id="fv_intro">
       <small>AFLOW COMPANY · E-COMMERCE PARTNERSHIP PROPOSAL</small>
       <h1>결과로 증명하는 성장 파트너,<br>주식회사 에이플로우컴퍼니</h1>
       <p>${COMPANY.heroDesc} ${COMPANY.visionSub}</p>
       <div class="stats">
-        <div><small>2025년 검증 매출</small><strong>160억 원</strong></div>
-        <div><small>매출 성장세 (23→25)</small><strong>연 300%↑</strong></div>
+        <div><small>2025년 매출달성</small><strong>160억 원</strong></div>
+        <div><small>성장세 (23→25)</small><strong>연 300%↑</strong></div>
         <div><small>2026년 거래액 목표</small><strong>500억 원</strong></div>
-        <div><small>제휴 유통 플랫폼</small><strong>30+ 채널</strong></div>
+        <div><small>제휴 플랫폼 유통망</small><strong>30여 개</strong></div>
       </div>
     </div>
 
-    <section>
-      <h2>숫자로 증명하는 압도적인 성장세 <small>01 · OVERVIEW &amp; KPI</small></h2>
-      <p class="lead">대표이사 ${COMPANY.ceo} · 설립일 ${COMPANY.founded} · 사업영역 ${COMPANY.business} (온라인 유통 A to Z 전담 조직 운영)</p>
-      <div class="grid-2">
-        <div class="growth-bars">
-          ${COMPANY.growth.map(g => `
-            <div class="gbar ${g.type === 'hi' ? 'hi' : g.type === 'goal' ? 'goal' : ''}">
-              <strong>${g.label}</strong>
-              <div class="col" style="height:${Math.round(g.pct * 1.35)}px"></div>
-              <span>${g.year}</span>
-            </div>
-          `).join('')}
+    <section id="fv_kpi">
+      <h2>회사 개요 · 조직도 · 압도적인 성장세 <small>01~02 · PDF p.1~p.6</small></h2>
+      <p class="lead">대표이사 ${COMPANY.ceo} · 설립일 ${COMPANY.founded} · 사업영역 ${COMPANY.business} (카드를 클릭하면 PDF 원본 슬라이드를 크게 보실 수 있습니다)</p>
+      <div class="grid-3">
+        <div class="fcard clickable" data-ex="lobby_intro">
+          <div class="thumb"><img src="${PDF_SLIDES.index}" alt="회사 개요 및 목차" loading="lazy"><span class="badge-pill">PDF p.1~2</span></div>
+          <div class="body"><small>COMPANY OVERVIEW</small><h3>회사 개요 및 목차</h3><p>대표이사 이기룡 · 설립일 2018.08.22 · E-커머스 영업/유통</p></div>
         </div>
-        <div class="fcard">
-          <div class="body">
-            <small>ORGANIZATION · 온라인 유통 A TO Z</small>
-            <h3>기획 · 영업 · 마케팅 · 디자인 · CS · 물류 원스톱 조직</h3>
-            <p style="margin-bottom:12px">CEO 산하 기획실, 경영지원팀, 직영 물류 및 온라인사업본부가 유기적으로 협업하여 브랜드의 전담 온라인 사업부 역할을 수행합니다.</p>
-            <div class="tag-row">
-              <span>CEO</span>
-              <span>기획실</span>
-              <span>경영지원팀</span>
-              <span>물류 (3PL)</span>
-              <span>신규영업사업부</span>
-              <span>영업1·2파트</span>
-              <span>디자인파트</span>
-              <span>CS파트</span>
-            </div>
-          </div>
+        <div class="fcard clickable" data-ex="lobby_org">
+          <div class="thumb"><img src="${PDF_SLIDES.org}" alt="조직도" loading="lazy"><span class="badge-pill">PDF p.3</span></div>
+          <div class="body"><small>ORGANIZATION</small><h3>온라인 유통 A TO Z 조직도</h3><p>기획실 · 경영지원팀 · 온라인사업본부(영업/디자인/CS) · 물류</p></div>
+        </div>
+        <div class="fcard clickable" data-ex="lobby_growth">
+          <div class="thumb"><img src="${PDF_SLIDES.expansion}" alt="매출 성장세" loading="lazy"><span class="badge-pill">PDF p.4~5</span></div>
+          <div class="body"><small>VISION &amp; EXPANSION</small><h3>25억 → 50억 → 160억 달성</h3><p>연 300% 성장 결과로 증명하는 귀사의 전담 온라인 사업부</p></div>
         </div>
       </div>
-    </section>
 
-    <section id="fv_edge">
-      <h2>우리는 단순 판매 대행사가 아닙니다 <small>02 · CORE EDGE</small></h2>
-      <p class="lead">상품기획부터 마케팅, 3PL 냉장/냉동 물류, 전담 CS까지 이커머스 운영의 모든 핵심 영역을 직접 책임집니다.</p>
-      <div class="grid-4">
-        ${CORE_EDGES.map(e => `
-          <div class="fcard clickable" data-edge="${e.id}">
-            <div class="thumb">
-              <img src="${e.img}" alt="${e.title}" loading="lazy">
-              <span class="badge-pill">EDGE ${e.num}</span>
-            </div>
-            <div class="body">
-              <small>${e.sub}</small>
-              <h3>${e.title}</h3>
-              <p>${e.bullets[0]} · ${e.bullets[2]}</p>
-            </div>
-          </div>
-        `).join('')}
+      <div class="grid-2" style="margin-top:14px">
+        <div class="fcard clickable" data-ex="edge_4pillars">
+          <div class="thumb"><img src="${PDF_SLIDES.edge}" alt="4대 핵심역량" loading="lazy"><span class="badge-pill">PDF p.6</span></div>
+          <div class="body"><small>EDGE · 우리는 단순 판매 대행사가 아닙니다</small><h3>상품기획 · 마케팅 · 3PL 물류 · CS</h3><p>트렌드 분석부터 SEO/라이브 마케팅, WMS·배송 최적화, CS 전담까지 통합 수행</p></div>
+        </div>
+        <div class="fcard clickable" data-ex="how_channels">
+          <div class="thumb"><img src="${PDF_SLIDES.howCore}" alt="30여 개 제휴 플랫폼" loading="lazy"><span class="badge-pill">PDF p.15</span></div>
+          <div class="body"><small>HOW · 핵심 영역 통합 운영</small><h3>30여 개 플랫폼 · 디지털 마케팅 · 3PL</h3><p>11번가·GS SHOP·CJ ONSTYLE·G마켓·옥션·카카오쇼핑 LIVE 및 냉장/냉동 물류</p></div>
+        </div>
       </div>
     </section>
 
     <section id="fv_partners">
-      <h2>에이플로우 컴퍼니의 공식 파트너사 <small>03 · AUTHORIZED PARTNERS</small></h2>
-      <p class="lead">파트너사의 성장이 우리의 전문성입니다. 패션·스포츠·키즈·신선식품까지 국내 유수 기업과 공식 벤더 파트너십을 이어가고 있습니다.</p>
+      <h2>공식 파트너사 및 운영 브랜드 <small>03 · PDF p.7~p.9</small></h2>
+      <p class="lead">파트너사의 성장이 우리의 전문성입니다. 이랜드, 동광인터내셔널, 꼬망스, JC패밀리, 농협안심축산, 룸나인 등 공식 벤더 파트너십을 운영합니다.</p>
       <div class="grid-3">
-        ${OFFICIAL_PARTNERS.map(p => `
-          <div class="fcard">
-            <div class="body">
-              <small>${p.period}</small>
-              <h3>${p.name}</h3>
-              <p style="font-weight:700;color:#1E3A8A;margin-bottom:6px">${p.contract}</p>
-              <p style="font-size:12.5px">운영 브랜드: ${p.brands}</p>
-            </div>
-          </div>
-        `).join('')}
-      </div>
-      <div class="fcard" style="margin-top:14px">
-        <div class="body">
-          <small>PARTNER BRANDS &amp; 30+ CHANNELS</small>
-          <h3>의류(FASHION) · 식품(FOOD) 운영 브랜드 라인업</h3>
-          <div class="brand-wall">
-            ${BRAND_LOGOS.slice(0, 24).map(([n, inv]) => `
-              <div class="brand-chip"><img src="assets/brands/brand_${String(n).padStart(2, '0')}.png" class="${inv ? 'inv' : ''}" alt="Partner brand" loading="lazy"></div>
-            `).join('')}
-          </div>
-          <div class="tag-row" style="margin-top:14px">
-            ${PARTNER_CATEGORIES.platforms.map(ch => `<span>${ch}</span>`).join('')}
-          </div>
+        <div class="fcard clickable" data-ex="partners_official">
+          <div class="thumb"><img src="${PDF_SLIDES.official}" alt="공식 파트너사" loading="lazy"><span class="badge-pill">PDF p.7</span></div>
+          <div class="body"><small>AUTHORIZED PARTNERS</small><h3>에이플로우 공식 파트너사 6곳</h3><p>이랜드(2018.09~), 동광(2023.12~), 꼬망스, JC패밀리, 농협안심축산, 룸나인</p></div>
+        </div>
+        <div class="fcard clickable" data-ex="partners_fashion">
+          <div class="thumb"><img src="${PDF_SLIDES.fashion}" alt="의류 파트너" loading="lazy"><span class="badge-pill">PDF p.8</span></div>
+          <div class="body"><small>FASHION BRANDS</small><h3>의류(FASHION) 파트너 브랜드</h3><p>슈펜, 뉴발란스키즈, GUESS KIDS, 스파오, SOUP, NFL, 르까프, 에고이스트 등 29개+</p></div>
+        </div>
+        <div class="fcard clickable" data-ex="partners_food">
+          <div class="thumb"><img src="${PDF_SLIDES.food}" alt="식품 파트너" loading="lazy"><span class="badge-pill">PDF p.9</span></div>
+          <div class="body"><small>FOOD BRANDS</small><h3>식품(FOOD) 파트너 브랜드</h3><p>농협안심한우·한돈·오리·닭·계란, 투다리, 남가네 설악추어탕, 남씨보은, 하늘돼지</p></div>
         </div>
       </div>
     </section>
 
     <section id="fv_cases">
-      <h2>파트너사의 압도적 성과가 우리의 전문성입니다 <small>04 · CASE STUDY &amp; AWARDS</small></h2>
-      <p class="lead">11번가 2025 고객 최다 PICK 감사패 수상 및 주요 브랜드 실제 매출·전환율 성과입니다. 카드를 누르면 상세 지표를 보실 수 있습니다.</p>
-      <div class="fcard clickable" data-award="1" style="margin-bottom:14px;display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));align-items:center">
-        <div class="thumb" style="aspect-ratio:16/9"><img src="${AWARD_11ST.img}" alt="${AWARD_11ST.title}" loading="lazy"><span class="badge-pill">2025 AWARDS</span></div>
+      <h2>성공사례 및 11번가 2025 어워즈 <small>04 · PDF p.10~p.14</small></h2>
+      <p class="lead">11번가 고객 최다 PICK 감사패 수상 및 주요 패션·식품 파트너사의 검증된 매출·전환율 성과입니다.</p>
+      <div class="fcard clickable" data-ex="award_11st" style="margin-bottom:14px;display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));align-items:center">
+        <div class="thumb" style="aspect-ratio:16/9"><img src="${PDF_SLIDES.award}" alt="11번가 감사패" loading="lazy"><span class="badge-pill">PDF p.14 · AWARDS</span></div>
         <div class="body">
-          <small>11번가 최다 PICK 감사패 수여</small>
+          <small>11번가 최대 PICK 감사패 수여</small>
           <h3>2025년 고객 최다 선택 파트너사 선정</h3>
           <p>${AWARD_11ST.desc}</p>
           <p style="margin-top:8px;font-size:12px;color:#64748B">${AWARD_11ST.note}</p>
         </div>
       </div>
-      <div class="grid-3">
+      <div class="grid-2">
         ${CASE_STUDIES.map(c => `
-          <div class="fcard clickable" data-case="${c.id}">
-            <div class="thumb">
-              <img src="${c.img}" alt="${c.brand}" loading="lazy">
-              <span class="badge-pill">${c.badge}</span>
-            </div>
+          <div class="fcard clickable" data-ex="${c.id}">
+            <div class="thumb"><img src="${c.slide}" alt="${c.brand}" loading="lazy"><span class="badge-pill">${c.badge}</span></div>
             <div class="body">
               <small>${c.channel}</small>
               <h3>${c.brand}</h3>
@@ -2253,38 +2120,27 @@ function renderFastView(container, tabsEl, onOpenCase, onGoTour, showToast) {
       </div>
     </section>
 
-    <section id="fv_ai">
-      <h2>AI 비주얼 엔진 &amp; 2026년 사업계획 <small>05 · TECH &amp; ROADMAP</small></h2>
+    <section id="fv_plan">
+      <h2>AI 비주얼 엔진 &amp; 2026년 사업계획 <small>05 · PDF p.16~p.17</small></h2>
       <p class="lead">${AI_ENGINE.quote}</p>
-      <div class="grid-2" style="margin-bottom:14px">
-        ${PLAN_2026.map(p => `
-          <div class="fcard">
-            <div class="body">
-              <small>2026 PLAN ${p.num}</small>
-              <h3>${p.title}</h3>
-              <ul style="margin:6px 0 0;padding-left:18px;font-size:13.5px;line-height:1.7;color:#475569">
-                ${p.items.map(it => `<li>${it}</li>`).join('')}
-              </ul>
-            </div>
-          </div>
-        `).join('')}
-      </div>
-      <div class="grid-3">
-        ${AI_ENGINE.gallery.slice(0, 3).map(g => `
-          <div class="fcard">
-            <div class="thumb"><img src="${g.img}" alt="${g.title}" loading="lazy"><span class="badge-pill">AI VISUAL ENGINE</span></div>
-            <div class="body"><small>${g.brands}</small><h3>${g.title}</h3></div>
-          </div>
-        `).join('')}
+      <div class="grid-2">
+        <div class="fcard clickable" data-ex="ai_visual_engine">
+          <div class="thumb"><img src="${PDF_SLIDES.howAI}" alt="AI 비주얼 엔진" loading="lazy"><span class="badge-pill">PDF p.16</span></div>
+          <div class="body"><small>AI VISUAL ENGINE</small><h3>기술은 도구일 뿐, 결과는 전문가가 만듭니다</h3><p>ChatGPT · Gemini · Adobe Firefly · Midjourney 기반 무한한 콘텐츠 생산력</p></div>
+        </div>
+        <div class="fcard clickable" data-ex="plan_2026_master">
+          <div class="thumb"><img src="${PDF_SLIDES.plan2026}" alt="2026년 사업계획" loading="lazy"><span class="badge-pill">PDF p.17</span></div>
+          <div class="body"><small>2026 STRATEGIC PLAN</small><h3>2025년 160억 → 2026년 500억 목표</h3><p>유통 경쟁력 고도화 · 신규 브랜드/카테고리 확장 · B2B/라이선스 협업 확대</p></div>
+        </div>
       </div>
     </section>
 
     <section id="fv_contact">
-      <h2>협업 제안 및 문의 <small>06 · CONTACT</small></h2>
-      <p class="lead">3D 사옥 투어로 직접 둘러보시거나, 아래에서 파트너십 문의를 바로 남기실 수 있습니다.</p>
+      <h2>협업 제안 및 문의 <small>06 · PDF p.18</small></h2>
+      <p class="lead">3D 스타트업 사옥을 직접 둘러보시거나, 아래에서 파트너십 문의를 바로 정리해 전달하실 수 있습니다.</p>
       ${buildContactHTML('fast')}
       <div style="margin-top:16px">
-        <button type="button" class="action-btn" id="fvGoTourBottom">🏢 3D 가상 사옥(AFLOW TOWER) 직접 걸어보기</button>
+        <button type="button" class="action-btn" id="fvGoTourBottom">🏢 3D 에이플로우 오피스 직접 걸어보기</button>
       </div>
     </section>
   `;
@@ -2298,15 +2154,10 @@ function renderFastView(container, tabsEl, onOpenCase, onGoTour, showToast) {
     });
   });
 
-  container.querySelectorAll('[data-case]').forEach(el => {
-    el.addEventListener('click', () => onOpenCase(el.dataset.case));
+  container.querySelectorAll('[data-ex]').forEach(el => {
+    el.addEventListener('click', () => onOpenExhibit(el.dataset.ex));
   });
-  container.querySelectorAll('[data-edge]').forEach(el => {
-    el.addEventListener('click', () => onOpenCase(el.dataset.edge));
-  });
-  container.querySelectorAll('[data-award]').forEach(el => {
-    el.addEventListener('click', () => onOpenCase('award_11st'));
-  });
+
   const botBtn = document.getElementById('fvGoTourBottom');
   if (botBtn) botBtn.addEventListener('click', onGoTour);
 
@@ -2358,7 +2209,7 @@ function wireContactInteractions(root, showToast) {
 
 
 // ═══════════════════════════════════════════════════
-// 1. RENDERER, SCENE, CAMERA & LIGHTING
+// 1. RENDERER, BRIGHT SUNLIT SCENE & WARM TOON SHADING
 // ═══════════════════════════════════════════════════
 let LITE = false;
 try { LITE = localStorage.getItem('aflow_lite') === '1'; } catch (_) {}
@@ -2369,72 +2220,64 @@ renderer.setPixelRatio(Math.min(devicePixelRatio, IOS ? 2.5 : 2));
 renderer.setSize(innerWidth, innerHeight);
 renderer.shadowMap.enabled = true;
 renderer.shadowMap.type = THREE.PCFSoftShadowMap;
-renderer.toneMapping = THREE.ACESFilmicToneMapping;
-renderer.toneMappingExposure = 1.08;
 document.body.appendChild(renderer.domElement);
 
 const scene = new THREE.Scene();
-scene.background = new THREE.Color(0xD8E8F8);
-scene.fog = new THREE.Fog(0xD8E8F8, 42, 96);
+scene.background = new THREE.Color(0xCBE8FA);
+scene.fog = new THREE.Fog(0xCBE8FA, 44, 96);
 
 const camera = new THREE.PerspectiveCamera(55, innerWidth / innerHeight, 0.12, 220);
 
-scene.add(new THREE.HemisphereLight(0xF5F9FF, 0xCBD8EA, 1.35));
-const sun = new THREE.DirectionalLight(0xFFFDF8, 1.9);
+// Bright, sunny, cheerful daylight (ZERO dimness!)
+scene.add(new THREE.HemisphereLight(0xFFFFFF, 0xF5E8D5, 1.85));
+const sun = new THREE.DirectionalLight(0xFFF9EE, 1.85);
 sun.castShadow = true;
 sun.shadow.mapSize.set(2048, 2048);
-sun.shadow.radius = 3.5;
+sun.shadow.radius = 4;
 Object.assign(sun.shadow.camera, { left: -18, right: 18, top: 18, bottom: -18, near: 1, far: 75 });
 sun.shadow.bias = -0.0005;
 sun.shadow.normalBias = 0.03;
 scene.add(sun, sun.target);
 
-// Modern Architectural Material Palette (AFLOW Deep Blue / White / Tech)
+// Crisp 3-step soft bright toon gradient (bright & cozy like Animal Crossing + modern startup office)
+const grad = new THREE.DataTexture(new Uint8Array([172, 172, 172, 255, 224, 224, 224, 255, 255, 255, 255, 255]), 3, 1);
+grad.minFilter = grad.magFilter = THREE.NearestFilter;
+grad.needsUpdate = true;
+const toon = (color, extra = {}) => new THREE.MeshToonMaterial({ color, gradientMap: grad, ...extra });
+const glow = (color) => new THREE.MeshBasicMaterial({ color });
+const glassM = (color = 0xD8F1FF, opacity = 0.34) => new THREE.MeshPhongMaterial({
+  color, transparent: true, opacity, shininess: 110, specular: 0xFFFFFF, side: THREE.DoubleSide
+});
+
+// Bright Modern Startup Office + AFLOW Deep Blue / White Palette
 const PAL = {
-  whiteWall: 0xF5F8FC,
-  coolGray: 0xE2EAF5,
-  blue: 0x1644A0,
-  blueDeep: 0x0B1528,
-  blueMid: 0x1E3A8A,
-  cyan: 0x00A3E0,
-  cyanGlow: 0x38BDF8,
-  metal: 0x94A3B8,
-  metalLight: 0xCBD5E1,
-  glass: 0x93C5FD,
-  wood: 0xC8A27A,
-  woodDark: 0x8B6849,
-  stone: 0xDCE4EF,
-  asphalt: 0x64748B,
-  grass: 0x72B384,
-  leaf: 0x4E9A6F,
-  leaf2: 0x6BB587,
-  gold: 0xF5B942
+  wall: 0xFCF9F4,       // Warm sunlit ivory-white wall
+  wallCool: 0xF5F9FF,   // Crisp startup studio white
+  oak: 0xDFBA8E,        // Warm natural oak wood
+  oakLight: 0xEBD2B0,   // Honey oak floor/desk
+  oakDark: 0xB88758,    // Rich walnut/oak accent
+  blue: 0x1644A0,       // AFLOW Brand Deep Cobalt Blue
+  blueSoft: 0x4E89E8,   // Bright friendly startup blue
+  bluePale: 0xDBEAFE,   // Airy sky tint
+  cyan: 0x38BDF8,       // Tech cyan highlight
+  navy: 0x1E3563,       // Refined navy suit & trim
+  mint: 0x8ED8C3,       // Cozy startup lounge mint
+  mustard: 0xF7D070,    // Warm startup cushion/lamp accent
+  coral: 0xF4A6A6,      // Friendly startup pillow accent
+  grass: 0x97D68A,      // Sunny park grass
+  leaf: 0x6EC072,       // Lush indoor greenery
+  leaf2: 0x8CD687,      // Bright sunlit foliage
+  pot: 0xEAB9A1,        // Terracotta ceramic planter
+  potWhite: 0xFFFFFF,   // Clean modern planter
+  gold: 0xF5C24C
 };
 
-const matStd = (color, opts = {}) => new THREE.MeshStandardMaterial({
-  color,
-  roughness: opts.roughness ?? 0.52,
-  metalness: opts.metalness ?? 0.08,
-  ...opts
-});
-
-const matGlow = (color) => new THREE.MeshBasicMaterial({ color });
-
-const matGlass = (color = 0xBAE6FD, opacity = 0.28) => new THREE.MeshStandardMaterial({
-  color,
-  roughness: 0.12,
-  metalness: 0.25,
-  transparent: true,
-  opacity,
-  side: THREE.DoubleSide
-});
-
 // ═══════════════════════════════════════════════════
-// 2. GEOMETRY & CANVAS TEXTURE HELPERS
+// 2. HELPERS (GEOMETRY, CANVAS TEXTURE, AUDIO)
 // ═══════════════════════════════════════════════════
 const colliders = [];
 const occluders = [];
-const clickTargets = []; // { mesh, onClick }
+const clickTargets = [];
 let ADD_PARENT = null;
 let buildFloor = -1;
 
@@ -2449,7 +2292,7 @@ function add(geo, mat, pos, { cast = true, recv = true, occ = false, parent = AD
 }
 
 const RBOX_CACHE = new Map();
-function rbox(w, h, d, r = 0.08) {
+function rbox(w, h, d, r = 0.09) {
   const key = `${w},${h},${d},${r}`;
   let g = RBOX_CACHE.get(key);
   if (!g) {
@@ -2460,7 +2303,7 @@ function rbox(w, h, d, r = 0.08) {
   return g;
 }
 
-function wall(x1, x2, z1, z2, h, mat, { y0 = 0, collide = true, cast = true, r = 0.05 } = {}) {
+function wall(x1, x2, z1, z2, h, mat, { y0 = 0, collide = true, cast = true, r = 0.06 } = {}) {
   const w = x2 - x1, d = z2 - z1;
   const m = add(rbox(w, h, d, r), mat, [(x1 + x2) / 2, y0 + h / 2, (z1 + z2) / 2], { cast, occ: true });
   if (collide) colliders.push({ minX: x1, maxX: x2, minZ: z1, maxZ: z2, on: true, floor: buildFloor });
@@ -2483,7 +2326,7 @@ function textTexture(draw, w = 512, h = 256) {
   tex.colorSpace = THREE.SRGBColorSpace;
   tex.anisotropy = 4;
   tex.redraw = () => {
-    const g = c.getContext('2d');
+    const g = c.getContext('2d', { willReadFrequently: true });
     g.clearRect(0, 0, w, h);
     draw(g, w, h);
     tex.needsUpdate = true;
@@ -2517,20 +2360,35 @@ function loadPhotoTex(url) {
   return photoTexCache[url];
 }
 
-// Subtle WebAudio Corporate Chime Engine
+// Warm oak plank texture for bright startup office floors
+const oakFloorTex = textTexture((g, W, H) => {
+  g.fillStyle = '#EBD3B3'; g.fillRect(0, 0, W, H);
+  const cols = ['#EAD0AD', '#E4C69E', '#EED8BA', '#E6C9A3'];
+  const rows = 8, rh = H / rows;
+  for (let r = 0; r < rows; r++) {
+    g.fillStyle = cols[r % cols.length];
+    g.fillRect(0, r * rh, W, rh);
+    g.fillStyle = 'rgba(155, 110, 65, 0.14)';
+    g.fillRect(0, r * rh, W, 2.5);
+    const sx = ((r * 173) % (W - 80)) + 40;
+    g.fillRect(sx, r * rh, 2.5, rh);
+  }
+}, 512, 512);
+oakFloorTex.wrapS = oakFloorTex.wrapT = THREE.RepeatWrapping;
+oakFloorTex.repeat.set(5, 5);
+
+// Warm subtle chimes
 let audioCtx = null;
 function initAudio() {
   if (audioCtx) return;
   try { audioCtx = new (window.AudioContext || window.webkitAudioContext)(); } catch (_) {}
 }
-function playChime(freq = 660, dur = 0.16, gainVal = 0.045, type = 'sine') {
+function playChime(freq = 660, dur = 0.15, gainVal = 0.04) {
   if (!audioCtx) return;
   try {
     if (audioCtx.state === 'suspended') audioCtx.resume();
-    const osc = audioCtx.createOscillator();
-    const g = audioCtx.createGain();
-    osc.type = type;
-    osc.frequency.setValueAtTime(freq, audioCtx.currentTime);
+    const osc = audioCtx.createOscillator(), g = audioCtx.createGain();
+    osc.type = 'sine'; osc.frequency.setValueAtTime(freq, audioCtx.currentTime);
     g.gain.setValueAtTime(gainVal, audioCtx.currentTime);
     g.gain.exponentialRampToValueAtTime(0.0001, audioCtx.currentTime + dur);
     osc.connect(g); g.connect(audioCtx.destination);
@@ -2538,139 +2396,193 @@ function playChime(freq = 660, dur = 0.16, gainVal = 0.045, type = 'sine') {
   } catch (_) {}
 }
 function playDing() {
-  playChime(587.33, 0.25, 0.05);
-  setTimeout(() => playChime(880, 0.35, 0.045), 110);
+  playChime(587.33, 0.22, 0.045);
+  setTimeout(() => playChime(880, 0.3, 0.04), 100);
+}
+
+// Reusable Startup Office Props
+function addPlant(x, y0, z, { potCol = PAL.potWhite, s = 1, collide = true } = {}) {
+  const g = new THREE.Group(); g.position.set(x, y0, z); g.scale.setScalar(s); scene.add(g);
+  add(new THREE.CylinderGeometry(0.34, 0.27, 0.52, 20), toon(potCol), [0, 0.26, 0], { parent: g });
+  add(new THREE.CylinderGeometry(0.3, 0.3, 0.05, 16), toon(0x8A674A), [0, 0.51, 0], { parent: g, cast: false });
+  add(new THREE.CylinderGeometry(0.045, 0.055, 0.55, 8), toon(PAL.oakDark), [0, 0.72, 0], { parent: g });
+  add(new THREE.SphereGeometry(0.46, 18, 14), toon(PAL.leaf), [0, 1.15, 0], { parent: g });
+  add(new THREE.SphereGeometry(0.34, 16, 12), toon(PAL.leaf2), [0.22, 1.45, 0.12], { parent: g });
+  add(new THREE.SphereGeometry(0.28, 16, 12), toon(PAL.leaf2), [-0.22, 1.38, -0.08], { parent: g });
+  if (collide) solid(x, z, 0.78 * s, 0.78 * s);
+}
+
+function addStartupDesk(x, y0, z, rotY = 0, accentCol = PAL.blueSoft) {
+  const g = new THREE.Group(); g.position.set(x, y0, z); g.rotation.y = rotY; scene.add(g);
+  // Warm oak tabletop + sleek white legs
+  add(rbox(2.2, 0.08, 0.96, 0.04), toon(PAL.oakLight), [0, 0.76, 0], { parent: g });
+  [[-0.98, -0.38], [0.98, -0.38], [-0.98, 0.38], [0.98, 0.38]].forEach(([lx, lz]) => {
+    add(new THREE.CylinderGeometry(0.032, 0.032, 0.74, 8), toon(0xFFFFFF), [lx, 0.37, lz], { parent: g });
+  });
+  // Sleek pastel-blue iMac monitor
+  add(rbox(0.86, 0.58, 0.04, 0.03), toon(accentCol), [-0.25, 1.24, -0.2], { parent: g });
+  add(new THREE.PlaneGeometry(0.78, 0.44), glow(0xF8FCFF), [-0.25, 1.28, -0.175], { parent: g, cast: false });
+  add(rbox(0.2, 0.3, 0.03, 0.01), toon(0xE2E8F0), [-0.25, 0.96, -0.24], { parent: g });
+  add(rbox(0.28, 0.02, 0.22, 0.01), toon(0xE2E8F0), [-0.25, 0.81, -0.22], { parent: g });
+  // Keyboard, mouse & warm coffee cup + mini desk plant
+  add(rbox(0.45, 0.02, 0.15, 0.01), toon(0xFFFFFF), [-0.25, 0.81, 0.12], { parent: g, cast: false });
+  add(rbox(0.08, 0.025, 0.12, 0.03), toon(0xFFFFFF), [0.12, 0.81, 0.12], { parent: g, cast: false });
+  add(new THREE.CylinderGeometry(0.055, 0.045, 0.12, 12), toon(PAL.mustard), [0.58, 0.86, 0.1], { parent: g });
+  add(new THREE.CylinderGeometry(0.08, 0.065, 0.14, 12), toon(PAL.pot), [0.82, 0.87, -0.18], { parent: g });
+  add(new THREE.SphereGeometry(0.11, 12, 10), toon(PAL.leaf), [0.82, 1.0, -0.18], { parent: g });
+  // Cozy modern office chair
+  add(rbox(0.54, 0.1, 0.52, 0.06), toon(accentCol), [-0.2, 0.48, 0.72], { parent: g });
+  add(rbox(0.54, 0.56, 0.09, 0.06), toon(accentCol), [-0.2, 0.8, 0.96], { parent: g });
+  add(new THREE.CylinderGeometry(0.035, 0.035, 0.44, 8), toon(0x94A3B8), [-0.2, 0.24, 0.72], { parent: g });
+  add(new THREE.CylinderGeometry(0.24, 0.24, 0.04, 14), toon(0x94A3B8), [-0.2, 0.04, 0.72], { parent: g, cast: false });
+  const sw = Math.abs(Math.sin(rotY)) > 0.5;
+  solid(x, z, sw ? 1.4 : 2.3, sw ? 2.3 : 1.4);
+}
+
+function addPendantLights(yTop) {
+  const shadeCols = [0x93C5FD, 0xFDE68A, 0xA7F3D0, 0xBFDBFE];
+  [[-3.7, -3.5], [3.7, -3.5], [-3.7, -9.2], [3.7, -9.2]].forEach(([x, z], i) => {
+    add(new THREE.CylinderGeometry(0.2, 0.2, 0.05, 18), toon(0xFFFFFF), [x, yTop - 0.03, z], { cast: false });
+    add(new THREE.CylinderGeometry(0.012, 0.012, 0.65, 6), toon(0x94A3B8), [x, yTop - 0.36, z], { cast: false });
+    add(new THREE.SphereGeometry(0.36, 24, 14, 0, Math.PI * 2, 0, Math.PI * 0.5), toon(shadeCols[i], { side: THREE.DoubleSide }), [x, yTop - 0.8, z], { cast: false });
+    add(new THREE.SphereGeometry(0.14, 14, 10), glow(0xFFF8DC), [x, yTop - 0.84, z], { cast: false });
+  });
+  // Sleek linear daylight bar in center
+  add(rbox(3.8, 0.06, 0.28, 0.03), glow(0xFFFDF6), [0, yTop - 0.04, -6.3], { cast: false });
+}
+
+function addWoodSlats(x, y0, z, w, h, rotY = 0) {
+  const g = new THREE.Group(); g.position.set(x, y0, z); g.rotation.y = rotY; scene.add(g);
+  const n = Math.max(4, Math.floor(w / 0.22));
+  for (let i = 0; i < n; i++) {
+    const sx = -w / 2 + (i + 0.5) * (w / n);
+    add(rbox(0.09, h, 0.07, 0.02), toon(PAL.oak), [sx, h / 2, 0], { parent: g, cast: false });
+  }
 }
 
 // ═══════════════════════════════════════════════════
-// 3. EXTERIOR SEONGSU TECH PLAZA & SURROUNDINGS
+// 3. SUNNY SEONGSU STARTUP CAMPUS EXTERIOR
 // ═══════════════════════════════════════════════════
 buildFloor = -1;
 
-// Plaza ground
-const plazaTex = textTexture((g, W, H) => {
-  g.fillStyle = '#E6EDF7'; g.fillRect(0, 0, W, H);
-  g.strokeStyle = '#D1DDEC'; g.lineWidth = 3;
-  for (let i = 0; i <= W; i += 64) {
-    g.beginPath(); g.moveTo(i, 0); g.lineTo(i, H); g.stroke();
-    g.beginPath(); g.moveTo(0, i); g.lineTo(W, i); g.stroke();
-  }
-}, 512, 512);
-plazaTex.wrapS = plazaTex.wrapT = THREE.RepeatWrapping;
-plazaTex.repeat.set(22, 22);
-const ground = add(new THREE.CircleGeometry(78, 64), matStd(0xFFFFFF, { map: plazaTex, roughness: 0.85 }), [0, 0, 0], { cast: false });
+// Lush sunlit green park lawn
+const ground = add(new THREE.CircleGeometry(78, 64), toon(PAL.grass), [0, 0, 0], { cast: false });
 ground.rotation.x = -Math.PI / 2;
 
-// Entrance Blue-Edged Stone Walkway
-add(rbox(3.4, 0.06, 16.5, 0.03), matStd(0xF8FAFC, { roughness: 0.6 }), [0, 0.025, 8.2], { cast: false });
+// Warm cream stone entrance walkway + stepping stones
+add(rbox(3.4, 0.06, 16.5, 0.04), toon(0xF6EFE4), [0, 0.025, 8.2], { cast: false });
 [-1, 1].forEach(s => {
-  add(rbox(0.14, 0.07, 16.5, 0.02), matStd(PAL.blue, { roughness: 0.3 }), [s * 1.78, 0.03, 8.2], { cast: false });
-  for (let z = 2; z <= 14; z += 3.0) {
-    add(rbox(0.16, 0.55, 0.16, 0.03), matStd(PAL.blueDeep, { metalness: 0.4 }), [s * 2.25, 0.28, z]);
-    add(rbox(0.14, 0.08, 0.14, 0.02), matGlow(PAL.cyanGlow), [s * 2.25, 0.52, z], { cast: false });
-  }
+  add(rbox(0.16, 0.07, 16.5, 0.03), toon(PAL.blueSoft), [s * 1.78, 0.03, 8.2], { cast: false });
 });
 
-// Modern Street Road & Crosswalk
-add(rbox(140, 0.05, 6.4, 0.02), matStd(0x475569, { roughness: 0.9 }), [0, 0.025, 20.5], { cast: false });
-for (let x = -64; x <= 64; x += 4.5) add(rbox(2.0, 0.02, 0.18, 0.01), matStd(0xF8FAFC), [x, 0.06, 20.5], { cast: false });
-for (let i = 0; i < 7; i++) add(rbox(3.4, 0.02, 0.42, 0.01), matStd(0xFFFFFF), [0, 0.06, 18.0 + i * 0.82], { cast: false });
-[16.6, 24.4].forEach(z => {
-  add(rbox(140, 0.16, 1.8, 0.06), matStd(0xDCE4EF), [0, 0.08, z], { cast: false });
-});
+// Street & Crosswalk (bright clean daylight street)
+add(rbox(140, 0.05, 6.2, 0.02), toon(0x8FA0B5), [0, 0.025, 20.5], { cast: false });
+for (let x = -64; x <= 64; x += 4.5) add(rbox(2.0, 0.02, 0.18, 0.01), toon(0xFFFFFF), [x, 0.06, 20.5], { cast: false });
+for (let i = 0; i < 7; i++) add(rbox(3.4, 0.02, 0.42, 0.01), toon(0xFFFFFF), [0, 0.06, 18.0 + i * 0.82], { cast: false });
+[16.6, 24.4].forEach(z => add(rbox(140, 0.16, 1.8, 0.08), toon(0xF3ECE1), [0, 0.08, z], { cast: false }));
 
-// Modern Trees & Architectural Planters
-function modernTree(x, z, s = 1) {
+// Sunny Trees, Flowerbeds & Wooden Campus Benches
+function campusTree(x, z, s = 1) {
   const g = new THREE.Group(); g.position.set(x, 0, z); g.scale.setScalar(s); scene.add(g);
-  add(rbox(1.1, 0.42, 1.1, 0.08), matStd(0xCBD5E1, { roughness: 0.6 }), [0, 0.21, 0], { parent: g });
-  add(new THREE.CylinderGeometry(0.13, 0.18, 1.5, 10), matStd(PAL.woodDark), [0, 1.0, 0], { parent: g });
-  add(new THREE.SphereGeometry(0.95, 18, 14), matStd(PAL.leaf, { roughness: 0.78 }), [0, 2.25, 0], { parent: g });
-  add(new THREE.SphereGeometry(0.68, 16, 12), matStd(PAL.leaf2, { roughness: 0.78 }), [0.45, 2.7, 0.18], { parent: g });
-  add(new THREE.SphereGeometry(0.58, 16, 12), matStd(PAL.leaf2, { roughness: 0.78 }), [-0.45, 2.6, -0.15], { parent: g });
-  solid(x, z, 1.1 * s, 1.1 * s);
+  add(new THREE.CylinderGeometry(0.16, 0.22, 1.45, 12), toon(PAL.oakDark), [0, 0.72, 0], { parent: g });
+  add(new THREE.SphereGeometry(1.0, 20, 16), toon(PAL.leaf), [0, 2.05, 0], { parent: g });
+  add(new THREE.SphereGeometry(0.74, 18, 14), toon(PAL.leaf2), [0.46, 2.55, 0.2], { parent: g });
+  add(new THREE.SphereGeometry(0.64, 18, 14), toon(PAL.leaf2), [-0.46, 2.48, -0.14], { parent: g });
+  solid(x, z, 0.8 * s, 0.8 * s);
 }
-[[-6.2, 5.5], [6.2, 5.5], [-10.5, 10], [10.5, 10], [-11, -5], [11, -5], [-18, 12], [18, 12], [-22, -14], [22, -14]].forEach(([x, z], i) => modernTree(x, z, 0.92 + (i % 3) * 0.08));
+[[-6.2, 5.2], [6.2, 5.2], [-10.5, 10], [10.5, 10], [-11.5, -5], [11.5, -5], [-18, 12], [18, 12], [-22, -14], [22, -14]].forEach(([x, z], i) => campusTree(x, z, 0.92 + (i % 3) * 0.09));
 
-// Surrounding Seongsu Modern Office District Buildings
-function districtBuilding({ x, z, w, d, h, col = 0xE2E8F0, accent = PAL.blueMid }) {
+function flowerBed(x, z) {
+  add(rbox(3.0, 0.44, 1.2, 0.16), toon(PAL.oakLight), [x, 0.22, z]);
+  const cols = [0x93C5FD, 0xFDE68A, 0xFFFFFF, 0xF9A8D4];
+  for (let i = 0; i < 9; i++) {
+    add(new THREE.SphereGeometry(0.13, 10, 8), toon(cols[i % 4]), [x - 1.15 + i * 0.29, 0.52, z + ((i % 2) ? 0.24 : -0.24)], { cast: false });
+  }
+  solid(x, z, 3.0, 1.2);
+}
+flowerBed(-6.8, 13.5); flowerBed(6.8, 13.5);
+
+function campusBench(x, z, rotY = 0) {
+  const g = new THREE.Group(); g.position.set(x, 0, z); g.rotation.y = rotY; scene.add(g);
+  add(rbox(1.8, 0.12, 0.58, 0.05), toon(PAL.oak), [0, 0.48, 0], { parent: g });
+  add(rbox(1.8, 0.44, 0.1, 0.05), toon(PAL.oak), [0, 0.82, -0.26], { parent: g });
+  [-0.74, 0.74].forEach(sx => add(rbox(0.1, 0.48, 0.48, 0.03), toon(PAL.navy), [sx, 0.24, 0], { parent: g }));
+  const sw = Math.abs(Math.sin(rotY)) > 0.5;
+  solid(x, z, sw ? 0.8 : 2.0, sw ? 2.0 : 0.8);
+}
+campusBench(-3.8, 9.2, Math.PI / 2);
+campusBench(3.8, 3.5, -Math.PI / 2);
+
+// Bright Pastel-Modern Neighboring Startup Studios (Seongsu vibe)
+function neighborBuilding({ x, z, w, d, h, col, roof }) {
   const g = new THREE.Group(); g.position.set(x, 0, z); scene.add(g);
-  add(rbox(w, h, d, 0.18), matStd(col, { roughness: 0.65 }), [0, h / 2, 0], { parent: g });
-  add(rbox(w + 0.3, 0.35, d + 0.3, 0.08), matStd(accent, { metalness: 0.3 }), [0, h + 0.18, 0], { parent: g });
-  const rows = Math.max(2, Math.floor(h / 3.4));
+  add(rbox(w, h, d, 0.35), toon(col), [0, h / 2, 0], { parent: g });
+  add(rbox(w + 0.5, 0.48, d + 0.5, 0.2), toon(roof), [0, h + 0.24, 0], { parent: g });
+  const rows = Math.max(2, Math.floor((h - 1) / 3.4));
   for (let r = 0; r < rows; r++) {
-    add(rbox(w - 0.8, 1.35, 0.12, 0.04), matStd(0x93C5FD, { metalness: 0.4, roughness: 0.2 }), [0, 2.2 + r * 3.3, d / 2 + 0.02], { parent: g, cast: false });
+    add(rbox(w - 1.2, 1.4, 0.14, 0.18), toon(0xD8F0FF), [0, 2.2 + r * 3.3, d / 2 + 0.03], { parent: g, cast: false });
   }
   solid(x, z, w + 0.6, d + 0.6);
 }
-districtBuilding({ x: -20, z: -5, w: 9, d: 12, h: 16, col: 0xDCE6F2, accent: 0x1E3A8A });
-districtBuilding({ x: 20, z: -4, w: 8.5, d: 11, h: 20, col: 0xE2EAF5, accent: 0x0F172A });
-districtBuilding({ x: 0, z: -29, w: 18, d: 8, h: 26, col: 0xCBD8EA, accent: 0x1644A0 });
-districtBuilding({ x: -20, z: -24, w: 10, d: 8, h: 14, col: 0xE8EFF9, accent: 0x334155 });
-districtBuilding({ x: 20, z: -24, w: 10, d: 8, h: 18, col: 0xDCE6F2, accent: 0x0284C7 });
-// Across-the-street sleek office towers
-districtBuilding({ x: -16, z: 33, w: 10, d: 7, h: 12, col: 0xE2E8F0, accent: 0x1E3A8A });
-districtBuilding({ x: 0, z: 34, w: 12, d: 7, h: 15, col: 0xEFF4FA, accent: 0x1644A0 });
-districtBuilding({ x: 16, z: 33, w: 10, d: 7, h: 13, col: 0xDCE6F2, accent: 0x0F172A });
+neighborBuilding({ x: -20, z: -5, w: 8.5, d: 11, h: 12, col: 0xFBE9D7, roof: 0x93C5FD });
+neighborBuilding({ x: 20, z: -4, w: 8, d: 10, h: 15, col: 0xE2F3EC, roof: 0x7BC7AF });
+neighborBuilding({ x: 0, z: -29, w: 17, d: 7, h: 21, col: 0xE6EEFA, roof: 0x6A9CE8 });
+neighborBuilding({ x: -16, z: 33, w: 9, d: 6.5, h: 9, col: 0xFFF2DC, roof: 0x8CB8E8 });
+neighborBuilding({ x: 16, z: 33, w: 9, d: 6.5, h: 10, col: 0xEAF2FC, roof: 0x9AD1B8 });
 
-// Exterior Illuminated Corporate Totem Sign (Right side of Plaza)
+// Friendly Startup Campus Welcome Sign (Right of Walkway)
 const totemTex = textTexture((g, W, H) => {
-  const gr = g.createLinearGradient(0, 0, 0, H);
-  gr.addColorStop(0, '#0B1528'); gr.addColorStop(1, '#1644A0');
-  g.fillStyle = gr; roundRect(g, 0, 0, W, H, 28); g.fill();
-  g.fillStyle = '#38BDF8'; g.fillRect(36, 44, 100, 8);
-  g.fillStyle = '#FFFFFF'; g.font = `900 66px ${FONT}`; g.fillText('AFLOW', 36, 128);
-  g.fillStyle = '#93C5FD'; g.font = `700 40px ${FONT}`; g.fillText('COMPANY', 36, 178);
-  g.fillStyle = 'rgba(255,255,255,0.16)'; g.fillRect(36, 212, W - 72, 2);
-  g.fillStyle = '#E2E8F0'; g.font = `700 26px ${FONT}`;
-  g.fillText('E-커머스 파트너십 제안', 36, 266);
-  g.fillStyle = '#7DD3FC'; g.font = `800 28px ${FONT}`;
-  g.fillText('2025 매출 160억 달성', 36, 320);
-  g.fillText('2026 목표 500억 도약', 36, 360);
-  g.fillStyle = '#CBD5E1'; g.font = `600 20px ${FONT}`;
-  g.fillText('서울 성동구 연무장5가길 7', 36, 440);
-  g.fillText('현대테라스타워 301호', 36, 470);
-}, 440, 520);
-add(rbox(1.5, 2.8, 0.24, 0.08), matStd(PAL.blueDeep, { metalness: 0.45, roughness: 0.3 }), [3.4, 1.4, 7.0]);
-add(new THREE.PlaneGeometry(1.32, 1.56), new THREE.MeshBasicMaterial({ map: totemTex }), [3.4, 1.82, 7.125], { cast: false });
-add(rbox(1.54, 0.05, 0.26, 0.02), matGlow(PAL.cyanGlow), [3.4, 2.82, 7.0], { cast: false });
-solid(3.4, 7.0, 1.6, 0.45);
+  g.fillStyle = '#FFFFFF'; roundRect(g, 6, 6, W - 12, H - 12, 32); g.fill();
+  g.fillStyle = '#1644A0'; roundRect(g, 20, 20, W - 40, 145, 22); g.fill();
+  g.fillStyle = '#FFFFFF'; g.textAlign = 'center'; g.font = `900 54px ${FONT}`; g.fillText('AFLOW COMPANY', W / 2, 92);
+  g.fillStyle = '#BAE6FD'; g.font = `700 24px ${FONT}`; g.fillText('E-커머스 파트너십 제안', W / 2, 138);
+  g.fillStyle = '#1644A0'; g.font = `900 44px ${FONT}`; g.fillText('25억 → 160억', W / 2, 245);
+  g.fillStyle = '#334155'; g.font = `700 26px ${FONT}`; g.fillText('연 300% 성장 · 2026 목표 500억', W / 2, 298);
+  g.fillStyle = '#64748B'; g.font = `600 21px ${FONT}`;
+  g.fillText('서울 성동구 연무장5가길 7', W / 2, 376);
+  g.fillText('현대테라스타워 301호', W / 2, 408);
+}, 520, 450);
+[-1, 1].forEach(s => {
+  add(new THREE.CylinderGeometry(0.075, 0.085, 2.35, 12), toon(PAL.oakDark), [3.4 + s * 1.05, 1.18, 6.8]);
+});
+add(rbox(2.3, 1.9, 0.16, 0.1), toon(PAL.oak), [3.4, 1.72, 6.8]);
+add(new THREE.PlaneGeometry(2.12, 1.74), new THREE.MeshBasicMaterial({ map: totemTex }), [3.4, 1.72, 6.89], { cast: false });
+solid(3.4, 6.8, 2.5, 0.45);
 
 // ═══════════════════════════════════════════════════
-// 4. MAIN BUILDING: AFLOW TOWER (5 FLOORS)
+// 4. AFLOW STARTUP HQ BUILDING (WHITE + COBALT BLUE + OAK)
 // ═══════════════════════════════════════════════════
-const BW = 7.5;   // Half-width -> 15m wide
-const BD = 13.0;  // Depth -> 13m deep (z: 0 to -13)
-const FH = 4.4;   // Floor-to-ceiling span
+const BW = 7.5;
+const BD = 13.0;
+const FH = 4.4;
 const FLOORS = 4;
-const BH = FH * FLOORS; // 17.6m
+const BH = FH * FLOORS;
 const FY = [0, FH + 0.3, 2 * FH + 0.3, 3 * FH + 0.3, BH + 0.8];
-const PH_TOP = FY[4] + 3.8; // Penthouse top = 22.2m
+const PH_TOP = FY[4] + 3.8;
 let playerFloor = 0;
 
-const wallMat = matStd(PAL.whiteWall, { roughness: 0.48 });
-const blueTrimMat = matStd(PAL.blue, { roughness: 0.32, metalness: 0.22 });
-const navyTrimMat = matStd(PAL.blueDeep, { roughness: 0.35, metalness: 0.35 });
-const glassCurtainMat = matGlass(0xBAE6FD, 0.26);
+const wallMat = toon(PAL.wall);
+const blueTrimMat = toon(PAL.blue);
+const softBlueMat = toon(PAL.blueSoft);
+const winFrameMat = toon(0xFFFFFF);
+const winGlassMat = toon(0xD2EEFF);
 
-// Front Facade with Wide Modern Glass Entrance Portal
+// Front Facade with Wide Bright Glass Entrance
 {
   const fw = new THREE.Shape();
   fw.moveTo(-BW, 0); fw.lineTo(-1.45, 0); fw.lineTo(-1.45, 3.0);
   fw.lineTo(1.45, 3.0); fw.lineTo(1.45, 0); fw.lineTo(BW, 0);
   fw.lineTo(BW, BH); fw.lineTo(-BW, BH); fw.lineTo(-BW, 0);
-  const g = new THREE.ExtrudeGeometry(fw, { depth: 0.4, bevelEnabled: false });
-  add(g, wallMat, [0, 0, -0.4], { cast: true, occ: true });
+  add(new THREE.ExtrudeGeometry(fw, { depth: 0.4, bevelEnabled: false }), wallMat, [0, 0, -0.4], { cast: true, occ: true });
   colliders.push(
     { minX: -BW, maxX: -1.45, minZ: -0.4, maxZ: 0, on: true, floor: -1 },
     { minX: 1.45, maxX: BW, minZ: -0.4, maxZ: 0, on: true, floor: -1 }
   );
-  // Sleek Navy/Cyan Entrance Canopy & Frame
-  add(rbox(3.3, 0.22, 0.52, 0.04), navyTrimMat, [0, 3.12, -0.1]);
-  add(rbox(4.6, 0.18, 1.8, 0.05), navyTrimMat, [0, 3.35, 0.85]);
-  add(rbox(4.5, 0.05, 0.08, 0.02), matGlow(PAL.cyanGlow), [0, 3.28, 1.72], { cast: false });
-  [-1, 1].forEach(s => {
-    add(rbox(0.22, 3.1, 0.5, 0.04), navyTrimMat, [s * 1.56, 1.55, -0.1]);
-  });
+  // Warm Oak & Cobalt Blue Startup Canopy
+  add(rbox(3.4, 0.24, 0.5, 0.08), blueTrimMat, [0, 3.12, -0.1]);
+  add(rbox(4.8, 0.22, 1.8, 0.1), toon(PAL.oak), [0, 3.38, 0.85]);
+  add(rbox(4.85, 0.08, 0.12, 0.03), blueTrimMat, [0, 3.44, 1.72], { cast: false });
+  [-1, 1].forEach(s => add(rbox(0.24, 3.1, 0.48, 0.06), blueTrimMat, [s * 1.56, 1.55, -0.1]));
 }
 
 // Side & Back Structural Walls
@@ -2687,59 +2599,52 @@ wall(1.25, BW, -BD - 0.4, -BD, BH, wallMat);
   wall(-1.25, 1.25, -BD - 0.4, -BD, PH_TOP - y0, wallMat, { y0, collide: false });
 }
 
-// Architectural Vertical Blue Fins & Floor Bands (Modern Tech HQ Exterior)
+// Rounded Startup Corner Pillars & Cobalt Floor Bands
 [[-BW, 0], [BW, 0], [-BW, -BD - 0.4], [BW, -BD - 0.4]].forEach(([x, z]) => {
-  add(rbox(0.65, BH + 0.8, 0.65, 0.1), blueTrimMat, [x, (BH + 0.8) / 2, z], { occ: true });
-});
-[-4.2, 4.2].forEach(x => {
-  add(rbox(0.22, BH, 0.25, 0.04), blueTrimMat, [x, BH / 2, 0.12], { cast: false });
-  add(rbox(0.06, BH, 0.06, 0.02), matGlow(PAL.cyanGlow), [x, BH / 2, 0.26], { cast: false });
+  add(new THREE.CylinderGeometry(0.52, 0.52, BH + 0.6, 24), softBlueMat, [x, (BH + 0.6) / 2, z], { occ: true });
 });
 for (let f = 1; f <= FLOORS; f++) {
-  add(rbox(BW * 2 + 0.4, 0.28, 0.28, 0.05), navyTrimMat, [0, f * FH, 0.12], { cast: false });
-  [-1, 1].forEach(s => add(rbox(0.28, 0.28, BD + 0.5, 0.05), navyTrimMat, [s * (BW + 0.12), f * FH, -BD / 2 - 0.2], { cast: false }));
+  add(rbox(BW * 2 + 0.35, 0.28, 0.28, 0.1), softBlueMat, [0, f * FH, 0.12], { cast: false });
+  [-1, 1].forEach(s => add(rbox(0.28, 0.28, BD + 0.45, 0.1), softBlueMat, [s * (BW + 0.1), f * FH, -BD / 2 - 0.2], { cast: false }));
 }
 
-// Curtain Wall Exterior Windows
-function curtainWin(x, y, w = 2.6, h = 2.2) {
-  add(rbox(w + 0.18, h + 0.18, 0.14, 0.04), navyTrimMat, [x, y, 0.05], { cast: false });
-  add(rbox(w, h, 0.16, 0.02), glassCurtainMat, [x, y, 0.07], { cast: false });
-  add(rbox(0.06, h, 0.18, 0.01), navyTrimMat, [x, y, 0.08], { cast: false });
+// Bright Large Rounded Windows (lets the startup building look airy & cheerful)
+function startupWin(x, y, w = 2.6, h = 2.1) {
+  add(rbox(w + 0.22, h + 0.22, 0.14, 0.24), winFrameMat, [x, y, 0.05], { cast: false });
+  add(rbox(w, h, 0.16, 0.2), winGlassMat, [x, y, 0.07], { cast: false });
+  add(rbox(0.08, h, 0.18, 0.02), winFrameMat, [x, y, 0.08], { cast: false });
 }
-for (let f = 1; f < FLOORS; f++) [-5.5, 0, 5.5].forEach(x => curtainWin(x, f * FH + 2.35, f === 1 ? 2.5 : 2.7, 2.2));
-[-5.5, 5.5].forEach(x => curtainWin(x, 2.1, 2.8, 2.5));
+for (let f = 1; f < FLOORS; f++) [-5.0, 0, 5.0].forEach(x => startupWin(x, f * FH + 2.35, 2.5, 2.0));
+[-5.0, 5.0].forEach(x => startupWin(x, 2.1, 2.8, 2.3));
 for (let f = 0; f < FLOORS; f++) [-3.2, -9.6].forEach(z => [-1, 1].forEach(s => {
-  add(rbox(0.16, 2.2, 2.8, 0.04), glassCurtainMat, [s * (BW + 0.05), f * FH + 2.3, z], { cast: false });
+  add(rbox(0.16, 2.0, 2.6, 0.22), winGlassMat, [s * (BW + 0.05), f * FH + 2.3, z], { cast: false });
 }));
 
-// Roof Slab & Glowing AFLOW COMPANY Rooftop Signage
-add(rbox(BW * 2 + 0.6, 0.8, BD + 0.8, 0.12), matStd(0xE2EAF5), [0, BH + 0.4, -BD / 2 - 0.1]);
+// Roof Rim & Crisp White+Blue Rooftop Signage
+add(rbox(BW * 2 + 0.8, 0.8, BD + 0.8, 0.24), softBlueMat, [0, BH + 0.4, -BD / 2 - 0.1]);
 const roofSignTex = textTexture((g, W, H) => {
-  const gr = g.createLinearGradient(0, 0, W, H);
-  gr.addColorStop(0, '#0B1528'); gr.addColorStop(0.55, '#1644A0'); gr.addColorStop(1, '#0078C8');
-  g.fillStyle = gr; roundRect(g, 0, 0, W, H, 26); g.fill();
-  g.strokeStyle = '#38BDF8'; g.lineWidth = 8; roundRect(g, 8, 8, W - 16, H - 16, 22); g.stroke();
-  g.fillStyle = '#FFFFFF'; g.textAlign = 'center'; g.textBaseline = 'middle';
-  g.font = `900 104px ${FONT}`; g.fillText('AFLOW COMPANY', W / 2, H / 2 - 14);
-  g.fillStyle = '#7DD3FC'; g.font = `700 30px ${FONT}`; g.fillText('E-COMMERCE GROWTH PARTNER', W / 2, H / 2 + 66);
+  g.fillStyle = '#FFFFFF'; roundRect(g, 8, 8, W - 16, H - 16, 56); g.fill();
+  g.strokeStyle = '#1644A0'; g.lineWidth = 10; roundRect(g, 14, 14, W - 28, H - 28, 50); g.stroke();
+  g.fillStyle = '#1644A0'; g.textAlign = 'center'; g.textBaseline = 'middle';
+  g.font = `900 100px ${FONT}`; g.fillText('AFLOW COMPANY', W / 2, H / 2 - 14);
+  g.fillStyle = '#3B82F6'; g.font = `800 30px ${FONT}`; g.fillText('E-COMMERCE GROWTH PARTNER', W / 2, H / 2 + 64);
 }, 1024, 256);
-add(rbox(8.8, 2.1, 0.34, 0.12), navyTrimMat, [0, BH + 2.0, -0.5]);
+add(rbox(8.8, 2.1, 0.34, 0.35), blueTrimMat, [0, BH + 2.0, -0.5]);
 add(new THREE.PlaneGeometry(8.5, 1.92), new THREE.MeshBasicMaterial({ map: roofSignTex }), [0, BH + 2.0, -0.32], { cast: false });
 
 // Automatic Glass Sliding Entrance Doors
-const frontDoorL = add(rbox(1.42, 2.95, 0.08, 0.02), glassCurtainMat, [-0.71, 1.48, -0.2], { occ: false });
-const frontDoorR = add(rbox(1.42, 2.95, 0.08, 0.02), glassCurtainMat, [0.71, 1.48, -0.2], { occ: false });
+const frontDoorL = add(rbox(1.42, 2.95, 0.08, 0.03), glassM(0xD8F1FF, 0.38), [-0.71, 1.48, -0.2]);
+const frontDoorR = add(rbox(1.42, 2.95, 0.08, 0.03), glassM(0xD8F1FF, 0.38), [0.71, 1.48, -0.2]);
 [-1, 1].forEach(s => {
   const door = s < 0 ? frontDoorL : frontDoorR;
-  add(rbox(0.06, 2.95, 0.1, 0.01), navyTrimMat, [-s * 0.68, 0, 0], { parent: door, cast: false });
-  add(rbox(0.04, 0.9, 0.12, 0.01), matStd(PAL.metalLight, { metalness: 0.7 }), [-s * 0.56, -0.1, 0], { parent: door, cast: false });
+  add(rbox(0.08, 2.95, 0.1, 0.02), blueTrimMat, [-s * 0.67, 0, 0], { parent: door, cast: false });
+  add(rbox(0.05, 0.9, 0.12, 0.02), toon(PAL.oak), [-s * 0.54, -0.1, 0], { parent: door, cast: false });
 });
 const doorCol = solid(0, -0.2, 2.9, 0.32);
-let doorOpen = false;
-let doorAnim = 0;
+let doorOpen = false, doorAnim = 0;
 
 // ═══════════════════════════════════════════════════
-// 5. FLOOR VISIBILITY & EXHIBIT SYSTEM
+// 5. EXHIBIT SYSTEM (100% PDF SLIDES + CRISP WHITE/OAK FRAMES)
 // ═══════════════════════════════════════════════════
 const VS = {}, VE = {};
 const floorLights = [];
@@ -2748,7 +2653,7 @@ const EXHIBIT_MAP = {};
 
 function makePlate(text, w, h, pos, rot, { bg = '#1644A0', fg = '#FFFFFF', size = 56 } = {}) {
   const tx = textTexture((g, W, H) => {
-    g.fillStyle = bg; roundRect(g, 0, 0, W, H, 28); g.fill();
+    g.fillStyle = bg; roundRect(g, 0, 0, W, H, H / 2); g.fill();
     g.fillStyle = fg; g.textAlign = 'center'; g.textBaseline = 'middle';
     g.font = `800 ${size}px ${FONT}`; g.fillText(text, W / 2, H / 2 + 2);
   }, 1024, Math.max(128, Math.round(1024 * h / w)));
@@ -2757,36 +2662,62 @@ function makePlate(text, w, h, pos, rot, { bg = '#1644A0', fg = '#FFFFFF', size 
   return mm;
 }
 
+function infoScreen({ bg = ['#FFFFFF', '#EDF4FF'], kicker = '', title = '', big = '', sub = '', lines = [] }) {
+  return textTexture((g, W, H) => {
+    const gr = g.createLinearGradient(0, 0, W, H);
+    gr.addColorStop(0, bg[0]); gr.addColorStop(1, bg[1]);
+    g.fillStyle = gr; g.fillRect(0, 0, W, H);
+    g.fillStyle = '#1644A0'; g.fillRect(0, 0, W, 16);
+    g.fillStyle = '#2563EB'; g.font = `800 26px ${FONT}`; g.textAlign = 'left'; g.textBaseline = 'alphabetic';
+    g.fillText(kicker, 48, 76);
+    g.fillStyle = '#0F172A'; g.font = `900 46px ${FONT}`;
+    const tLines = wrapLines(g, title, W - 96);
+    tLines.slice(0, 2).forEach((ln, i) => g.fillText(ln, 48, 140 + i * 56));
+    let curY = 152 + tLines.slice(0, 2).length * 54;
+    if (big) {
+      g.fillStyle = '#1644A0'; g.font = `900 68px ${FONT}`;
+      g.fillText(big, 48, curY + 54);
+      curY += 86;
+    }
+    if (sub) {
+      g.fillStyle = '#334155'; g.font = `700 27px ${FONT}`;
+      wrapLines(g, sub, W - 96).slice(0, 2).forEach((ln, i) => g.fillText(ln, 48, curY + 24 + i * 38));
+      curY += 82;
+    }
+    if (lines.length) {
+      g.fillStyle = '#475569'; g.font = `600 24px ${FONT}`;
+      lines.slice(0, 4).forEach((ln, i) => g.fillText('• ' + ln, 48, curY + 18 + i * 38));
+    }
+    g.fillStyle = '#1644A0'; roundRect(g, 48, H - 72, 285, 44, 22); g.fill();
+    g.fillStyle = '#FFFFFF'; g.font = `800 21px ${FONT}`; g.fillText('E 또는 클릭해 슬라이드 보기 →', 68, H - 43);
+  }, 900, 540);
+}
+
 function addExhibit(o) {
   const g = new THREE.Group();
   g.position.set(...o.pos);
   g.rotation.y = o.rot;
   scene.add(g);
 
-  // Sleek dark navy / cobalt tech display frame
-  const frameCol = o.darkFrame ? PAL.blueDeep : 0x1E293B;
-  add(rbox(o.w + 0.16, o.h + 0.16, 0.08, 0.03), matStd(frameCol, { metalness: 0.35, roughness: 0.35 }), [0, 0, 0], { parent: g, cast: false });
-  // Top cyan LED accent bar on exhibit frame
-  add(rbox(o.w + 0.06, 0.035, 0.09, 0.01), matGlow(o.accentCol || PAL.cyanGlow), [0, o.h / 2 + 0.06, 0.005], { parent: g, cast: false });
+  // Warm Oak + Crisp White Startup Gallery Frame (NO dark gray box!)
+  add(rbox(o.w + 0.18, o.h + 0.18, 0.08, 0.06), toon(o.frameCol || PAL.oak), [0, 0, 0], { parent: g, cast: false });
+  add(rbox(o.w + 0.06, o.h + 0.06, 0.085, 0.03), toon(0xFFFFFF), [0, 0, 0.005], { parent: g, cast: false });
 
   const IS_FILE = location.protocol === 'file:';
   let faceMat;
   if (o.screen) {
     faceMat = new THREE.MeshBasicMaterial({ map: o.screen, toneMapped: false });
-  } else if (o.photo && !IS_FILE) {
-    faceMat = new THREE.MeshBasicMaterial({ map: loadPhotoTex(o.photo), toneMapped: false });
-  } else if (o.photo && IS_FILE) {
+  } else if (o.slide && !IS_FILE) {
+    faceMat = new THREE.MeshBasicMaterial({ map: loadPhotoTex(o.slide), toneMapped: false });
+  } else {
     const fallbackTex = infoScreen({
-      bg: ['#0B1528', '#1644A0'],
-      kicker: o.sub || 'AFLOW SHOWCASE',
+      kicker: o.sub || 'AFLOW COMPANY PDF',
       title: o.title || '',
       sub: o.desc || ''
     });
     faceMat = new THREE.MeshBasicMaterial({ map: fallbackTex, toneMapped: false });
-  } else {
-    faceMat = new THREE.MeshBasicMaterial({ color: 0xFFFFFF });
   }
-  const face = add(new THREE.PlaneGeometry(o.w, o.h), faceMat, [0, 0, 0.044], { parent: g, cast: false });
+  const face = add(new THREE.PlaneGeometry(o.w, o.h), faceMat, [0, 0, 0.05], { parent: g, cast: false });
 
   const item = {
     ...o,
@@ -2810,7 +2741,7 @@ function nearestExhibit(p) {
     const dx = p.x - e.x, dz = p.z - e.z;
     const along = dx * e.nx + dz * e.nz;
     const lat = Math.abs(-dx * e.nz + dz * e.nx);
-    if (along > 0.25 && along < 2.9 && lat < Math.max(0.85, e.w / 2 + 0.25)) {
+    if (along > 0.25 && along < 3.0 && lat < Math.max(0.9, e.w / 2 + 0.25)) {
       const sc = along + lat * 1.4;
       if (sc < bs) { bs = sc; best = e; }
     }
@@ -2818,45 +2749,8 @@ function nearestExhibit(p) {
   return best;
 }
 
-// Helper for crisp tech info board canvas textures
-function infoScreen({ bg = ['#0B1528', '#1644A0'], kicker = '', title = '', big = '', sub = '', lines = [] }) {
-  return textTexture((g, W, H) => {
-    const gr = g.createLinearGradient(0, 0, W, H);
-    gr.addColorStop(0, bg[0]); gr.addColorStop(1, bg[1]);
-    g.fillStyle = gr; g.fillRect(0, 0, W, H);
-    // Tech grid accent
-    g.strokeStyle = 'rgba(255,255,255,0.06)'; g.lineWidth = 2;
-    for (let x = 0; x < W; x += 64) { g.beginPath(); g.moveTo(x, 0); g.lineTo(x, H); g.stroke(); }
-    for (let y = 0; y < H; y += 64) { g.beginPath(); g.moveTo(0, y); g.lineTo(W, y); g.stroke(); }
-    g.fillStyle = '#38BDF8'; g.fillRect(48, 42, 76, 8);
-    g.fillStyle = '#7DD3FC'; g.font = `800 26px ${FONT}`; g.textAlign = 'left'; g.textBaseline = 'alphabetic';
-    g.fillText(kicker, 48, 92);
-    g.fillStyle = '#FFFFFF'; g.font = `900 48px ${FONT}`;
-    const tLines = wrapLines(g, title, W - 96);
-    tLines.slice(0, 2).forEach((ln, i) => g.fillText(ln, 48, 158 + i * 58));
-    let curY = 168 + tLines.slice(0, 2).length * 56;
-    if (big) {
-      g.fillStyle = '#38BDF8'; g.font = `900 72px ${FONT}`;
-      g.fillText(big, 48, curY + 58);
-      curY += 92;
-    }
-    if (sub) {
-      g.fillStyle = '#DBEAFE'; g.font = `700 28px ${FONT}`;
-      wrapLines(g, sub, W - 96).slice(0, 2).forEach((ln, i) => g.fillText(ln, 48, curY + 26 + i * 38));
-      curY += 86;
-    }
-    if (lines.length) {
-      g.fillStyle = '#E2E8F0'; g.font = `600 25px ${FONT}`;
-      lines.slice(0, 4).forEach((ln, i) => g.fillText('• ' + ln, 48, curY + 18 + i * 40));
-    }
-    // Bottom CTA pill
-    g.fillStyle = 'rgba(255,255,255,0.14)'; roundRect(g, 48, H - 72, 270, 44, 22); g.fill();
-    g.fillStyle = '#FFFFFF'; g.font = `800 21px ${FONT}`; g.fillText('E 또는 클릭하여 자세히 보기 →', 68, H - 43);
-  }, 900, 560);
-}
-
 // ═══════════════════════════════════════════════════
-// 6. ROBOT NPC HELPER (AI CONCIERGE 'FLOW' & 'A-I')
+// 6. ANIMAL CROSSING STYLE MASCOT NPCs (IN SUIT!)
 // ═══════════════════════════════════════════════════
 function mPart(geo, mat, parent, pos = [0, 0, 0], shadow = true) {
   const x = new THREE.Mesh(geo, mat);
@@ -2865,292 +2759,310 @@ function mPart(geo, mat, parent, pos = [0, 0, 0], shadow = true) {
   return x;
 }
 
-function makeTechRobot(accentHex = PAL.cyan) {
+// 1F Reception Mascot: Cute Animal Crossing Bear Manager in AFLOW Suit!
+function makeSuitBear() {
   const root = new THREE.Group();
-  const white = matStd(0xF8FAFC, { roughness: 0.25, metalness: 0.15 });
-  const accent = matStd(accentHex, { roughness: 0.3, metalness: 0.35 });
-  const dark = matStd(PAL.blueDeep, { roughness: 0.2, metalness: 0.4 });
-  const eyeM = matGlow(0x38BDF8);
+  const fur = toon(0xD9B58F), light = toon(0xF7E8D2), dark = toon(0x3A2A22), pink = toon(0xF4B4AD);
+  const suit = toon(PAL.navy), shirt = toon(0xFFFFFF), tie = toon(PAL.blueSoft);
 
-  const body = mPart(new THREE.CapsuleGeometry(0.42, 0.38, 8, 20), white, root, [0, 1.05, 0]);
+  // Body in sharp tailored AFLOW navy blazer + white shirt + cobalt tie
+  const body = mPart(new THREE.CapsuleGeometry(0.44, 0.42, 8, 20), suit, root, [0, 1.15, 0]);
   body.scale.set(1, 1, 0.85);
-  mPart(new THREE.TorusGeometry(0.41, 0.055, 10, 32), accent, root, [0, 0.96, 0]).rotation.x = Math.PI / 2;
-  // Chest AFLOW badge
-  mPart(rbox(0.32, 0.12, 0.04, 0.02), accent, root, [0, 1.24, 0.37], false);
+  mPart(rbox(0.22, 0.44, 0.06, 0.02), shirt, root, [0, 1.38, 0.35], false);
+  mPart(rbox(0.08, 0.36, 0.07, 0.02), tie, root, [0, 1.34, 0.37], false);
+  // White AFLOW name badge
+  mPart(rbox(0.24, 0.11, 0.04, 0.02), toon(0xFFFFFF), root, [0.22, 1.42, 0.36], false);
 
-  const head = new THREE.Group(); head.position.y = 1.98; root.add(head);
-  mPart(rbox(1.02, 0.74, 0.8, 0.24), white, head);
-  mPart(rbox(0.84, 0.5, 0.06, 0.16), dark, head, [0, 0, 0.39]);
-  const eyes = [-1, 1].map(s => mPart(new THREE.CapsuleGeometry(0.055, 0.08, 6, 10), eyeM, head, [0.19 * s, 0.05, 0.43], false));
-  const smile = mPart(new THREE.TorusGeometry(0.085, 0.018, 8, 16, Math.PI), eyeM, head, [0, -0.09, 0.43], false);
-  smile.rotation.z = Math.PI;
-  [-1, 1].forEach(s => mPart(new THREE.CylinderGeometry(0.09, 0.09, 0.08, 16), accent, head, [0.53 * s, 0, 0]).rotation.z = Math.PI / 2);
-  mPart(new THREE.CylinderGeometry(0.02, 0.02, 0.28, 8), dark, head, [0, 0.48, 0]);
-  const bulb = mPart(new THREE.SphereGeometry(0.075, 16, 12), matGlow(PAL.cyanGlow), head, [0, 0.65, 0], false);
+  // Big round Animal Crossing bear head
+  const head = new THREE.Group(); head.position.y = 2.12; root.add(head);
+  mPart(new THREE.SphereGeometry(0.56, 36, 26), fur, head);
+  [-1, 1].forEach(s => {
+    mPart(new THREE.SphereGeometry(0.18, 18, 14), fur, head, [0.38 * s, 0.42, 0]);
+    const ie = mPart(new THREE.SphereGeometry(0.1, 14, 10), pink, head, [0.4 * s, 0.43, 0.09], false);
+    ie.scale.set(1, 1, 0.4);
+    const e = mPart(new THREE.SphereGeometry(0.058, 14, 10), dark, head, [0.2 * s, 0.07, 0.5], false);
+    e.scale.set(0.9, 1.15, 0.6);
+    mPart(new THREE.SphereGeometry(0.02, 8, 6), glow(0xFFFFFF), head, [0.2 * s + 0.018, 0.1, 0.538], false);
+    const b = mPart(new THREE.CircleGeometry(0.078, 20), new THREE.MeshBasicMaterial({ color: 0xF2A7A0, transparent: true, opacity: 0.48 }), head, [0.32 * s, -0.08, 0.44], false);
+    b.lookAt(b.position.clone().multiplyScalar(2));
+  });
+  const mz = mPart(new THREE.SphereGeometry(0.22, 20, 14), light, head, [0, -0.12, 0.44]); mz.scale.set(1.2, 0.85, 0.75);
+  const nose = mPart(new THREE.SphereGeometry(0.065, 14, 10), dark, head, [0, -0.06, 0.6], false); nose.scale.set(1.3, 0.9, 0.8);
+  const mouth = mPart(new THREE.TorusGeometry(0.052, 0.012, 8, 16, Math.PI), dark, head, [0, -0.15, 0.6], false);
+  mouth.rotation.z = Math.PI;
 
   const arms = [-1, 1].map(s => {
-    const p = new THREE.Group(); p.position.set(0.51 * s, 1.32, 0); root.add(p);
-    mPart(new THREE.CapsuleGeometry(0.095, 0.3, 6, 12), white, p, [0.03 * s, -0.25, 0]);
-    mPart(new THREE.SphereGeometry(0.115, 14, 10), accent, p, [0.04 * s, -0.5, 0]);
+    const p = new THREE.Group(); p.position.set(0.47 * s, 1.48, 0); root.add(p);
+    mPart(new THREE.CapsuleGeometry(0.13, 0.28, 6, 14), suit, p, [0.02 * s, -0.25, 0]);
+    mPart(new THREE.SphereGeometry(0.13, 14, 10), fur, p, [0.03 * s, -0.48, 0.02]);
     return p;
   });
-  const glow = mPart(new THREE.CircleGeometry(0.48, 32), new THREE.MeshBasicMaterial({ color: PAL.cyanGlow, transparent: true, opacity: 0.35 }), root, [0, 0.02, 0], false);
-  glow.rotation.x = -Math.PI / 2;
-  return { root, head, arms, eyes, bulb, body, glow };
+  [-1, 1].forEach(s => mPart(new THREE.CapsuleGeometry(0.15, 0.2, 6, 12), suit, root, [0.2 * s, 0.35, 0]));
+  return { root, head, arms, body };
+}
+
+// 4F AI Lab Mascot: Cute Rounded Animal Crossing-Style Helper Bot
+function makeCuteBot() {
+  const root = new THREE.Group();
+  const white = toon(0xFFFFFF), sky = toon(PAL.blueSoft), dark = toon(0x1E3563);
+  const body = mPart(new THREE.CapsuleGeometry(0.42, 0.35, 8, 20), white, root, [0, 1.05, 0]);
+  body.scale.set(1, 1, 0.85);
+  mPart(new THREE.TorusGeometry(0.4, 0.06, 10, 32), sky, root, [0, 0.95, 0]).rotation.x = Math.PI / 2;
+  const head = new THREE.Group(); head.position.y = 1.95; root.add(head);
+  mPart(rbox(1.0, 0.75, 0.8, 0.28), white, head);
+  mPart(rbox(0.82, 0.52, 0.05, 0.2), dark, head, [0, 0, 0.39]);
+  const eyeM = glow(0x7FF5DF);
+  const eyes = [-1, 1].map(s => mPart(new THREE.CapsuleGeometry(0.06, 0.08, 6, 10), eyeM, head, [0.18 * s, 0.05, 0.42], false));
+  const smile = mPart(new THREE.TorusGeometry(0.09, 0.02, 8, 16, Math.PI), eyeM, head, [0, -0.1, 0.42], false);
+  smile.rotation.z = Math.PI;
+  [-1, 1].forEach(s => mPart(new THREE.CylinderGeometry(0.1, 0.1, 0.08, 16), sky, head, [0.52 * s, 0, 0]).rotation.z = Math.PI / 2);
+  mPart(new THREE.CylinderGeometry(0.02, 0.02, 0.3, 8), dark, head, [0, 0.5, 0]);
+  const bulb = mPart(new THREE.SphereGeometry(0.08, 16, 12), glow(PAL.mustard), head, [0, 0.68, 0], false);
+  const arms = [-1, 1].map(s => {
+    const p = new THREE.Group(); p.position.set(0.5 * s, 1.3, 0); root.add(p);
+    mPart(new THREE.CapsuleGeometry(0.1, 0.3, 6, 12), white, p, [0.03 * s, -0.25, 0]);
+    mPart(new THREE.SphereGeometry(0.12, 14, 10), sky, p, [0.04 * s, -0.5, 0]);
+    return p;
+  });
+  const glowFloor = mPart(new THREE.CircleGeometry(0.45, 32), new THREE.MeshBasicMaterial({ color: PAL.cyan, transparent: true, opacity: 0.3 }), root, [0, 0.02, 0], false);
+  glowFloor.rotation.x = -Math.PI / 2;
+  return { root, head, arms, eyes, bulb, body, glow: glowFloor };
 }
 
 const bubbleTex = textTexture((g, W, H) => {
-  g.fillStyle = '#1644A0'; roundRect(g, 8, 8, W - 16, H - 46, 48); g.fill();
+  g.fillStyle = '#FFFFFF'; roundRect(g, 8, 8, W - 16, H - 46, 50); g.fill();
   g.beginPath(); g.moveTo(W / 2 - 20, H - 40); g.lineTo(W / 2, H - 6); g.lineTo(W / 2 + 20, H - 40); g.fill();
-  g.fillStyle = '#FFFFFF'; g.textAlign = 'center'; g.font = `900 84px ${FONT}`; g.fillText('AI', W / 2, (H - 38) / 2 + 32);
+  g.fillStyle = '#1644A0'; g.textAlign = 'center'; g.font = `900 96px ${FONT}`; g.fillText('!', W / 2, (H - 38) / 2 + 34);
 }, 200, 200);
 
-// Shared Ceiling Panel Lights Generator (reused across floors)
-function addFloorCeilingLights(yTop) {
-  [[-3.8, -3.5], [3.8, -3.5], [-3.8, -9.2], [3.8, -9.2]].forEach(([x, z]) => {
-    add(rbox(2.2, 0.05, 0.55, 0.02), matGlow(0xF8FCFF), [x, yTop - 0.03, z], { cast: false });
-    add(rbox(2.34, 0.03, 0.66, 0.02), matStd(PAL.metalLight), [x, yTop - 0.015, z], { cast: false });
-  });
-  add(rbox(4.2, 0.05, 0.16, 0.02), matGlow(PAL.cyanGlow), [0, yTop - 0.04, -6.3], { cast: false });
-}
+const noteTex = textTexture((g, W, H) => {
+  g.font = `900 120px ${FONT}`; g.textAlign = 'center'; g.textBaseline = 'middle';
+  g.lineWidth = 14; g.strokeStyle = '#FFFFFF'; g.strokeText('♪', W / 2, H / 2);
+  g.fillStyle = '#38BDF8'; g.fillText('♪', W / 2, H / 2);
+}, 160, 160);
+const noteSprite = new THREE.Sprite(new THREE.SpriteMaterial({ map: noteTex, transparent: true }));
+noteSprite.scale.set(0.52, 0.52, 1); noteSprite.visible = false; scene.add(noteSprite);
 
 // ═══════════════════════════════════════════════════
-// 7. 1F · LOBBY & COMPANY OVERVIEW
+// 7. 1F · SUNLIT STARTUP WELCOME LOBBY & VISION LOUNGE
 // ═══════════════════════════════════════════════════
 buildFloor = 0;
 VS[0] = scene.children.length;
 
-// Marble White Floor + Cobalt Blue Runner Carpet
-const marbleTex = textTexture((g, W, H) => {
-  g.fillStyle = '#F3F6FA'; g.fillRect(0, 0, W, H);
-  g.strokeStyle = '#DCE4F0'; g.lineWidth = 3;
-  for (let i = 0; i <= W; i += 128) {
-    g.beginPath(); g.moveTo(i, 0); g.lineTo(i, H); g.stroke();
-    g.beginPath(); g.moveTo(0, i); g.lineTo(W, i); g.stroke();
-  }
-}, 512, 512);
-marbleTex.wrapS = marbleTex.wrapT = THREE.RepeatWrapping;
-marbleTex.repeat.set(6, 5);
-add(new THREE.PlaneGeometry(BW * 2, BD + 0.4), matStd(0xFFFFFF, { map: marbleTex, roughness: 0.28, metalness: 0.05 }), [0, 0.012, -BD / 2 - 0.2], { cast: false }).rotation.x = -Math.PI / 2;
-add(rbox(BW * 2, 0.3, BD + 0.4, 0.04), matStd(0xF8FAFC), [0, FH + 0.15, -BD / 2 - 0.2], { cast: true, occ: true });
-add(rbox(3.4, 0.02, 10.6, 0.01), matStd(PAL.blue, { roughness: 0.78 }), [0, 0.02, -6.4], { cast: false });
-add(rbox(3.0, 0.025, 10.2, 0.01), matStd(0x1D4ED8, { roughness: 0.8 }), [0, 0.024, -6.4], { cast: false });
-addFloorCeilingLights(FH);
+// Warm Honey Oak Floor + Bright Ivory Ceiling + Cozy Sky-Blue Center Rug
+add(new THREE.PlaneGeometry(BW * 2, BD + 0.4), toon(0xFFFFFF, { map: oakFloorTex }), [0, 0.012, -BD / 2 - 0.2], { cast: false }).rotation.x = -Math.PI / 2;
+add(rbox(BW * 2, 0.3, BD + 0.4, 0.05), toon(0xFFFDF9), [0, FH + 0.15, -BD / 2 - 0.2], { cast: true, occ: true });
+add(rbox(4.6, 0.03, 5.8, 0.02), toon(PAL.bluePale), [0, 0.025, -5.8], { cast: false });
+add(rbox(3.8, 0.035, 5.0, 0.02), toon(0xEDF5FF), [0, 0.03, -5.8], { cast: false });
+addPendantLights(FH);
 
-// Active floor point lights (follow current floor)
-[[-3.6, -3.5], [3.6, -3.5], [-3.6, -9.2], [3.6, -9.2], [0, -6.4]].forEach(([x, z], idx) => {
-  const pl = new THREE.PointLight(idx === 4 ? 0xE0F2FE : 0xFFFFFF, idx === 4 ? 2.2 : 1.9, 13, 1.5);
-  pl.position.set(x, FH - 0.65, z);
+// Warm bright interior lights that move with current floor
+[[-3.6, -3.5], [3.6, -3.5], [-3.6, -9.2], [3.6, -9.2], [0, -6.2]].forEach(([x, z]) => {
+  const pl = new THREE.PointLight(0xFFF6E8, 2.1, 14, 1.45);
+  pl.position.set(x, FH - 0.8, z);
   scene.add(pl);
   floorLights.push(pl);
 });
 
-// Reception Desk + AI Concierge 'FLOW'
-add(rbox(3.2, 1.08, 1.0, 0.12), matStd(0xFFFFFF, { roughness: 0.25 }), [4.6, 0.54, -6.2]);
-add(rbox(3.3, 0.1, 1.15, 0.04), matStd(PAL.blueDeep, { metalness: 0.35 }), [4.6, 1.12, -6.2]);
-add(rbox(3.1, 0.05, 0.04, 0.02), matGlow(PAL.cyanGlow), [4.6, 1.02, -5.68], { cast: false });
+// Warm Wood-Slat Feature Wall behind Reception Bar
+addWoodSlats(4.5, 0, -8.3, 4.0, 3.8, 0);
+
+// Startup Café & Reception Desk + Bear Manager 'FLOW'
+add(rbox(3.3, 1.06, 1.0, 0.24), toon(0xFFFFFF), [4.5, 0.53, -6.0]);
+add(rbox(3.45, 0.12, 1.16, 0.06), toon(PAL.oak), [4.5, 1.12, -6.0]);
+// Cute espresso machine & takeaway cups on café reception bar
+add(rbox(0.45, 0.42, 0.36, 0.06), toon(PAL.blueSoft), [5.55, 1.38, -6.05]);
+add(new THREE.CylinderGeometry(0.05, 0.04, 0.14, 12), toon(0xFFFFFF), [5.1, 1.25, -5.85]);
+add(new THREE.CylinderGeometry(0.05, 0.04, 0.14, 12), toon(PAL.mustard), [4.95, 1.25, -5.88]);
 const deskTex = textTexture((g, W, H) => {
-  g.fillStyle = '#1644A0'; g.textAlign = 'center'; g.font = `900 66px ${FONT}`; g.fillText('AFLOW', W / 2, 118);
-  g.fillStyle = '#64748B'; g.font = `700 28px ${FONT}`; g.fillText('RECEPTION · AI CONCIERGE', W / 2, 170);
+  g.fillStyle = '#1644A0'; g.textAlign = 'center'; g.font = `900 72px ${FONT}`; g.fillText('AFLOW', W / 2, 118);
+  g.fillStyle = '#64748B'; g.font = `700 28px ${FONT}`; g.fillText('WELCOME LOUNGE', W / 2, 168);
 }, 512, 220);
-add(new THREE.PlaneGeometry(2.1, 0.72), new THREE.MeshBasicMaterial({ map: deskTex, transparent: true }), [4.6, 0.55, -5.68], { cast: false });
-solid(4.6, -6.2, 3.3, 1.2);
-solid(4.6, -7.2, 3.3, 1.2);
+add(new THREE.PlaneGeometry(2.1, 0.72), new THREE.MeshBasicMaterial({ map: deskTex, transparent: true }), [4.5, 0.56, -5.48], { cast: false });
+solid(4.5, -6.0, 3.4, 1.2);
+solid(4.5, -7.0, 3.4, 1.2);
 
-const concierge = makeTechRobot(PAL.blue);
-concierge.root.scale.setScalar(0.64);
-concierge.root.position.set(4.6, 0, -7.25);
-scene.add(concierge.root);
-const CONCIERGE_SPOT = new THREE.Vector3(4.6, 0, -4.95);
-const NPC_CONCIERGE = { name: 'AI 컨시어지 · FLOW', root: concierge.root, scripts: NPC_SCRIPTS.concierge, talked: false, waveT: 0 };
+const bear = makeSuitBear();
+bear.root.scale.setScalar(0.62);
+bear.root.position.set(4.5, 0, -7.05);
+scene.add(bear.root);
+const CONCIERGE_SPOT = new THREE.Vector3(4.5, 0, -4.85);
+const NPC_CONCIERGE = { name: '안내 매니저 · FLOW', root: bear.root, scripts: NPC_SCRIPTS.concierge, talked: false, waveT: 0 };
 const conciergeBubble = new THREE.Sprite(new THREE.SpriteMaterial({ map: bubbleTex }));
-conciergeBubble.scale.set(0.75, 0.75, 1);
-conciergeBubble.position.set(4.6, 2.25, -7.25);
+conciergeBubble.scale.set(0.76, 0.76, 1);
+conciergeBubble.position.set(4.5, 2.3, -7.05);
 scene.add(conciergeBubble);
-clickTargets.push({ mesh: concierge.body, floor: 0, onClick: () => openDialog(NPC_CONCIERGE) });
+clickTargets.push({ mesh: bear.body, floor: 0, onClick: () => openDialog(NPC_CONCIERGE) });
 
-// 3D Sculpted Growth Bar Chart Monument in Lobby (Left-Center: 25억 → 50억 → 160억 → 500억)
+// 3D Sculpted Growth Monument on Warm Oak Plinth (25억 → 50억 → 160억 → 2026 목표 500억)
 {
-  const bx = -4.6, bz = -9.2;
-  add(rbox(3.8, 0.24, 1.5, 0.06), matStd(PAL.blueDeep, { metalness: 0.35 }), [bx, 0.12, bz]);
-  add(rbox(3.7, 0.04, 1.42, 0.02), matGlow(PAL.cyanGlow), [bx, 0.25, bz], { cast: false });
+  const bx = -4.5, bz = -9.4;
+  add(rbox(3.8, 0.26, 1.45, 0.1), toon(PAL.oakLight), [bx, 0.13, bz]);
+  add(rbox(3.88, 0.06, 1.52, 0.03), toon(0xFFFFFF), [bx, 0.28, bz], { cast: false });
   const bars = [
-    { x: -1.25, h: 0.55, col: 0x94A3B8, yr: '2023', val: '25억' },
-    { x: -0.42, h: 0.95, col: 0x64748B, yr: '2024', val: '50억' },
-    { x: 0.42,  h: 1.75, col: PAL.blue, yr: '2025', val: '160억' },
-    { x: 1.25,  h: 2.35, col: PAL.cyan, yr: '2026목표', val: '500억' },
+    { x: -1.25, h: 0.55, col: 0xCBD5E1, yr: '2023', val: '25억' },
+    { x: -0.42, h: 0.95, col: 0x93C5FD, yr: '2024', val: '50억' },
+    { x: 0.42,  h: 1.72, col: PAL.blue, yr: '2025', val: '160억' },
+    { x: 1.25,  h: 2.25, col: PAL.cyan, yr: '2026목표', val: '500억' },
   ];
   bars.forEach(b => {
-    add(rbox(0.46, b.h, 0.46, 0.05), matStd(b.col, { roughness: 0.25, metalness: 0.2 }), [bx + b.x, 0.24 + b.h / 2, bz]);
+    add(rbox(0.46, b.h, 0.46, 0.08), toon(b.col), [bx + b.x, 0.3 + b.h / 2, bz]);
     const lb = textTexture((g, W, H) => {
-      g.fillStyle = '#0B1528'; roundRect(g, 4, 4, W - 8, H - 8, 18); g.fill();
-      g.fillStyle = b.col === PAL.cyan ? '#38BDF8' : '#FFFFFF';
+      g.fillStyle = '#FFFFFF'; roundRect(g, 4, 4, W - 8, H - 8, 22); g.fill();
+      g.strokeStyle = '#DBEAFE'; g.lineWidth = 4; roundRect(g, 6, 6, W - 12, H - 12, 20); g.stroke();
+      g.fillStyle = b.col === PAL.blue ? '#1644A0' : (b.col === PAL.cyan ? '#0284C7' : '#334155');
       g.textAlign = 'center'; g.font = `900 44px ${FONT}`; g.fillText(b.val, W / 2, 58);
-      g.fillStyle = '#94A3B8'; g.font = `700 24px ${FONT}`; g.fillText(b.yr, W / 2, 98);
+      g.fillStyle = '#64748B'; g.font = `700 24px ${FONT}`; g.fillText(b.yr, W / 2, 98);
     }, 220, 120);
-    add(new THREE.PlaneGeometry(0.76, 0.42), new THREE.MeshBasicMaterial({ map: lb }), [bx + b.x, 0.56 + b.h, bz + 0.05], { cast: false });
+    add(new THREE.PlaneGeometry(0.76, 0.42), new THREE.MeshBasicMaterial({ map: lb }), [bx + b.x, 0.62 + b.h, bz + 0.05], { cast: false });
   });
-  solid(bx, bz, 3.9, 1.6);
+  solid(bx, bz, 3.9, 1.55);
 }
 
-// 1F Left Wall Exhibits: Company Overview & Vision + Organization Chart
+// Startup Lounge Sofa + Pastel Throw Pillows + Coffee Table (Left front, interactive sit!)
+{
+  const sx = -4.6, sz = -3.8;
+  const sofaM = toon(0x88B4E8);
+  add(rbox(2.8, 0.48, 1.0, 0.2), sofaM, [sx, 0.44, sz]);
+  add(rbox(2.8, 0.88, 0.32, 0.14), sofaM, [sx, 0.82, sz - 0.42]);
+  [-1, 1].forEach(s => add(rbox(0.32, 0.72, 1.0, 0.14), sofaM, [sx + s * 1.4, 0.58, sz]));
+  // Warm startup throw pillows
+  const p1 = add(rbox(0.42, 0.38, 0.16, 0.08), toon(PAL.mustard), [sx - 0.82, 0.78, sz - 0.15]); p1.rotation.z = 0.18;
+  const p2 = add(rbox(0.42, 0.38, 0.16, 0.08), toon(PAL.mint), [sx + 0.82, 0.78, sz - 0.15]); p2.rotation.z = -0.18;
+  // Round white/oak coffee table
+  add(new THREE.CylinderGeometry(0.58, 0.58, 0.07, 24), toon(0xFFFFFF), [sx, 0.5, sz + 1.55]);
+  add(new THREE.CylinderGeometry(0.055, 0.055, 0.48, 10), toon(PAL.oak), [sx, 0.24, sz + 1.55]);
+  solid(sx, sz - 0.05, 3.0, 1.2);
+  solid(sx, sz + 1.55, 1.1, 1.1);
+}
+const SOFA_SEAT = {
+  spot: new THREE.Vector3(-4.6, 0, -2.9),
+  pos: new THREE.Vector3(-4.6, 0.04, -3.65),
+  exit: new THREE.Vector3(-4.6, 0, -2.75),
+  heading: 0, camYaw: 0.45
+};
+
+// 1F PDF Exhibits (p.1~p.5)
 const LX = -BW + 0.44, RX = BW - 0.44, FZ = -0.44, BZ = -BD + 0.05;
 
 addExhibit({
-  id: 'lobby_vision',
-  title: '회사 개요 & 성장 비전',
-  sub: '01 · COMPANY OVERVIEW & EXPANSION',
-  desc: '결과로 증명하는 성장 파트너 — 연 300% 성장을 만든 결과로 귀사의 온라인 사업부가 됩니다.',
-  pos: [LX, 2.0, -3.5], rot: Math.PI / 2, w: 3.2, h: 2.0,
-  screen: infoScreen({
-    bg: ['#0B1528', '#1644A0'],
-    kicker: '01 · AFLOW COMPANY OVERVIEW',
-    title: '결과로 증명하는 성장 파트너',
-    big: '25억 → 160억',
-    sub: '2025년 160억 돌파 (연 300% 성장) · 2026년 500억 목표',
-    lines: [`대표이사 ${COMPANY.ceo} | 설립일 ${COMPANY.founded}`, '사업영역: E-커머스 영업 / 유통 전문 기업']
-  }),
+  id: 'lobby_intro',
+  title: '회사 개요 및 목차 (PDF p.1~2)',
+  sub: '01 · COMPANY INTRODUCTION',
+  desc: '대표이사 이기룡 · 설립일 2018.08.22 · 사업영역 E-커머스 영업/유통',
+  slide: PDF_SLIDES.index,
+  pos: [LX, 2.05, -2.8], rot: Math.PI / 2, w: 3.1, h: 1.75,
   html: `
-    <div class="kpi-row">
-      <div class="kpi-box"><small>2023년 매출</small><strong>25억</strong></div>
-      <div class="kpi-box"><small>2024년 매출</small><strong>50억</strong></div>
-      <div class="kpi-box"><small>2025년 매출</small><strong>160억</strong></div>
-      <div class="kpi-box"><small>2026년 목표</small><strong>500억</strong></div>
-    </div>
-    <div class="vcard dark">
-      <h3>VISION · 결과로 증명하는 성장 파트너</h3>
-      <p style="font-size:16px;font-weight:800;color:#fff;margin-bottom:6px">연 300% 성장을 만든 "결과"가 있습니다.</p>
-      <p>${COMPANY.visionSub}</p>
-    </div>
+    <img class="hero-photo" src="${PDF_SLIDES.cover}" alt="회사소개서 표지">
+    <img class="hero-photo" src="${PDF_SLIDES.index}" alt="회사 개요 및 목차">
     <div class="vcard">
       <h3>회사 개요</h3>
       <ul>
         <li><b>기업명:</b> ${COMPANY.name} (${COMPANY.en})</li>
         <li><b>대표이사:</b> ${COMPANY.ceo}</li>
         <li><b>설립일:</b> ${COMPANY.founded}</li>
-        <li><b>사업영역:</b> ${COMPANY.business} (푸드, 패션, 리빙, 가전 등 폭넓은 카테고리)</li>
-        <li><b>본사 주소:</b> ${COMPANY.address}</li>
+        <li><b>사업영역:</b> ${COMPANY.business} (푸드, 패션, 리빙, 가전 등)</li>
       </ul>
     </div>
   `
 });
 
 addExhibit({
-  id: 'lobby_org',
-  title: '조직도 (ORGANIZATION)',
-  sub: '01 · 온라인 유통 A TO Z 전담 조직',
-  desc: '기획, 영업, 마케팅, 디자인, CS, 물류까지 원스톱으로 유기적 협업하는 조직 체계를 갖추고 있습니다.',
-  pos: [RX, 2.0, -3.4], rot: -Math.PI / 2, w: 3.1, h: 1.95,
-  screen: infoScreen({
-    bg: ['#0F2D6B', '#0284C7'],
-    kicker: 'ORGANIZATION · A TO Z',
-    title: '온라인 유통 전담 조직도',
-    sub: 'CEO 산하 기획실 · 경영지원팀 · 온라인사업본부 · 물류',
-    lines: ['신규영업사업부 / 영업1·2파트', '디자인파트 / CS파트 / 직영 3PL 물류']
-  }),
+  id: 'lobby_growth',
+  title: '비전 & 압도적인 성장세 (PDF p.4~5)',
+  sub: '01 · VISION & EXPANSION',
+  desc: '2023년 25억 → 2024년 50억 → 2025년 160억 달성 (연 300% 성장)',
+  slide: PDF_SLIDES.expansion,
+  pos: [LX, 2.05, -6.5], rot: Math.PI / 2, w: 3.1, h: 1.75,
   html: `
-    <div class="vcard dark">
-      <h3>CEO · 대표이사 이기룡</h3>
-      <p>온라인 유통 A TO Z (기획, 영업, 마케팅, CS, 물류) 통합 지휘 체계</p>
+    <img class="hero-photo" src="${PDF_SLIDES.vision}" alt="비전 25억에서 160억">
+    <img class="hero-photo" src="${PDF_SLIDES.expansion}" alt="매출 성장 그래프">
+    <div class="kpi-row">
+      <div class="kpi-box"><small>2023년</small><strong>25억</strong></div>
+      <div class="kpi-box"><small>2024년</small><strong>50억</strong></div>
+      <div class="kpi-box"><small>2025년 매출달성</small><strong>160억</strong></div>
+      <div class="kpi-box"><small>2026년 목표</small><strong>500억</strong></div>
     </div>
+  `
+});
+
+addExhibit({
+  id: 'lobby_org',
+  title: '조직도 — 온라인 유통 A TO Z (PDF p.3)',
+  sub: '01 · ORGANIZATION',
+  desc: '기획, 영업, 마케팅, CS, 물류까지 전담하는 온라인 사업부 조직 체계',
+  slide: PDF_SLIDES.org,
+  pos: [RX, 2.05, -3.1], rot: -Math.PI / 2, w: 3.2, h: 1.8,
+  html: `
+    <img class="hero-photo" src="${PDF_SLIDES.org}" alt="에이플로우 조직도">
     <div class="vcard">
-      <h3>경영 · 지원 · 물류 본부</h3>
-      <div class="tag-row">
-        <span>기획실</span><span>경영지원팀</span><span>물류 (3PL · 콜드체인)</span>
-      </div>
-    </div>
-    <div class="vcard">
-      <h3>온라인사업본부 산하 전문 파트</h3>
+      <h3>온라인 유통 A TO Z 전담 조직</h3>
       <ul>
+        <li><b>경영/지원/물류:</b> CEO · 기획실 · 경영지원팀 · 물류</li>
         ${ORG_CHART.teams.map(t => `<li><b>${t.name}:</b> ${t.sub}</li>`).join('')}
       </ul>
     </div>
   `
 });
 
-// Executive Lounge Sofa (Left front, interactive sit!)
-const sofaMat = matStd(PAL.blueMid, { roughness: 0.72 });
-add(rbox(2.7, 0.45, 0.96, 0.12), sofaMat, [-4.7, 0.42, -3.5]);
-add(rbox(2.7, 0.82, 0.28, 0.1), sofaMat, [-4.7, 0.78, -3.9]);
-[-1, 1].forEach(s => add(rbox(0.28, 0.68, 0.96, 0.1), sofaMat, [-4.7 + s * 1.35, 0.56, -3.5]));
-add(new THREE.CylinderGeometry(0.52, 0.52, 0.06, 24), matStd(0xFFFFFF), [-4.7, 0.5, -1.9]);
-add(new THREE.CylinderGeometry(0.05, 0.05, 0.48, 10), matStd(PAL.blueDeep), [-4.7, 0.24, -1.9]);
-solid(-4.7, -3.55, 2.9, 1.1);
-solid(-4.7, -1.9, 1.0, 1.0);
-const SOFA_SEAT = {
-  spot: new THREE.Vector3(-4.7, 0, -2.65),
-  pos: new THREE.Vector3(-4.7, 0.05, -3.35),
-  exit: new THREE.Vector3(-4.7, 0, -2.5),
-  heading: 0, camYaw: 0.45
-};
-
-// Lobby Digital Directory Board (Next to Elevator)
+// Bright Modern Floor Directory Board (Next to Elevator)
 const dirTex = textTexture((g, W, H) => {
-  const gr = g.createLinearGradient(0, 0, W, H);
-  gr.addColorStop(0, '#0B1528'); gr.addColorStop(1, '#132852');
-  g.fillStyle = gr; g.fillRect(0, 0, W, H);
+  g.fillStyle = '#FFFFFF'; g.fillRect(0, 0, W, H);
   g.fillStyle = '#1644A0'; g.fillRect(0, 0, W, 148);
   g.fillStyle = '#FFFFFF'; g.textAlign = 'center'; g.textBaseline = 'alphabetic';
-  g.font = `900 54px ${FONT}`; g.fillText('AFLOW TOWER', W / 2, 76);
-  g.fillStyle = '#7DD3FC'; g.font = `700 22px ${FONT}`; g.fillText('FLOOR DIRECTORY', W / 2, 118);
+  g.font = `900 52px ${FONT}`; g.fillText('AFLOW TOWER', W / 2, 78);
+  g.fillStyle = '#BAE6FD'; g.font = `700 22px ${FONT}`; g.fillText('FLOOR DIRECTORY', W / 2, 118);
 
   const rows = [...FLOORS_INFO].reverse();
-  const top = 175, rh = (H - top - 30) / rows.length;
+  const top = 176, rh = (H - top - 28) / rows.length;
   rows.forEach((f, i) => {
     const y = top + i * rh;
-    g.fillStyle = '#38BDF8'; g.textAlign = 'left'; g.textBaseline = 'middle';
-    g.font = `900 50px ${FONT}`; g.fillText(f.k, 38, y + rh / 2);
-    g.fillStyle = 'rgba(255,255,255,0.08)'; roundRect(g, 142, y + 14, W - 176, rh - 28, 16); g.fill();
-    g.fillStyle = '#FFFFFF'; g.font = `800 32px ${FONT}`; g.fillText(f.n, 170, y + rh / 2);
+    g.fillStyle = '#1644A0'; g.textAlign = 'left'; g.textBaseline = 'middle';
+    g.font = `900 48px ${FONT}`; g.fillText(f.k, 36, y + rh / 2);
+    g.fillStyle = '#EFF6FF'; roundRect(g, 138, y + 14, W - 168, rh - 28, 18); g.fill();
+    g.fillStyle = '#1E293B'; g.font = `800 31px ${FONT}`; g.fillText(f.n, 166, y + rh / 2);
   });
 }, 640, 820);
-add(rbox(1.62, 2.02, 0.08, 0.04), navyTrimMat, [-3.4, 1.85, BZ + 0.02], { cast: false });
-add(new THREE.PlaneGeometry(1.48, 1.88), new THREE.MeshBasicMaterial({ map: dirTex }), [-3.4, 1.85, BZ + 0.068], { cast: false });
+add(rbox(1.62, 2.04, 0.08, 0.06), toon(PAL.oak), [-3.3, 1.85, BZ + 0.02], { cast: false });
+add(new THREE.PlaneGeometry(1.48, 1.88), new THREE.MeshBasicMaterial({ map: dirTex }), [-3.3, 1.85, BZ + 0.068], { cast: false });
 
-// Lobby Corner Plants
-[[-6.3, -1.2], [6.3, -1.2], [-6.3, -11.6], [6.3, -11.6]].forEach(([x, z]) => {
-  add(rbox(0.75, 0.55, 0.75, 0.06), matStd(0xFFFFFF), [x, 0.275, z]);
-  add(new THREE.SphereGeometry(0.48, 16, 12), matStd(PAL.leaf), [x, 0.98, z]);
-  solid(x, z, 0.85, 0.85);
-});
+// Lush Indoor Greenery on 1F
+addPlant(-6.2, 0, -1.2, { potCol: PAL.pot, s: 1.05 });
+addPlant(6.2, 0, -1.2, { potCol: PAL.potWhite, s: 1.05 });
+addPlant(-6.2, 0, -11.6, { potCol: PAL.potWhite, s: 1.0 });
+addPlant(6.2, 0, -11.6, { potCol: PAL.pot, s: 1.0 });
 
 VE[0] = scene.children.length;
 
 // ═══════════════════════════════════════════════════
-// 8. GLASS & STAINLESS KOREAN ELEVATOR (ALL FLOORS)
+// 8. BRIGHT KOREAN ELEVATOR (REAL 3-SIDE MIRRORS)
 // ═══════════════════════════════════════════════════
 buildFloor = -1;
-const cabWallMat = matStd(0xE2EAF5, { metalness: 0.25, roughness: 0.35 });
+const cabWallMat = toon(0xF1F5FA);
 const CZ0 = -BD - 0.4, CZ1 = -BD - 4.4;
 wall(-2.7, -2.4, CZ1, CZ0, PH_TOP, cabWallMat, { cast: false });
 wall(2.4, 2.7, CZ1, CZ0, PH_TOP, cabWallMat, { cast: false });
 wall(-2.7, 2.7, CZ1 - 0.3, CZ1, PH_TOP, cabWallMat, { cast: false });
 
-const cab = new THREE.Group();
-scene.add(cab);
-ADD_PARENT = cab;
-const cabDoorM = matStd(0xCBD5E1, { metalness: 0.45, roughness: 0.28 });
+const cab = new THREE.Group(); scene.add(cab); ADD_PARENT = cab;
+const cabDoorM = toon(0xD8E4F2);
 const cabDoors = [-1, 1].map(sx => add(rbox(1.26, 2.8, 0.05, 0.01), cabDoorM, [sx * 0.62, 1.4, -BD - 0.48], { occ: true }));
-add(rbox(2.6, 0.04, 0.2, 0.01), matStd(0x64748B), [0, 0.02, -BD - 0.5], { cast: false });
+add(rbox(2.6, 0.04, 0.2, 0.01), toon(0x94A3B8), [0, 0.02, -BD - 0.5], { cast: false });
 add(rbox(4.8, 0.8, 0.05, 0.01), cabWallMat, [0, 3.18, -BD - 0.58], { cast: false });
 [-1, 1].forEach(sx => add(rbox(1.2, 2.8, 0.05, 0.01), cabWallMat, [sx * 1.82, 1.4, -BD - 0.58], { cast: false }));
-add(rbox(5.2, 0.28, 4.3, 0.04), matStd(0xF8FAFC), [0, 3.55, -BD - 2.5], { cast: false, occ: true });
-add(rbox(4.8, 0.04, 3.9, 0.02), matStd(0x1E293B, { roughness: 0.4 }), [0, 0.02, -BD - 2.55], { cast: false });
-add(rbox(2.8, 0.04, 2.4, 0.02), matGlow(0xF0F9FF), [0, 3.39, -BD - 2.5], { cast: false });
-const cabinLight = new THREE.PointLight(0xF0F9FF, 2.8, 6.5, 1.5);
-cabinLight.position.set(0, 3.1, -BD - 2.5);
-cab.add(cabinLight);
+add(rbox(5.2, 0.28, 4.3, 0.04), toon(0xFFFFFF), [0, 3.55, -BD - 2.5], { cast: false, occ: true });
+add(rbox(4.8, 0.04, 3.9, 0.02), toon(PAL.oakLight), [0, 0.02, -BD - 2.55], { cast: false });
+add(rbox(2.8, 0.04, 2.4, 0.02), glow(0xFFFDF5), [0, 3.39, -BD - 2.5], { cast: false });
+const cabinLight = new THREE.PointLight(0xFFFDF5, 2.8, 6.5, 1.5); cabinLight.position.set(0, 3.1, -BD - 2.5); cab.add(cabinLight);
 
-// Stainless Railings
-const steelM = matStd(0x94A3B8, { metalness: 0.7, roughness: 0.25 });
+const steelM = toon(0xB8C7D9);
 [-1, 1].forEach(sx => {
   add(rbox(0.04, 0.85, 3.7, 0.02), steelM, [sx * 2.36, 0.45, -BD - 2.5], { cast: false });
-  add(rbox(0.05, 0.05, 3.2, 0.02), steelM, [sx * 2.26, 0.96, -BD - 2.5], { cast: false });
+  add(rbox(0.05, 0.05, 3.2, 0.02), toon(PAL.oak), [sx * 2.26, 0.96, -BD - 2.5], { cast: false });
 });
 add(rbox(4.6, 0.85, 0.04, 0.02), steelM, [0, 0.45, CZ1 + 0.03], { cast: false });
-add(rbox(4.0, 0.05, 0.05, 0.02), steelM, [0, 0.96, CZ1 + 0.13], { cast: false });
+add(rbox(4.0, 0.05, 0.05, 0.02), toon(PAL.oak), [0, 0.96, CZ1 + 0.13], { cast: false });
 
-// Real 3-Side Reflector Mirrors
 const mirrors = [], mirrorStands = [];
 let mirrorDepth = 0;
 function makeMirror(w, h, pos, rotY) {
@@ -3159,13 +3071,13 @@ function makeMirror(w, h, pos, rotY) {
     clipBias: 0.003,
     textureWidth: Math.min(896, Math.round(innerWidth * dpr * 0.55)),
     textureHeight: Math.min(896, Math.round(innerHeight * dpr * 0.55)),
-    color: 0x9AA5B4,
+    color: 0xB8C2CE,
     multisample: 0
   });
   mr.position.set(...pos); mr.rotation.y = rotY;
   cab.add(mr); mirrors.push(mr);
 
-  const st = new THREE.Mesh(new THREE.PlaneGeometry(w, h), new THREE.MeshBasicMaterial({ color: 0xCBD5E1 }));
+  const st = new THREE.Mesh(new THREE.PlaneGeometry(w, h), new THREE.MeshBasicMaterial({ color: 0xD8E4F2 }));
   st.position.set(...pos); st.rotation.y = rotY; st.visible = false;
   cab.add(st); mirrorStands.push(st);
 
@@ -3188,12 +3100,11 @@ makeMirror(3.6, 1.8, [-2.37, 1.85, -BD - 2.5], Math.PI / 2);
 makeMirror(3.6, 1.8, [2.37, 1.85, -BD - 2.5], -Math.PI / 2);
 makeMirror(4.4, 1.8, [0, 1.85, CZ1 + 0.03], 0);
 
-// LED Dot-Matrix Floor Display (Cyan Tech Style)
 let curFloor = 0, arrow = '', arrowPhase = 0, litFloor = -1;
 const ledSrc = document.createElement('canvas'); ledSrc.width = 40; ledSrc.height = 16;
 const dispTex = textTexture((g, W, H) => {
-  g.fillStyle = '#070E1D'; roundRect(g, 0, 0, W, H, 24); g.fill();
-  const sg = ledSrc.getContext('2d'); sg.clearRect(0, 0, 40, 16);
+  g.fillStyle = '#0F1B33'; roundRect(g, 0, 0, W, H, 24); g.fill();
+  const sg = ledSrc.getContext('2d', { willReadFrequently: true }); sg.clearRect(0, 0, 40, 16);
   sg.fillStyle = '#fff'; sg.textBaseline = 'middle'; sg.textAlign = 'center';
   sg.font = 'bold 13px monospace'; sg.fillText(FLOORS_INFO[curFloor].k, arrow ? 26 : 20, 8.5);
   if (arrow) {
@@ -3207,26 +3118,24 @@ const dispTex = textTexture((g, W, H) => {
   const cw = (W - 36) / 40, ch = (H - 24) / 16;
   for (let y = 0; y < 16; y++) for (let x = 0; x < 40; x++) {
     const on = d[(y * 40 + x) * 4 + 3] > 110;
-    g.fillStyle = on ? '#38BDF8' : '#12223C';
+    g.fillStyle = on ? '#38BDF8' : '#1A2D4F';
     g.beginPath(); g.arc(18 + x * cw + cw / 2, 12 + y * ch + ch / 2, Math.min(cw, ch) * 0.36, 0, Math.PI * 2); g.fill();
   }
 }, 460, 190);
 const ledM = new THREE.MeshBasicMaterial({ map: dispTex });
-add(rbox(1.1, 0.5, 0.06, 0.06), navyTrimMat, [0, 3.08, CZ0 - 0.23], { cast: false });
+add(rbox(1.1, 0.5, 0.06, 0.06), blueTrimMat, [0, 3.08, CZ0 - 0.23], { cast: false });
 add(new THREE.PlaneGeometry(0.98, 0.4), ledM, [0, 3.08, CZ0 - 0.265], { cast: false }).rotation.y = Math.PI;
 
-// Inside Elevator Button Plate
 const btnTex = textTexture((g, W, H) => {
-  g.fillStyle = '#0F1B33'; roundRect(g, 0, 0, W, H, 24); g.fill();
+  g.fillStyle = '#EFF5FC'; roundRect(g, 0, 0, W, H, 24); g.fill();
   [...FLOORS_INFO].reverse().forEach((f, i) => {
     const fi = 4 - i, cy = 78 + i * 98, lit = fi === litFloor;
-    g.fillStyle = 'rgba(255,255,255,0.08)'; roundRect(g, 20, cy - 28, 254, 56, 16); g.fill();
-    g.fillStyle = '#E2E8F0'; g.textAlign = 'left'; g.textBaseline = 'middle'; g.font = `800 22px ${FONT}`;
+    g.fillStyle = '#FFFFFF'; roundRect(g, 20, cy - 28, 254, 56, 18); g.fill();
+    g.fillStyle = '#1E293B'; g.textAlign = 'left'; g.textBaseline = 'middle'; g.font = `800 22px ${FONT}`;
     g.fillText(f.n, 38, cy);
     const bx = W - 64;
-    g.fillStyle = lit ? '#38BDF8' : '#1E293B'; g.beginPath(); g.arc(bx, cy, 28, 0, Math.PI * 2); g.fill();
-    g.strokeStyle = lit ? '#FFFFFF' : '#475569'; g.lineWidth = 3; g.stroke();
-    g.fillStyle = lit ? '#0B1528' : '#FFFFFF'; g.textAlign = 'center'; g.font = `900 21px ${FONT}`;
+    g.fillStyle = lit ? '#1644A0' : '#DBEAFE'; g.beginPath(); g.arc(bx, cy, 28, 0, Math.PI * 2); g.fill();
+    g.fillStyle = lit ? '#FFFFFF' : '#1644A0'; g.textAlign = 'center'; g.font = `900 21px ${FONT}`;
     g.fillText(f.k, bx, cy + 1);
   });
 }, 440, 580);
@@ -3237,16 +3146,15 @@ const _btnW = new THREE.Vector3();
 ADD_PARENT = null;
 cab.traverse(o => { if (o.isMesh) o.receiveShadow = false; });
 
-// Hall Elevator Doors per Floor
 const halls = [];
 FY.forEach((y0, f) => {
   buildFloor = f;
-  add(rbox(2.5, 0.04, 0.4, 0.01), matStd(0x64748B), [0, y0 + 0.02, -BD - 0.2], { cast: false });
-  add(rbox(3.1, 0.24, 0.2, 0.04), navyTrimMat, [0, y0 + 2.92, -BD + 0.08], { cast: false });
-  [-1, 1].forEach(sx => add(rbox(0.24, 3.0, 0.2, 0.04), navyTrimMat, [sx * 1.38, y0 + 1.5, -BD + 0.08], { cast: false }));
-  add(rbox(0.32, 0.6, 0.06, 0.06), navyTrimMat, [1.9, y0 + 1.32, -BD + 0.04]);
-  const btn = add(new THREE.CircleGeometry(0.085, 24), new THREE.MeshBasicMaterial({ color: 0x94A3B8 }), [1.9, y0 + 1.38, -BD + 0.075], { cast: false });
-  add(rbox(1.1, 0.5, 0.06, 0.06), navyTrimMat, [0, y0 + 3.4, -BD + 0.04], { cast: false });
+  add(rbox(2.5, 0.04, 0.4, 0.01), toon(0xCBD5E1), [0, y0 + 0.02, -BD - 0.2], { cast: false });
+  add(rbox(3.1, 0.24, 0.2, 0.08), softBlueMat, [0, y0 + 2.92, -BD + 0.08], { cast: false });
+  [-1, 1].forEach(sx => add(rbox(0.24, 3.0, 0.2, 0.08), softBlueMat, [sx * 1.38, y0 + 1.5, -BD + 0.08], { cast: false }));
+  add(rbox(0.32, 0.6, 0.06, 0.08), toon(0xFFFFFF), [1.9, y0 + 1.32, -BD + 0.04]);
+  const btn = add(new THREE.CircleGeometry(0.085, 24), new THREE.MeshBasicMaterial({ color: 0x93C5FD }), [1.9, y0 + 1.38, -BD + 0.075], { cast: false });
+  add(rbox(1.1, 0.5, 0.06, 0.06), blueTrimMat, [0, y0 + 3.4, -BD + 0.04], { cast: false });
   add(new THREE.PlaneGeometry(0.98, 0.4), ledM, [0, y0 + 3.4, -BD + 0.075], { cast: false });
   const doors = [-1, 1].map(sx => add(rbox(1.24, 2.8, 0.08, 0.02), cabDoorM, [sx * 0.62, y0 + 1.4, -BD - 0.2], { occ: true }));
   const col = solid(0, -BD - 0.2, 2.5, 0.3);
@@ -3254,366 +3162,296 @@ FY.forEach((y0, f) => {
 });
 
 // ═══════════════════════════════════════════════════
-// 9. 2F · CORE EDGE & AUTHORIZED PARTNERS GALLERY
+// 9. 2F · BRIGHT STARTUP STUDIO — CORE EDGE & PARTNERS (PDF p.6~9, 15)
 // ═══════════════════════════════════════════════════
 buildFloor = 1;
 VS[1] = scene.children.length;
 const Y2 = FY[1];
 
-add(new THREE.PlaneGeometry(BW * 2, BD + 0.4), matStd(0xF1F5FA, { roughness: 0.4 }), [0, Y2 + 0.012, -BD / 2 - 0.2], { cast: false }).rotation.x = -Math.PI / 2;
-add(rbox(BW * 2, 0.3, BD + 0.4, 0.04), matStd(0xF8FAFC), [0, 2 * FH + 0.15, -BD / 2 - 0.2], { cast: true, occ: true });
-add(rbox(4.8, 0.02, 7.2, 0.01), matStd(0xDBEAFE, { roughness: 0.8 }), [0, Y2 + 0.022, -6.5], { cast: false });
+add(new THREE.PlaneGeometry(BW * 2, BD + 0.4), toon(0xFFFFFF, { map: oakFloorTex }), [0, Y2 + 0.012, -BD / 2 - 0.2], { cast: false }).rotation.x = -Math.PI / 2;
+add(rbox(BW * 2, 0.3, BD + 0.4, 0.05), toon(0xFFFDF9), [0, 2 * FH + 0.15, -BD / 2 - 0.2], { cast: true, occ: true });
+add(new THREE.CircleGeometry(2.5, 48), toon(0xDDF3EB), [0, Y2 + 0.02, -9.2], { cast: false }).rotation.x = -Math.PI / 2;
+add(new THREE.CircleGeometry(1.9, 48), toon(0xECF9F4), [0, Y2 + 0.024, -9.2], { cast: false }).rotation.x = -Math.PI / 2;
 solid(0, -0.2, 3.0, 0.4);
-addFloorCeilingLights(2 * FH);
+addPendantLights(2 * FH);
 
-// Left Wall: 4 Core Edges (우리는 단순 판매 대행사가 아닙니다)
-CORE_EDGES.forEach((edge, i) => {
-  addExhibit({
-    id: edge.id,
-    title: edge.title,
-    sub: edge.sub,
-    desc: edge.bullets.join(' · '),
-    photo: edge.img,
-    pos: [LX, Y2 + 1.9, -2.1 - i * 2.8], rot: Math.PI / 2, w: 2.35, h: 1.52,
-    html: `
-      <img class="hero-photo" src="${edge.img}" alt="${edge.title}">
-      <div class="vcard">
-        <h3>핵심 수행 영역</h3>
-        <ul>${edge.bullets.map(b => `<li>${b}</li>`).join('')}</ul>
-        <div class="tag-row">${edge.tags.map(t => `<span>${t}</span>`).join('')}</div>
-      </div>
-      <div class="vcard">
-        <h3>실무 현장 포토</h3>
-        <div class="photo-grid">
-          ${edge.photos.map(ph => `<figure><img src="${ph.img}" alt="${ph.cap}"><figcaption>${ph.cap}</figcaption></figure>`).join('')}
-        </div>
-      </div>
-    `
-  });
-});
-makePlate('CORE EDGE · 4대 핵심역량', 3.4, 0.44, [LX + 0.03, Y2 + 3.35, -6.3], Math.PI / 2, { bg: '#1644A0' });
-
-// Right Wall: 6 Official Authorized Partners (2 rows / 3 panels or 3 grouped panels)
-const partnerGroups = [
-  { id: 'pt_grp1', items: [OFFICIAL_PARTNERS[0], OFFICIAL_PARTNERS[1]], title: '이랜드 · 동광인터내셔널', kicker: 'OFFICIAL PARTNER 01~02' },
-  { id: 'pt_grp2', items: [OFFICIAL_PARTNERS[2], OFFICIAL_PARTNERS[3]], title: '(주)꼬망스 · JC패밀리', kicker: 'OFFICIAL PARTNER 03~04' },
-  { id: 'pt_grp3', items: [OFFICIAL_PARTNERS[4], OFFICIAL_PARTNERS[5]], title: '농협안심축산 · ROOM.9', kicker: 'OFFICIAL PARTNER 05~06' },
-];
-partnerGroups.forEach((pg, i) => {
-  addExhibit({
-    id: pg.id,
-    title: `공식 파트너사 · ${pg.title}`,
-    sub: 'AUTHORIZED PARTNER OF AFLOW COMPANY',
-    desc: '주요 대기업 및 브랜드 본사와 공식 사입·위탁 벤더 및 전용사용권 계약을 통해 운영을 총괄합니다.',
-    pos: [RX, Y2 + 1.9, -2.7 - i * 3.55], rot: -Math.PI / 2, w: 3.0, h: 1.85,
-    screen: infoScreen({
-      bg: ['#0B1528', '#1644A0'],
-      kicker: pg.kicker,
-      title: pg.title,
-      lines: pg.items.map(it => `${it.name} (${it.period}): ${it.brands}`)
-    }),
-    html: `
-      ${pg.items.map(it => `
-        <div class="vcard">
-          <h3>${it.name} <span style="font-size:12px;color:#0284C7;margin-left:6px">${it.period}</span></h3>
-          <p style="font-weight:800;color:#0F172A;margin-bottom:6px">${it.contract}</p>
-          <p><b>운영 브랜드:</b> ${it.brands}</p>
-        </div>
-      `).join('')}
-      <div class="vcard dark">
-        <h3>전체 공식 파트너사 6곳</h3>
-        <p>${OFFICIAL_PARTNERS.map(p => p.name).join(' · ')}</p>
-      </div>
-    `
-  });
-});
-makePlate('공식 파트너사 (AUTHORIZED PARTNERS)', 4.2, 0.44, [RX - 0.03, Y2 + 3.35, -6.2], -Math.PI / 2, { bg: '#0F2D6B' });
-
-// Center Island Display Wall: Fashion & Food Brand Portfolio + 30+ Platforms
-add(rbox(5.4, 2.75, 0.36, 0.08), matStd(PAL.blueDeep, { metalness: 0.3 }), [0, Y2 + 1.38, -6.4], { occ: true });
-solid(0, -6.4, 5.5, 0.45);
-
-const brandWallHTML = `
-  <div class="vcard">
-    <h3>의류 (FASHION) 운영 브랜드</h3>
-    <div class="tag-row">${PARTNER_CATEGORIES.fashion.map(b => `<span>${b}</span>`).join('')}</div>
-  </div>
-  <div class="vcard">
-    <h3>식품 (FOOD) 운영 브랜드</h3>
-    <div class="tag-row">${PARTNER_CATEGORIES.food.map(b => `<span>${b}</span>`).join('')}</div>
-  </div>
-  <div class="vcard">
-    <h3>주요 브랜드 로고 월</h3>
-    <div class="brand-wall">
-      ${BRAND_LOGOS.map(([n, inv]) => `<div class="brand-chip"><img src="assets/brands/brand_${String(n).padStart(2, '0')}.png" class="${inv ? 'inv' : ''}" alt="Partner logo" loading="lazy"></div>`).join('')}
-    </div>
-  </div>
-`;
-
+// Left Wall: EDGE (PDF p.6) & HOW Core Areas (PDF p.15)
 addExhibit({
-  id: 'brands_fashion_food',
-  title: '패션 · 식품 운영 브랜드 포트폴리오',
-  sub: 'PARTNERS · 파트너사의 성장이 우리의 전문성입니다',
-  desc: '슈펜, 뉴발란스키즈, GUESS KIDS, SOUP, NFL, 농협안심축산, 설악추어탕 등 38개+ 핵심 브랜드 운영',
-  pos: [0, Y2 + 1.5, -6.18], rot: 0, w: 4.6, h: 1.95,
-  screen: infoScreen({
-    bg: ['#0B1528', '#0F2D6B'],
-    kicker: 'FASHION & FOOD BRANDS',
-    title: '파트너사의 성장이 우리의 전문성',
-    big: '38+ BRANDS',
-    sub: '패션(슈펜·뉴발란스키즈·게스키즈·SOUP·NFL 등) & 식품(농협안심축산·설악추어탕·하늘돼지)'
-  }),
-  html: brandWallHTML
-});
-
-addExhibit({
-  id: 'channels_30',
-  title: '30여 개 제휴 플랫폼 유통망',
-  sub: 'HOW · PERFORMANCE · MARKETING · LOGISTICS',
-  desc: '11번가, G마켓, 옥션, GS SHOP, CJ ONSTYLE, 톡딜, 롯데온, 스마트스토어, 하프클럽 등 전방위 유통망',
-  pos: [0, Y2 + 1.5, -6.62], rot: Math.PI, w: 4.6, h: 1.95,
-  screen: infoScreen({
-    bg: ['#1644A0', '#00A3E0'],
-    kicker: 'MULTI-CHANNEL DISTRIBUTION',
-    title: '30여 개 제휴 플랫폼 통합 유통망',
-    big: '30+ CHANNELS',
-    sub: '11번가 · G마켓 · 옥션 · GS SHOP · CJ ONSTYLE · 카카오쇼핑 LIVE · 롯데온 · 스마트스토어'
-  }),
+  id: 'edge_4pillars',
+  title: '4대 핵심역량 — 우리는 단순 판매 대행사가 아닙니다 (PDF p.6)',
+  sub: 'EDGE · 상품기획 · 마케팅 · 3PL 물류 · CS',
+  desc: '상품기획, 마케팅(SEO/라이브), 물류(3PL), 고객서비스(CS) 원스톱 통합 운영',
+  slide: PDF_SLIDES.edge,
+  pos: [LX, Y2 + 2.0, -3.5], rot: Math.PI / 2, w: 3.4, h: 1.92,
   html: `
-    <div class="vcard dark">
-      <h3>이커머스 운영의 모든 핵심 영역 통합</h3>
-      <p>단일 채널 의존이 아닌 국내 주요 오픈마켓·종합몰·버티컬몰·라이브커머스 30여 개 채널을 동시 최적화 운영합니다.</p>
-    </div>
+    <img class="hero-photo" src="${PDF_SLIDES.edge}" alt="4대 핵심역량">
+    ${CORE_EDGES[0].pillars.map(p => `
+      <div class="vcard">
+        <h3>${p.name}</h3>
+        <ul>${p.bullets.map(b => `<li>${b}</li>`).join('')}</ul>
+      </div>
+    `).join('')}
+  `
+});
+
+addExhibit({
+  id: 'how_channels',
+  title: '이커머스 운영의 모든 핵심 영역 (PDF p.15)',
+  sub: 'HOW · 30여 개 제휴 플랫폼 · 마케팅 · 물류',
+  desc: '30여 개 제휴 플랫폼 유통망 · 전문 디지털 마케팅 · 3PL 및 냉장/냉동 물류 시스템',
+  slide: PDF_SLIDES.howCore,
+  pos: [LX, Y2 + 2.0, -8.3], rot: Math.PI / 2, w: 3.4, h: 1.92,
+  html: `
+    <img class="hero-photo" src="${PDF_SLIDES.howCore}" alt="30여 개 제휴 플랫폼 유통망">
     <div class="vcard">
-      <h3>주요 제휴 플랫폼</h3>
-      <div class="tag-row">${PARTNER_CATEGORIES.platforms.map(ch => `<span>${ch}</span>`).join('')}</div>
-    </div>
-    <div class="vcard">
-      <h3>3대 운영 축</h3>
+      <h3>주요 제휴 플랫폼 및 핵심 역량</h3>
       <ul>
-        <li><b>PERFORMANCE:</b> 30여 개 제휴 플랫폼 유통망 최적화</li>
+        <li><b>PERFORMANCE:</b> 30여 개 제휴 플랫폼 유통망 (11번가, GS SHOP, CJ ONSTYLE, 톡딜, 롯데온, 스마트스토어, G마켓, 하프클럽, 옥션 등)</li>
         <li><b>MARKETING:</b> 전문 마케터를 통한 디지털 마케팅 (SEO, SNS, 카카오쇼핑 LIVE)</li>
         <li><b>LOGISTICS:</b> 3PL 및 냉장/냉동 물류 시스템</li>
       </ul>
+      <div class="tag-row">${PARTNER_CATEGORIES.platforms.map(p => `<span>${p}</span>`).join('')}</div>
+    </div>
+  `
+});
+makePlate('CORE EDGE & 30+ CHANNELS', 3.6, 0.42, [LX + 0.03, Y2 + 3.45, -5.9], Math.PI / 2, { bg: '#1644A0' });
+
+// Right Wall: Official Partners (PDF p.7) + Fashion (PDF p.8) + Food (PDF p.9)
+addExhibit({
+  id: 'partners_official',
+  title: '에이플로우 컴퍼니의 공식 파트너사 (PDF p.7)',
+  sub: 'AUTHORIZED PARTNER OF AFLOW COMPANY',
+  desc: '이랜드 · 동광인터내셔널 · (주)꼬망스 · JC FAMILY · 농협안심축산 · ROOM.9',
+  slide: PDF_SLIDES.official,
+  pos: [RX, Y2 + 2.0, -2.6], rot: -Math.PI / 2, w: 3.1, h: 1.75,
+  html: `
+    <img class="hero-photo" src="${PDF_SLIDES.official}" alt="공식 파트너사">
+    ${OFFICIAL_PARTNERS.map(p => `
+      <div class="vcard">
+        <h3>${p.name} <span style="font-size:12px;color:#2563EB;margin-left:6px">${p.period}</span></h3>
+        <p style="font-weight:800;color:#0F172A;margin-bottom:4px">${p.contract}</p>
+        <p style="font-size:13px">운영브랜드: ${p.brands}</p>
+      </div>
+    `).join('')}
+  `
+});
+
+addExhibit({
+  id: 'partners_fashion',
+  title: '파트너 브랜드 — 의류 (FASHION) (PDF p.8)',
+  sub: 'PARTNERS · 의류 브랜드 라인업',
+  desc: '슈펜, 뉴발란스키즈, GUESS KIDS, 스파오, SOUP, NFL, 르까프, 에고이스트 등',
+  slide: PDF_SLIDES.fashion,
+  pos: [RX, Y2 + 2.0, -6.2], rot: -Math.PI / 2, w: 3.1, h: 1.75,
+  html: `
+    <img class="hero-photo" src="${PDF_SLIDES.fashion}" alt="의류 파트너 브랜드">
+    <div class="vcard">
+      <h3>의류 (FASHION) 운영 브랜드</h3>
+      <div class="tag-row">${PARTNER_CATEGORIES.fashion.map(b => `<span>${b}</span>`).join('')}</div>
     </div>
   `
 });
 
-// Front Wall Banner
-makePlate('2F 핵심역량 · 공식 파트너사', 4.4, 0.55, [-4.3, Y2 + 3.25, BZ + 0.04], 0, { bg: '#1644A0', size: 60 });
+addExhibit({
+  id: 'partners_food',
+  title: '파트너 브랜드 — 식품 (FOOD) (PDF p.9)',
+  sub: 'PARTNERS · 식품 브랜드 라인업',
+  desc: '농협안심한돈·한우·오리·닭·계란, 투다리, 남가네 설악추어탕, 남씨보은, 하늘돼지',
+  slide: PDF_SLIDES.food,
+  pos: [RX, Y2 + 2.0, -9.8], rot: -Math.PI / 2, w: 3.1, h: 1.75,
+  html: `
+    <img class="hero-photo" src="${PDF_SLIDES.food}" alt="식품 파트너 브랜드">
+    <div class="vcard">
+      <h3>식품 (FOOD) 운영 브랜드</h3>
+      <div class="tag-row">${PARTNER_CATEGORIES.food.map(b => `<span>${b}</span>`).join('')}</div>
+    </div>
+  `
+});
+makePlate('공식 파트너사 · 패션 & 식품 브랜드', 4.2, 0.42, [RX - 0.03, Y2 + 3.45, -6.2], -Math.PI / 2, { bg: '#2563EB' });
+
+// Bright Startup Open-Office Workstations in Center + Lush Plants
+addStartupDesk(-1.5, Y2, -5.8, 0, PAL.blueSoft);
+addStartupDesk(1.5, Y2, -5.8, Math.PI, PAL.mint);
+addPlant(-6.1, Y2, -1.1, { potCol: PAL.potWhite });
+addPlant(6.1, Y2, -1.1, { potCol: PAL.pot });
+addPlant(-6.1, Y2, -11.5, { potCol: PAL.pot });
+makePlate('2F 핵심역량 · 파트너 스튜디오', 4.2, 0.52, [-4.2, Y2 + 3.25, BZ + 0.04], 0, { bg: '#1644A0', size: 58 });
 
 VE[1] = scene.children.length;
 
 // ═══════════════════════════════════════════════════
-// 10. 3F · CASE STUDIES & 11ST AWARDS HALL
+// 10. 3F · CASE STUDIES & 11ST AWARDS BOUTIQUE LOUNGE (PDF p.10~14)
 // ═══════════════════════════════════════════════════
 buildFloor = 2;
 VS[2] = scene.children.length;
 const Y3 = FY[2];
 
-// Sleek Executive Dark-Slate Accent Gallery Floor
-add(new THREE.PlaneGeometry(BW * 2, BD + 0.4), matStd(0xE8EEF6, { roughness: 0.35 }), [0, Y3 + 0.012, -BD / 2 - 0.2], { cast: false }).rotation.x = -Math.PI / 2;
-add(rbox(BW * 2, 0.3, BD + 0.4, 0.04), matStd(0xF8FAFC), [0, 3 * FH + 0.15, -BD / 2 - 0.2], { cast: true, occ: true });
-add(rbox(5.8, 0.025, 5.2, 0.01), matStd(PAL.blueDeep, { roughness: 0.65 }), [0, Y3 + 0.022, -6.4], { cast: false });
+add(new THREE.PlaneGeometry(BW * 2, BD + 0.4), toon(0xFFFFFF, { map: oakFloorTex }), [0, Y3 + 0.012, -BD / 2 - 0.2], { cast: false }).rotation.x = -Math.PI / 2;
+add(rbox(BW * 2, 0.3, BD + 0.4, 0.05), toon(0xFFFDF9), [0, 3 * FH + 0.15, -BD / 2 - 0.2], { cast: true, occ: true });
+add(rbox(5.6, 0.03, 5.2, 0.02), toon(PAL.bluePale), [0, Y3 + 0.024, -6.4], { cast: false });
 solid(0, -0.2, 3.0, 0.4);
-addFloorCeilingLights(3 * FH);
+addPendantLights(3 * FH);
 
-// Centerpiece 3D Award Pedestal: 11번가 2025 고객 최다 PICK 감사패!
+// Centerpiece Bright White & Oak Pedestal: 11번가 2025 고객 최다 PICK 감사패 (PDF p.14)
 {
   const px = 0, pz = -6.4;
-  add(new THREE.CylinderGeometry(1.05, 1.18, 0.95, 32), matStd(PAL.blueDeep, { metalness: 0.35, roughness: 0.3 }), [px, Y3 + 0.475, pz]);
-  add(new THREE.CylinderGeometry(1.08, 1.08, 0.05, 32), matGlow(PAL.cyanGlow), [px, Y3 + 0.96, pz], { cast: false });
-  // Sculpted Golden #1 Trophy Replica on Pedestal
-  const goldM = matStd(PAL.gold, { metalness: 0.85, roughness: 0.22 });
-  const silverM = matStd(0xE2E8F0, { metalness: 0.85, roughness: 0.2 });
-  add(new THREE.CylinderGeometry(0.42, 0.46, 0.12, 28), matStd(0x1E1B18, { roughness: 0.2 }), [px, Y3 + 1.04, pz]);
-  add(rbox(0.28, 0.96, 0.12, 0.02), goldM, [px + 0.12, Y3 + 1.56, pz]);
-  add(rbox(0.24, 0.56, 0.12, 0.02), silverM, [px - 0.12, Y3 + 1.36, pz]);
-  // Transparent museum showcase glass cube
-  add(rbox(1.3, 1.45, 1.3, 0.03), matGlass(0xE0F2FE, 0.18), [px, Y3 + 1.72, pz], { cast: false });
+  add(new THREE.CylinderGeometry(1.05, 1.15, 0.92, 32), toon(0xFFFFFF), [px, Y3 + 0.46, pz]);
+  add(new THREE.CylinderGeometry(1.1, 1.1, 0.08, 32), toon(PAL.oak), [px, Y3 + 0.94, pz]);
+  // Golden #1 Trophy Sculpture
+  add(new THREE.CylinderGeometry(0.42, 0.46, 0.12, 28), toon(0x3B2B23), [px, Y3 + 1.04, pz]);
+  add(rbox(0.28, 0.96, 0.12, 0.03), toon(PAL.gold), [px + 0.12, Y3 + 1.56, pz]);
+  add(rbox(0.24, 0.56, 0.12, 0.03), toon(0xE2E8F0), [px - 0.12, Y3 + 1.36, pz]);
+  add(rbox(1.32, 1.45, 1.32, 0.04), glassM(0xE0F2FE, 0.2), [px, Y3 + 1.72, pz], { cast: false });
   solid(px, pz, 2.2, 2.2);
 
-  // Interactive Exhibit Screen mounted facing elevator arrival (-z)
   addExhibit({
     id: AWARD_11ST.id,
     title: AWARD_11ST.title,
     sub: AWARD_11ST.sub,
     desc: AWARD_11ST.desc,
-    photo: AWARD_11ST.img,
-    pos: [px, Y3 + 1.7, pz - 0.68], rot: Math.PI, w: 1.25, h: 0.92, accentCol: PAL.gold,
+    slide: AWARD_11ST.slide,
+    pos: [px, Y3 + 1.72, pz - 0.68], rot: Math.PI, w: 1.42, h: 0.86, frameCol: PAL.gold,
     html: `
-      <img class="hero-photo" src="${AWARD_11ST.img}" alt="${AWARD_11ST.title}" style="max-height:380px;object-fit:contain;background:#0B1528">
+      <img class="hero-photo" src="${AWARD_11ST.slide}" alt="11번가 고객 최다 PICK 어워즈">
       <div class="vcard dark">
         <h3>11번가 최대 PICK 감사패 수여</h3>
         <p style="font-size:16px;font-weight:800;color:#fff;margin-bottom:6px">2025년 고객 최다 선택 파트너사 선정</p>
         <p>${AWARD_11ST.desc}</p>
       </div>
+      <div class="vcard"><p style="font-size:13px;color:#64748B">${AWARD_11ST.note}</p></div>
+    `
+  });
+  makePlate('2025 11번가 고객 최다 PICK 감사패', 2.0, 0.32, [px, Y3 + 0.52, pz - 1.12], Math.PI, { bg: '#1644A0', fg: '#FDE68A', size: 34 });
+}
+
+// 4 Large Backlit PDF Case Study Exhibits (Left 2 + Right 2 = PDF p.10, 11, 12, 13)
+const casePositions = [
+  { x: LX, z: -3.5, rot: Math.PI / 2 },
+  { x: LX, z: -8.3, rot: Math.PI / 2 },
+  { x: RX, z: -3.5, rot: -Math.PI / 2 },
+  { x: RX, z: -8.3, rot: -Math.PI / 2 },
+];
+CASE_STUDIES.forEach((cs, i) => {
+  const pos = casePositions[i];
+  addExhibit({
+    id: cs.id,
+    title: `${cs.brand} (${cs.badge})`,
+    sub: `CASE STUDY · ${cs.channel}`,
+    desc: cs.headline,
+    slide: cs.slide,
+    pos: [pos.x, Y3 + 2.0, pos.z], rot: pos.rot, w: 3.55, h: 2.0,
+    html: `
+      <img class="hero-photo" src="${cs.slide}" alt="${cs.brand}">
+      <div class="kpi-row">
+        ${cs.metrics.map(m => `<div class="kpi-box"><small>${m.k}</small><strong>${m.v}</strong></div>`).join('')}
+      </div>
       <div class="vcard">
-        <p style="font-size:13px;color:#64748B">${AWARD_11ST.note}</p>
+        <h3>핵심 성과 (${cs.channel})</h3>
+        <ul>${cs.points.map(p => `<li>${p}</li>`).join('')}</ul>
       </div>
     `
   });
-  makePlate('2025 11번가 고객 최다 PICK 어워즈', 1.8, 0.3, [px, Y3 + 0.55, pz - 1.12], Math.PI, { bg: '#1644A0', fg: '#FDE68A', size: 36 });
-}
+});
+makePlate('CASE STUDY · 패션 · 키즈 · 스포츠 성과', 4.0, 0.42, [LX + 0.03, Y3 + 3.45, -5.9], Math.PI / 2, { bg: '#1644A0' });
+makePlate('CASE STUDY · 식품 · 신선 카테고리 성과', 4.0, 0.42, [RX - 0.03, Y3 + 3.45, -5.9], -Math.PI / 2, { bg: '#0284C7' });
 
-// 6 Case Study Backlit Gallery Displays (Left Wall 3 + Right Wall 3)
-CASE_STUDIES.forEach((cs, idx) => {
-  const isLeft = idx < 3;
-  const slot = idx % 3;
-  const x = isLeft ? LX : RX;
-  const rot = isLeft ? Math.PI / 2 : -Math.PI / 2;
-  const z = -2.4 - slot * 3.5;
-
-  // Overlay card canvas combining real photo vibe + crisp metrics banner on wall
-  const csHtml = `
-    <img class="hero-photo" src="${cs.img}" alt="${cs.brand}">
-    <div class="kpi-row">
-      ${cs.metrics.map(m => `<div class="kpi-box"><small>${m.k}</small><strong>${m.v}</strong></div>`).join('')}
-    </div>
-    <div class="vcard">
-      <h3>핵심 성과 요약 (${cs.channel})</h3>
-      <ul>${cs.points.map(p => `<li>${p}</li>`).join('')}</ul>
-    </div>
-  `;
-
-  addExhibit({
-    id: cs.id,
-    title: `${cs.brand} — ${cs.badge}`,
-    sub: `CASE STUDY · ${cs.channel}`,
-    desc: cs.headline,
-    photo: cs.img,
-    pos: [x, Y3 + 1.95, z], rot, w: 2.95, h: 1.85,
-    html: csHtml
-  });
-
-  // Floating title caption strip beneath each case study photo
-  makePlate(`${cs.brand} · ${cs.badge}`, 2.95, 0.36, [x + (isLeft ? 0.04 : -0.04), Y3 + 0.82, z], rot, { bg: '#0B1528', fg: '#7DD3FC', size: 42 });
+// Cozy Startup Beanbags + Live Commerce Broadcast Camera Corner (Interactive REC viewfinder!)
+[[-2.0, -2.0, PAL.mint], [2.0, -2.0, PAL.mustard]].forEach(([x, z, c]) => {
+  const b = add(new THREE.SphereGeometry(0.56, 22, 14), toon(c), [x, Y3 + 0.32, z]);
+  b.scale.set(1.15, 0.58, 1.15);
+  solid(x, z, 1.1, 1.1);
 });
 
-makePlate('CASE STUDY · 패션 · 키즈 성공사례', 3.8, 0.42, [LX + 0.03, Y3 + 3.4, -5.9], Math.PI / 2, { bg: '#1644A0' });
-makePlate('CASE STUDY · 스포츠 · 푸드 성공사례', 3.8, 0.42, [RX - 0.03, Y3 + 3.4, -5.9], -Math.PI / 2, { bg: '#0078C8' });
-
-// Live Commerce Studio Broadcast Camera Corner (Front-Left of 3F, interactive REC viewfinder!)
 const CAM_SPOT = { x: -4.4, z: -10.8 };
 {
   const cx = CAM_SPOT.x, cz = CAM_SPOT.z, headY = Y3 + 1.22;
-  const camDark = matStd(0x0F172A, { metalness: 0.5, roughness: 0.3 });
-  const legM = matStd(0x475569, { metalness: 0.6 });
+  const camDark = toon(0x2C3A4E), legM = toon(0x64748B);
   const T = new THREE.Vector3(cx, headY, cz);
   [0, 2 * Math.PI / 3, 4 * Math.PI / 3].forEach(a => {
-    const F = new THREE.Vector3(cx + Math.sin(a) * 0.48, Y3 + 0.02, cz + Math.cos(a) * 0.48);
+    const F = new THREE.Vector3(cx + Math.sin(a) * 0.46, Y3 + 0.02, cz + Math.cos(a) * 0.46);
     const leg = add(new THREE.CylinderGeometry(0.022, 0.028, T.distanceTo(F), 8), legM, [(T.x + F.x) / 2, (T.y + F.y) / 2, (T.z + F.z) / 2]);
     leg.quaternion.setFromUnitVectors(new THREE.Vector3(0, 1, 0), F.clone().sub(T).normalize());
   });
-  add(rbox(0.46, 0.3, 0.28, 0.05), camDark, [cx, headY + 0.32, cz]);
+  add(rbox(0.46, 0.3, 0.28, 0.06), camDark, [cx, headY + 0.32, cz]);
   const lens = add(new THREE.CylinderGeometry(0.1, 0.11, 0.24, 24), camDark, [cx, headY + 0.32, cz + 0.24]);
   lens.rotation.x = Math.PI / 2;
-  add(new THREE.CircleGeometry(0.075, 24), matGlow(PAL.cyanGlow), [cx, headY + 0.32, cz + 0.365], { cast: false });
-  add(new THREE.SphereGeometry(0.025, 10, 8), matGlow(0xEF4444), [cx + 0.17, headY + 0.42, cz + 0.145], { cast: false });
+  add(new THREE.CircleGeometry(0.075, 24), glow(PAL.cyan), [cx, headY + 0.32, cz + 0.365], { cast: false });
+  add(new THREE.SphereGeometry(0.026, 10, 8), glow(0xFF5252), [cx + 0.17, headY + 0.42, cz + 0.145], { cast: false });
   solid(cx, cz, 0.9, 0.9);
 }
 
-// Front Wall Overview Banner
-addExhibit({
-  id: 'case_summary_wall',
-  title: '라이브커머스 & 퍼포먼스 통합 실적',
-  sub: '3F AWARDS & CASE STUDY SUMMARY',
-  desc: '11번가 · G마켓 · 카카오쇼핑 LIVE에서 증명한 에이플로우의 완판 파이프라인',
-  pos: [0, Y3 + 2.0, FZ], rot: Math.PI, w: 4.8, h: 2.35,
-  screen: infoScreen({
-    bg: ['#0B1528', '#1644A0'],
-    kicker: 'PROVEN E-COMMERCE RESULTS',
-    title: '파트너사의 압도적 성과가 전문성입니다',
-    big: '전환율 7.0% · 10억+',
-    sub: '뉴발란스키즈 3개월 10억 · NFL 라이브 1.2억 · 설악추어탕 600만팩 · 하늘돼지 333%↑'
-  }),
-  html: `
-    <div class="vcard dark">
-      <h3>주요 6대 성공사례 한눈에 보기</h3>
-      <p>각 브랜드의 카테고리 특성에 맞춘 상품기획 · 라이브커머스 · 3PL 물류 결합 성과입니다.</p>
-    </div>
-    ${CASE_STUDIES.map(c => `
-      <div class="vcard">
-        <h3>${c.brand} <span style="color:#0078C8;font-size:12.5px">· ${c.badge}</span></h3>
-        <p>${c.headline}</p>
-      </div>
-    `).join('')}
-  `
-});
-makePlate('3F 성공사례 · 어워즈 홀', 3.8, 0.52, [-4.3, Y3 + 3.25, BZ + 0.04], 0, { bg: '#0F2D6B', size: 60 });
+addPlant(-6.1, Y3, -1.1, { potCol: PAL.pot });
+addPlant(6.1, Y3, -1.1, { potCol: PAL.potWhite });
+makePlate('3F 성공사례 · 어워즈 라운지', 4.0, 0.52, [-4.2, Y3 + 3.25, BZ + 0.04], 0, { bg: '#0284C7', size: 58 });
 
 VE[2] = scene.children.length;
 
 // ═══════════════════════════════════════════════════
-// 11. 4F · AI VISUAL ENGINE & SMART 3PL TECH LAB
+// 11. 4F · BRIGHT AI VISUAL STUDIO & 2026 STRATEGY LAB (PDF p.16~17)
 // ═══════════════════════════════════════════════════
 buildFloor = 3;
 VS[3] = scene.children.length;
 const Y4 = FY[3];
 
-// Clean Tech Grid Floor
 const labGridTex = textTexture((g, W, H) => {
-  g.fillStyle = '#EAF2FA'; g.fillRect(0, 0, W, H);
-  g.strokeStyle = '#CBE0F5'; g.lineWidth = 3;
+  g.fillStyle = '#F2F8FD'; g.fillRect(0, 0, W, H);
+  g.strokeStyle = '#D5E7F7'; g.lineWidth = 3;
   for (let i = 0; i <= W; i += 64) {
     g.beginPath(); g.moveTo(i, 0); g.lineTo(i, H); g.stroke();
     g.beginPath(); g.moveTo(0, i); g.lineTo(W, i); g.stroke();
   }
 }, 512, 512);
 labGridTex.wrapS = labGridTex.wrapT = THREE.RepeatWrapping;
-labGridTex.repeat.set(8, 7);
-add(new THREE.PlaneGeometry(BW * 2, BD + 0.4), matStd(0xFFFFFF, { map: labGridTex, roughness: 0.38 }), [0, Y4 + 0.012, -BD / 2 - 0.2], { cast: false }).rotation.x = -Math.PI / 2;
-add(rbox(BW * 2 - 0.1, 0.3, BD + 0.3, 0.04), matStd(0xF8FAFC), [0, BH - 0.14, -BD / 2 - 0.2], { cast: false, occ: true });
+labGridTex.repeat.set(7, 6);
+add(new THREE.PlaneGeometry(BW * 2, BD + 0.4), toon(0xFFFFFF, { map: labGridTex }), [0, Y4 + 0.012, -BD / 2 - 0.2], { cast: false }).rotation.x = -Math.PI / 2;
+add(rbox(BW * 2 - 0.1, 0.3, BD + 0.3, 0.05), toon(0xFFFDF9), [0, BH - 0.14, -BD / 2 - 0.2], { cast: false, occ: true });
 solid(0, -0.2, 3.0, 0.4);
 
-// Cyan Linear Tech Ceiling Lights
-[-4.0, 0, 4.0].forEach(x => {
-  add(rbox(0.2, 0.05, 10.2, 0.02), matGlow(0xE0F7FF), [x, BH - 0.34, -6.3], { cast: false });
-  add(rbox(0.32, 0.03, 10.3, 0.02), blueTrimMat, [x, BH - 0.3, -6.3], { cast: false });
+[-3.8, 0, 3.8].forEach(x => {
+  add(rbox(0.24, 0.05, 9.8, 0.03), glow(0xFFFDF9), [x, BH - 0.34, -6.3], { cast: false });
+  add(rbox(0.36, 0.03, 9.9, 0.02), softBlueMat, [x, BH - 0.3, -6.3], { cast: false });
 });
 
-// AI Director Robot NPC 'A-I'
-const aiBot = makeTechRobot(PAL.cyan);
-aiBot.root.scale.setScalar(0.64);
+// Cute AI Companion NPC 'A-I'
+const aiBot = makeCuteBot();
+aiBot.root.scale.setScalar(0.62);
 aiBot.root.position.set(3.2, Y4, -10.2);
 aiBot.root.rotation.y = -0.5;
 scene.add(aiBot.root);
 const AIBOT_SPOT = new THREE.Vector3(2.8, 0, -9.2);
 solid(3.2, -10.2, 0.9, 0.9);
-const NPC_AIBOT = { name: 'AI 전략 어시스턴트 · A-I', root: aiBot.root, scripts: NPC_SCRIPTS.aiDirector, talked: false, waveT: 0 };
+const NPC_AIBOT = { name: 'AI 매니저 · A-I', root: aiBot.root, scripts: NPC_SCRIPTS.aiDirector, talked: false, waveT: 0 };
 const aiBubble = new THREE.Sprite(new THREE.SpriteMaterial({ map: bubbleTex }));
 aiBubble.scale.set(0.72, 0.72, 1);
 scene.add(aiBubble);
 clickTargets.push({ mesh: aiBot.body, floor: 3, onClick: () => openDialog(NPC_AIBOT) });
 
-// Center Smart 3PL Fulfillment Conveyor Simulation (Interactive Auto vs Manual Toggle!)
+// Bright Friendly Smart 3PL Conveyor Simulation
 const lab = { auto: true, boxes: [], shipped: 0, spawnT: 0 };
 {
-  const z0 = -5.8, len = 8.0;
-  // Main Belt + Dual Outbound Lanes (Fashion/Ambient vs Cold-Chain)
-  add(rbox(len, 0.16, 1.15, 0.05), navyTrimMat, [0, Y4 + 0.82, z0], { occ: true });
-  add(rbox(len - 0.15, 0.04, 0.92, 0.02), matStd(0x334155), [0, Y4 + 0.92, z0], { cast: false });
-  [-3.2, 0, 3.2].forEach(x => {
-    [-0.45, 0.45].forEach(dz => add(new THREE.CylinderGeometry(0.05, 0.05, 0.82, 8), steelM, [x, Y4 + 0.41, z0 + dz]));
+  const z0 = -5.8, len = 7.6;
+  add(rbox(len, 0.16, 1.15, 0.06), toon(0xFFFFFF), [0, Y4 + 0.82, z0], { occ: true });
+  add(rbox(len - 0.14, 0.04, 0.92, 0.02), toon(0x7DA7D9), [0, Y4 + 0.92, z0], { cast: false });
+  [-3.0, 0, 3.0].forEach(x => {
+    [-0.44, 0.44].forEach(dz => add(new THREE.CylinderGeometry(0.05, 0.05, 0.82, 8), toon(PAL.oak), [x, Y4 + 0.41, z0 + dz]));
   });
-  // AI Vision Scanner Arch in Center
-  [-0.65, 0.65].forEach(dz => add(rbox(0.24, 1.55, 0.14, 0.03), blueTrimMat, [0.2, Y4 + 1.58, z0 + dz]));
-  add(rbox(0.32, 0.22, 1.48, 0.04), navyTrimMat, [0.2, Y4 + 2.38, z0]);
-  add(rbox(0.08, 0.05, 1.25, 0.02), matGlow(PAL.cyanGlow), [0.2, Y4 + 2.25, z0], { cast: false });
-  // Outbound Dock Bin at Right End
-  add(rbox(1.1, 0.85, 1.4, 0.08), matStd(PAL.blue, { roughness: 0.35 }), [len / 2 + 0.6, Y4 + 0.425, z0]);
-  solid(0.2, z0, len + 1.6, 1.5);
+  // Bright Cobalt AI Scanner Gate
+  [-0.65, 0.65].forEach(dz => add(rbox(0.24, 1.5, 0.14, 0.06), softBlueMat, [0.2, Y4 + 1.55, z0 + dz]));
+  add(rbox(0.32, 0.24, 1.48, 0.08), blueTrimMat, [0.2, Y4 + 2.34, z0]);
+  add(rbox(0.08, 0.05, 1.24, 0.02), glow(0x7FF5DF), [0.2, Y4 + 2.21, z0], { cast: false });
+  add(rbox(1.05, 0.84, 1.38, 0.1), toon(PAL.mint), [len / 2 + 0.56, Y4 + 0.42, z0]);
+  solid(0.2, z0, len + 1.5, 1.5);
 }
 
 const labHud = document.getElementById('labHud');
 function updateLabHud() {
-  labHud.innerHTML = `<b class="${lab.auto ? 'on' : 'off'}">${lab.auto ? 'AFLOW 스마트 3PL 가동 중' : '일반 수동 출고 비교 중'}</b><span class="sep"></span><span>실시간 출고 처리: <strong>${lab.shipped}건</strong></span><span class="sep"></span><span class="k"><kbd>E</kbd>모드 전환</span>`;
+  labHud.innerHTML = `<b class="${lab.auto ? 'on' : 'off'}">${lab.auto ? 'AFLOW 스마트 3PL 가동 중' : '일반 수동 물류 비교 중'}</b><span class="sep"></span><span>출고 처리: <strong>${lab.shipped}건</strong></span><span class="sep"></span><span class="k"><kbd>E</kbd>모드 전환</span>`;
 }
 function toggleLabAuto() {
   lab.auto = !lab.auto;
   updateLabHud();
   playChime(lab.auto ? 740 : 440, 0.15);
-  toast(lab.auto ? 'AFLOW 스마트 3PL 자동화 가동! (고속 바코드 스캔 · 당일 출고)' : '일반 수동 물류 속도와 비교 중입니다.');
+  toast(lab.auto ? 'AFLOW 스마트 3PL 가동! (고속 WMS 스캔 · 당일 출고)' : '일반 수동 물류 속도와 비교 중입니다.');
 }
 function updateLab(dt) {
   if (playerFloor !== 3) { labHud.classList.remove('show'); return; }
@@ -3623,21 +3461,18 @@ function updateLab(dt) {
   if (lab.spawnT <= 0 && lab.boxes.length < 7) {
     lab.spawnT = interval;
     const isCold = Math.random() > 0.5;
-    const b = new THREE.Mesh(
-      rbox(0.46, 0.36, 0.46, 0.04),
-      matStd(isCold ? 0x38BDF8 : 0xD9A978, { roughness: 0.45 })
-    );
-    b.position.set(-3.7, Y4 + 1.12, -5.8);
-    b.userData = { x: -3.7, isCold };
+    const b = new THREE.Mesh(rbox(0.45, 0.35, 0.45, 0.05), toon(isCold ? 0x7DD3FC : 0xE6BD8E));
+    b.position.set(-3.5, Y4 + 1.12, -5.8);
+    b.userData = { x: -3.5, isCold };
     floorGroups[3].add(b);
     lab.boxes.push(b);
   }
-  const spd = lab.auto ? 2.45 : 0.72;
+  const spd = lab.auto ? 2.4 : 0.72;
   for (let i = lab.boxes.length - 1; i >= 0; i--) {
     const b = lab.boxes[i];
     b.userData.x += spd * dt;
     b.position.x = b.userData.x;
-    if (b.userData.x > 3.95) {
+    if (b.userData.x > 3.75) {
       floorGroups[3].remove(b);
       lab.boxes.splice(i, 1);
       lab.shipped++;
@@ -3646,80 +3481,35 @@ function updateLab(dt) {
   }
 }
 
-// Left Wall: AI Visual Engine Gallery (기술은 도구일 뿐, 결과는 전문가가 만듭니다)
-AI_ENGINE.gallery.slice(0, 4).forEach((item, i) => {
-  addExhibit({
-    id: item.id,
-    title: `AI 비주얼 엔진 · ${item.title}`,
-    sub: 'AI VISUAL ENGINE · ' + item.brands,
-    desc: AI_ENGINE.quote,
-    photo: item.img,
-    pos: [LX, Y4 + 1.9, -2.1 - i * 2.8], rot: Math.PI / 2, w: 2.35, h: 1.55,
-    html: `
-      <img class="hero-photo" src="${item.img}" alt="${item.title}">
-      <div class="vcard dark">
-        <h3>${AI_ENGINE.title}</h3>
-        <p>${AI_ENGINE.quote}</p>
-      </div>
-      <div class="vcard">
-        <h3>적용 카테고리 &amp; 파이프라인 툴</h3>
-        <p><b>카테고리:</b> ${item.title} (${item.brands})</p>
-        <div class="tag-row">${AI_ENGINE.tools.map(t => `<span>${t}</span>`).join('')}</div>
-      </div>
-    `
-  });
-});
-makePlate('AI VISUAL ENGINE · 무한한 콘텐츠 생산력', 4.4, 0.44, [LX + 0.03, Y4 + 3.4, -6.3], Math.PI / 2, { bg: '#0284C7' });
-
-// Right Wall: 2026 Business Plan & 500억 Goal (4 Pillars)
-PLAN_2026.forEach((pl, i) => {
-  addExhibit({
-    id: `plan2026_${pl.num}`,
-    title: `${pl.num}. ${pl.title}`,
-    sub: '2026년 사업계획 및 목표 · AFLOW COMPANY',
-    desc: pl.items[0],
-    pos: [RX, Y4 + 1.9, -2.1 - i * 2.8], rot: -Math.PI / 2, w: 2.45, h: 1.55,
-    screen: infoScreen({
-      bg: i === 3 ? ['#1644A0', '#00A3E0'] : ['#0B1528', '#1644A0'],
-      kicker: `2026 STRATEGIC PLAN ${pl.num}`,
-      title: pl.title,
-      big: i === 3 ? '160억 → 500억' : '',
-      lines: pl.items
-    }),
-    html: `
-      <div class="vcard dark">
-        <h3>2026년 핵심 전략 ${pl.num}</h3>
-        <p style="font-size:17px;font-weight:900;color:#fff">${pl.title}</p>
-      </div>
-      <div class="vcard">
-        <h3>세부 실행 과제</h3>
-        <ul>${pl.items.map(it => `<li>${it}</li>`).join('')}</ul>
-      </div>
-    `
-  });
-});
-makePlate('2026년 사업계획 · 거래액 500억 목표', 4.4, 0.44, [RX - 0.03, Y4 + 3.4, -6.3], -Math.PI / 2, { bg: '#1644A0' });
-
-// Front Wall: AI Visual + 2026 Scale-Up Blueprint Board
+// Left Wall: AI Visual Engine (PDF p.16)
 addExhibit({
-  id: 'lab_master_board',
-  title: 'AI 비주얼 엔진 & 2026년 500억 로드맵',
-  sub: '4F AI & SMART 3PL LAB',
-  desc: AI_ENGINE.title,
-  pos: [0, Y4 + 2.0, FZ], rot: Math.PI, w: 4.8, h: 2.35,
-  screen: infoScreen({
-    bg: ['#0B1528', '#0284C7'],
-    kicker: 'HOW & 2026 VISION',
-    title: '기술은 도구일 뿐, 결과는 전문가가 만듭니다',
-    big: '2026 목표 500억',
-    sub: 'AI 비주얼 엔진(ChatGPT·Gemini·Firefly·Midjourney) × 300%+ 초고속 성장'
-  }),
+  id: 'ai_visual_engine',
+  title: 'AI 비주얼 엔진 — 기술은 도구일 뿐, 결과는 전문가가 만듭니다 (PDF p.16)',
+  sub: 'HOW · AI VISUAL ENGINE',
+  desc: 'ChatGPT · Gemini · Adobe Firefly · Midjourney 기반 무한한 콘텐츠 생산력',
+  slide: PDF_SLIDES.howAI,
+  pos: [LX, Y4 + 2.05, -5.8], rot: Math.PI / 2, w: 4.4, h: 2.48,
   html: `
+    <img class="hero-photo" src="${PDF_SLIDES.howAI}" alt="AI 비주얼 엔진">
     <div class="vcard dark">
       <h3>${AI_ENGINE.title}</h3>
       <p>${AI_ENGINE.quote}</p>
-      <div class="tag-row">${AI_ENGINE.tools.map(t => `<span style="background:rgba(255,255,255,0.16);color:#fff">${t}</span>`).join('')}</div>
+      <div class="tag-row">${AI_ENGINE.tools.map(t => `<span style="background:rgba(255,255,255,0.18);color:#fff">${t}</span>`).join('')}</div>
     </div>
+  `
+});
+makePlate('AI VISUAL ENGINE (PDF p.16)', 3.6, 0.42, [LX + 0.03, Y4 + 3.55, -5.8], Math.PI / 2, { bg: '#0EA5E9' });
+
+// Right Wall: 2026 Business Plan & 500억 Goal (PDF p.17)
+addExhibit({
+  id: 'plan_2026_master',
+  title: '2026년 사업계획 및 목표 — 500억 달성 (PDF p.17)',
+  sub: 'AFLOW COMPANY · 2026 STRATEGIC PLAN',
+  desc: '2025년 160억 → 2026년 500억 목표로 거래액 300% 이상 성장',
+  slide: PDF_SLIDES.plan2026,
+  pos: [RX, Y4 + 2.05, -5.8], rot: -Math.PI / 2, w: 4.4, h: 2.48,
+  html: `
+    <img class="hero-photo" src="${PDF_SLIDES.plan2026}" alt="2026년 사업계획 및 목표">
     ${PLAN_2026.map(p => `
       <div class="vcard">
         <h3>${p.num}. ${p.title}</h3>
@@ -3728,53 +3518,73 @@ addExhibit({
     `).join('')}
   `
 });
-makePlate('4F AI 비주얼 · 2026 사업계획', 4.2, 0.52, [-4.2, Y4 + 3.25, BZ + 0.04], 0, { bg: '#0284C7', size: 60 });
+makePlate('2026년 사업계획 · 목표 500억 (PDF p.17)', 4.2, 0.42, [RX - 0.03, Y4 + 3.55, -5.8], -Math.PI / 2, { bg: '#1644A0' });
+
+// Front Wall: Bright Growth Summary Board
+addExhibit({
+  id: 'lab_growth_summary',
+  title: '2023~2026 성장 로드맵 (25억 → 500억)',
+  sub: '4F STRATEGY OVERVIEW',
+  desc: '2023년 25억 → 2024년 50억 → 2025년 160억 → 2026년 500억 목표',
+  pos: [0, Y4 + 2.0, FZ], rot: Math.PI, w: 4.6, h: 2.25,
+  screen: infoScreen({
+    kicker: 'AFLOW COMPANY GROWTH TARGET',
+    title: '2026년 거래액 500억 목표 (300%+ 성장)',
+    big: '160억 → 500억',
+    sub: '유통 경쟁력 고도화 · 신규 카테고리 확장 · B2B/라이선스 협업 확대'
+  }),
+  html: `
+    <img class="hero-photo" src="${PDF_SLIDES.expansion}" alt="매출 성장">
+    <img class="hero-photo" src="${PDF_SLIDES.plan2026}" alt="2026 사업계획">
+  `
+});
+
+addPlant(-6.1, Y4, -1.1, { potCol: PAL.potWhite });
+addPlant(6.1, Y4, -1.1, { potCol: PAL.pot });
+makePlate('4F AI 비주얼 · 2026 전략 랩', 4.2, 0.52, [-4.2, Y4 + 3.25, BZ + 0.04], 0, { bg: '#0EA5E9', size: 58 });
 
 VE[3] = scene.children.length;
 
 // ═══════════════════════════════════════════════════
-// 12. R · SKY LOUNGE & PARTNERSHIP CONTACT
+// 12. R · SUNLIT SKY GARDEN TERRACE & CONTACT (PDF p.18)
 // ═══════════════════════════════════════════════════
 buildFloor = 4;
 VS[4] = scene.children.length;
 const YR = FY[4];
 
-// Penthouse Front Side Walls
 wall(-2.7, -1.25, -BD - 0.4, -BD, PH_TOP - BH, wallMat, { y0: BH });
 wall(1.25, 2.7, -BD - 0.4, -BD, PH_TOP - BH, wallMat, { y0: BH });
-add(rbox(5.6, 0.45, 4.6, 0.08), blueTrimMat, [0, PH_TOP + 0.22, -BD - 2.4]);
+add(rbox(5.6, 0.45, 4.6, 0.14), softBlueMat, [0, PH_TOP + 0.22, -BD - 2.4]);
 
-// Warm Architectural Timber Sky Deck
+// Warm Cedar Deck
 const deckTex = textTexture((g, W, H) => {
   for (let i = 0; i < 8; i++) {
-    g.fillStyle = i % 2 ? '#C8A582' : '#BC9773';
+    g.fillStyle = i % 2 ? '#DFBE98' : '#D5B086';
     g.fillRect(0, i * H / 8, W, H / 8);
-    g.fillStyle = 'rgba(0,0,0,0.09)'; g.fillRect(0, i * H / 8, W, 3);
+    g.fillStyle = 'rgba(130, 88, 48, 0.12)'; g.fillRect(0, i * H / 8, W, 3);
   }
 }, 256, 256);
 deckTex.wrapS = deckTex.wrapT = THREE.RepeatWrapping;
 deckTex.repeat.set(5, 6);
-add(new THREE.PlaneGeometry(14.4, 12.8), matStd(0xFFFFFF, { map: deckTex, roughness: 0.72 }), [0, YR + 0.015, -6.5], { cast: false }).rotation.x = -Math.PI / 2;
+add(new THREE.PlaneGeometry(14.4, 12.8), toon(0xFFFFFF, { map: deckTex }), [0, YR + 0.015, -6.5], { cast: false }).rotation.x = -Math.PI / 2;
 
-// Tempered Glass Sky Railings
+// Clean White-Framed Glass Railings
 {
-  const railM = navyTrimMat;
-  const rGlass = matGlass(0xBAE6FD, 0.3);
+  const railM = toon(0xFFFFFF), rGlass = glassM(0xD8F1FF, 0.32);
   const rail = (x1, z1, x2, z2) => {
     const L = Math.hypot(x2 - x1, z2 - z1), cx = (x1 + x2) / 2, cz = (z1 + z2) / 2;
     const ang = Math.atan2(z2 - z1, x2 - x1);
     const g = new THREE.Group(); g.position.set(cx, YR, cz); g.rotation.y = -ang; scene.add(g);
-    add(rbox(L, 0.08, 0.1, 0.03), railM, [0, 1.08, 0], { parent: g });
+    add(rbox(L, 0.08, 0.12, 0.04), railM, [0, 1.08, 0], { parent: g });
     add(new THREE.PlaneGeometry(L, 0.94), rGlass, [0, 0.56, 0], { parent: g, cast: false });
-    const n = Math.max(2, Math.round(L / 2.2));
-    for (let k = 0; k <= n; k++) add(new THREE.CylinderGeometry(0.035, 0.035, 1.08, 8), railM, [-L / 2 + k * L / n, 0.54, 0], { parent: g });
+    const n = Math.max(2, Math.round(L / 2.0));
+    for (let k = 0; k <= n; k++) add(new THREE.CylinderGeometry(0.036, 0.036, 1.08, 8), railM, [-L / 2 + k * L / n, 0.54, 0], { parent: g });
   };
   rail(-7.1, -0.3, 7.1, -0.3);
   rail(-7.1, -0.3, -7.1, -12.8);
   rail(7.1, -0.3, 7.1, -12.8);
   rail(-7.1, -12.8, -2.75, -12.8);
   rail(2.75, -12.8, 7.1, -12.8);
-  // Roof perimeter invisible colliders so player stays safely on rooftop
   colliders.push(
     { minX: -7.5, maxX: 7.5, minZ: -0.45, maxZ: 0.2, on: true, floor: 4 },
     { minX: -7.5, maxX: -7.0, minZ: -13.0, maxZ: 0, on: true, floor: 4 },
@@ -3784,14 +3594,14 @@ add(new THREE.PlaneGeometry(14.4, 12.8), matStd(0xFFFFFF, { map: deckTex, roughn
   );
 }
 
-// Sky Lounge Ambient String Lights
+// Rooftop String Lights + Flower Planters
 {
   const posts = [[-6.7, -0.8], [6.7, -0.8], [6.7, -12.1], [-6.7, -12.1]];
   posts.forEach(([x, z]) => {
-    add(new THREE.CylinderGeometry(0.055, 0.065, 3.0, 10), navyTrimMat, [x, YR + 1.5, z]);
+    add(new THREE.CylinderGeometry(0.055, 0.065, 3.0, 10), toon(PAL.oakDark), [x, YR + 1.5, z]);
     solid(x, z, 0.35, 0.35);
   });
-  const bulbCols = [0xFFFFFF, 0x7DD3FC, 0xBAE6FD, 0xFEF08A];
+  const bulbCols = [0xFFF3B8, 0xBAE6FD, 0xFFFFFF, 0xFDE68A];
   let n = 0;
   [[0, 1], [1, 2], [3, 0]].forEach(([a, b]) => {
     const A = posts[a], B = posts[b], pts = [];
@@ -3799,22 +3609,27 @@ add(new THREE.PlaneGeometry(14.4, 12.8), matStd(0xFFFFFF, { map: deckTex, roughn
       const t = i / 20;
       pts.push(new THREE.Vector3(A[0] + (B[0] - A[0]) * t, YR + 2.95 - Math.sin(t * Math.PI) * 0.6, A[1] + (B[1] - A[1]) * t));
     }
-    add(new THREE.TubeGeometry(new THREE.CatmullRomCurve3(pts), 36, 0.012, 6, false), navyTrimMat, [0, 0, 0], { cast: false });
+    add(new THREE.TubeGeometry(new THREE.CatmullRomCurve3(pts), 36, 0.012, 6, false), toon(0x475569), [0, 0, 0], { cast: false });
     for (let i = 1; i < 12; i++) {
       const t = i / 12;
       const x = A[0] + (B[0] - A[0]) * t, z = A[1] + (B[1] - A[1]) * t, y = YR + 2.95 - Math.sin(t * Math.PI) * 0.6;
-      add(new THREE.SphereGeometry(0.075, 10, 8), matGlow(bulbCols[(n++) % 4]), [x, y - 0.14, z], { cast: false });
+      add(new THREE.SphereGeometry(0.078, 10, 8), glow(bulbCols[(n++) % 4]), [x, y - 0.14, z], { cast: false });
     }
   });
+  // Lush rooftop greenery & flower boxes
+  addPlant(-5.8, YR, -2.0, { potCol: PAL.potWhite, s: 1.2 });
+  addPlant(5.8, YR, -2.0, { potCol: PAL.potWhite, s: 1.2 });
+  addPlant(-5.8, YR, -11.0, { potCol: PAL.pot, s: 1.1 });
+  addPlant(5.8, YR, -11.0, { potCol: PAL.pot, s: 1.1 });
 }
 
-// Rooftop Lounge Table & Interactive Chairs
+// Cozy Café Parasol Table & Chairs (Interactive Sit!)
 const ROOF_SEATS = [];
 {
-  const tx = -4.2, tz = -7.2;
-  add(new THREE.CylinderGeometry(0.78, 0.78, 0.06, 28), matStd(0xFFFFFF), [tx, YR + 0.76, tz]);
-  add(new THREE.CylinderGeometry(0.055, 0.055, 2.5, 10), navyTrimMat, [tx, YR + 1.25, tz]);
-  add(new THREE.ConeGeometry(1.65, 0.55, 12, 1, true), matStd(PAL.blue, { side: THREE.DoubleSide }), [tx, YR + 2.5, tz]);
+  const tx = -4.0, tz = -7.2;
+  add(new THREE.CylinderGeometry(0.78, 0.78, 0.06, 28), toon(0xFFFFFF), [tx, YR + 0.76, tz]);
+  add(new THREE.CylinderGeometry(0.055, 0.055, 2.5, 10), toon(PAL.oak), [tx, YR + 1.25, tz]);
+  add(new THREE.ConeGeometry(1.65, 0.56, 12, 1, true), toon(PAL.blueSoft, { side: THREE.DoubleSide }), [tx, YR + 2.5, tz]);
   [0, 1, 2, 3].forEach(i => {
     const a = i * Math.PI / 2 + 0.4, cx = tx + Math.cos(a) * 1.15, cz = tz + Math.sin(a) * 1.15;
     const ch = new THREE.Group(); ch.position.set(cx, YR, cz); ch.rotation.y = -a - Math.PI / 2; scene.add(ch);
@@ -3825,44 +3640,38 @@ const ROOF_SEATS = [];
       exit: new THREE.Vector3(cx - fx * 0.65, YR, cz - fz * 0.65),
       heading: r, camYaw: r + 0.5
     });
-    add(rbox(0.46, 0.08, 0.46, 0.04), matStd(0xE2E8F0), [0, 0.46, 0], { parent: ch });
-    add(rbox(0.46, 0.42, 0.07, 0.04), matStd(PAL.blue), [0, 0.7, -0.2], { parent: ch });
-    [[-1, -1], [1, -1], [-1, 1], [1, 1]].forEach(([sx, sz]) => add(new THREE.CylinderGeometry(0.02, 0.02, 0.44, 6), navyTrimMat, [sx * 0.18, 0.22, sz * 0.18], { parent: ch }));
+    add(rbox(0.46, 0.08, 0.46, 0.06), toon(0xFFFFFF), [0, 0.46, 0], { parent: ch });
+    add(rbox(0.46, 0.42, 0.07, 0.06), toon(PAL.mustard), [0, 0.7, -0.2], { parent: ch });
+    [[-1, -1], [1, -1], [-1, 1], [1, 1]].forEach(([sx, sz]) => add(new THREE.CylinderGeometry(0.02, 0.02, 0.44, 6), toon(PAL.oakDark), [sx * 0.18, 0.22, sz * 0.18], { parent: ch }));
   });
   solid(tx, tz, 1.8, 1.8);
 }
 
-// Rooftop Observation Telescope (1st-person zoom!)
+// Rooftop Observation Telescope
 const SCOPE_SPOT = { x: 4.8, z: -1.4 };
 {
   const sx = SCOPE_SPOT.x, sz = SCOPE_SPOT.z;
   [0, 2.1, 4.2].forEach(a => {
     const T = new THREE.Vector3(sx, YR + 1.02, sz), F = new THREE.Vector3(sx + Math.sin(a) * 0.36, YR, sz + Math.cos(a) * 0.36);
-    const leg = add(new THREE.CylinderGeometry(0.022, 0.026, T.distanceTo(F), 8), navyTrimMat, [(T.x + F.x) / 2, (T.y + F.y) / 2, (T.z + F.z) / 2]);
+    const leg = add(new THREE.CylinderGeometry(0.022, 0.026, T.distanceTo(F), 8), toon(0x475569), [(T.x + F.x) / 2, (T.y + F.y) / 2, (T.z + F.z) / 2]);
     leg.quaternion.setFromUnitVectors(new THREE.Vector3(0, 1, 0), F.clone().sub(T).normalize());
   });
-  const tube = add(new THREE.CylinderGeometry(0.08, 0.12, 0.92, 16), matStd(PAL.cyan, { metalness: 0.45 }), [sx, YR + 1.18, sz + 0.15]);
+  const tube = add(new THREE.CylinderGeometry(0.08, 0.12, 0.92, 16), toon(PAL.blueSoft), [sx, YR + 1.18, sz + 0.15]);
   tube.rotation.x = 1.2;
   solid(sx, sz, 0.7, 0.7);
 }
 
-// Centerpiece Rooftop Partnership & Contact Board
+// Centerpiece Rooftop Contact Board (PDF p.18)
 {
-  add(rbox(0.18, 1.0, 0.18, 0.04), navyTrimMat, [-1.5, YR + 0.5, -4.6]);
-  add(rbox(0.18, 1.0, 0.18, 0.04), navyTrimMat, [1.5, YR + 0.5, -4.6]);
+  add(rbox(0.18, 1.0, 0.18, 0.05), toon(PAL.oak), [-1.45, YR + 0.5, -4.6]);
+  add(rbox(0.18, 1.0, 0.18, 0.05), toon(PAL.oak), [1.45, YR + 0.5, -4.6]);
   addExhibit({
     id: 'contact_board',
-    title: '협업 제안 및 파트너십 문의',
+    title: '협업 제안 및 파트너십 문의 (PDF p.18)',
     sub: '05 · COLLABORATION & CONTACT',
-    desc: '귀사의 성공적인 온라인 시장 확장을 약속합니다.',
-    pos: [0, YR + 1.9, -4.6], rot: Math.PI, w: 3.6, h: 2.25,
-    screen: infoScreen({
-      bg: ['#0B1528', '#1644A0'],
-      kicker: '05 · COLLABORATION & CONTACT',
-      title: '귀사의 성공적인 온라인 시장 확장을 약속합니다',
-      sub: `본사: ${COMPANY.address}`,
-      lines: ['브랜드 입점 · 온라인 위탁판매 제휴', '3PL 콜드체인 물류 · AI 비주얼 엔진 협업']
-    }),
+    desc: `귀사의 성공적인 온라인 시장 확장을 약속합니다 · ${COMPANY.address}`,
+    slide: PDF_SLIDES.contact,
+    pos: [0, YR + 1.9, -4.6], rot: Math.PI, w: 3.7, h: 2.1,
     html: buildContactHTML('roof'),
     onOpen: box => wireContactInteractions(box, toast),
     onClose: () => {
@@ -3873,11 +3682,11 @@ const SCOPE_SPOT = { x: 4.8, z: -1.4 };
       }
     }
   });
-  solid(0, -4.6, 3.8, 0.6);
+  solid(0, -4.6, 3.9, 0.6);
 }
-makePlate('R 스카이 라운지 · 협업제안', 3.6, 0.5, [0, PH_TOP - 0.1, -BD + 0.06], 0, { bg: '#1644A0', size: 60 });
+makePlate('R 스카이 가든 · 협업제안', 3.6, 0.5, [0, PH_TOP - 0.1, -BD + 0.06], 0, { bg: '#1644A0', size: 58 });
 
-// Rooftop Celebration Fireworks Particle System
+// Fireworks
 const fw = { geo: null, N: 600, live: [] };
 let fwQueue = [], fwNext = 0;
 {
@@ -3896,7 +3705,7 @@ let fwQueue = [], fwNext = 0;
   fw.geo = geo;
   for (let i = 0; i < fw.N; i++) { pos[i * 3 + 1] = -999; fw.live.push({ v: new THREE.Vector3(), life: 0 }); }
 }
-const FW_COLS = [0x38BDF8, 0x1644A0, 0xF5B942, 0xFFFFFF, 0x60A5FA];
+const FW_COLS = [0x38BDF8, 0x1644A0, 0xF7D070, 0xFFFFFF, 0x8ED8C3, 0xF4A6A6];
 function fireworks(n) { for (let i = 0; i < n; i++) fwQueue.push(i * 0.4); }
 function burst() {
   const fx = -Math.sin(camYaw), fz = -Math.cos(camYaw), side = (Math.random() - 0.5) * 11, dist = 11 + Math.random() * 4;
@@ -3933,7 +3742,6 @@ function updateRoof(dt) {
 
 VE[4] = scene.children.length;
 
-// Group per-floor objects for instant visibility culling
 const floorGroups = [];
 {
   const parts = [0, 1, 2, 3, 4].map(f => scene.children.slice(VS[f], VE[f]).filter(o => !o.isLight && o !== sun && o !== sun.target));
@@ -3952,47 +3760,102 @@ function updateFloorVis() {
 }
 
 // ═══════════════════════════════════════════════════
-// 13. EXECUTIVE BUSINESS AVATAR
+// 13. ANIMAL CROSSING STYLE AVATAR IN SHARP BUSINESS SUIT!
 // ═══════════════════════════════════════════════════
-function makeAvatar() {
+function makeAnimalCrossingSuitAvatar() {
   const root = new THREE.Group();
-  const skinM = matStd(0xF3D4BE, { roughness: 0.65 });
-  const hairM = matStd(0x1E293B, { roughness: 0.7 });
-  const suitM = matStd(0x132852, { roughness: 0.55 });
-  const shirtM = matStd(0xFFFFFF, { roughness: 0.5 });
-  const tieM = matStd(PAL.cyan, { roughness: 0.4 });
-  const shoeM = matStd(0x0F172A, { roughness: 0.3 });
+  const skinM = toon(0xF6D7C1), skinNoseM = toon(0xEBBFA3);
+  const hairM = toon(0x23242E, { side: THREE.DoubleSide });
+  const suitM = toon(0x1B3664);       // Crisp Deep Navy Tailored Suit
+  const shirtM = toon(0xFFFFFF);      // Crisp White Dress Shirt
+  const tieM = toon(0x2563EB);        // AFLOW Cobalt Blue Silk Tie
+  const shoeM = toon(0x1E2532);       // Polished Dark Dress Shoes
 
-  const head = new THREE.Group(); head.position.y = 2.42; root.add(head);
-  mPart(new THREE.SphereGeometry(0.5, 32, 24), skinM, head);
-  mPart(new THREE.SphereGeometry(0.53, 32, 24, 0, Math.PI * 2, 0, Math.PI * 0.45), hairM, head, [0, 0.04, -0.02]);
+  // Adorable oversized Animal Crossing round chibi head
+  const head = new THREE.Group();
+  head.position.y = 2.42;
+  head.scale.set(1.06, 1.0, 0.96);
+  root.add(head);
+
+  // Head & cute rounded ears
+  mPart(new THREE.SphereGeometry(0.56, 40, 28), skinM, head);
   [-1, 1].forEach(s => {
-    mPart(new THREE.SphereGeometry(0.04, 12, 8), matStd(0x0F172A), head, [0.18 * s, 0.04, 0.47], false);
+    const ear = mPart(new THREE.SphereGeometry(0.11, 14, 10), skinM, head, [0.55 * s, -0.04, 0]);
+    ear.scale.set(0.55, 1.0, 0.72);
   });
 
-  mPart(new THREE.CylinderGeometry(0.11, 0.12, 0.16, 12), skinM, root, [0, 1.95, 0]);
-  const torso = mPart(new THREE.CapsuleGeometry(0.35, 0.36, 8, 20), suitM, root, [0, 1.42, 0]);
-  torso.scale.set(1, 1, 0.75);
-  mPart(rbox(0.16, 0.36, 0.04, 0.01), shirtM, root, [0, 1.66, 0.25], false);
-  mPart(rbox(0.06, 0.34, 0.05, 0.01), tieM, root, [0, 1.62, 0.265], false);
+  // Soft sculpted Animal Crossing hair cap + rounded bangs + side locks
+  mPart(new THREE.SphereGeometry(0.61, 40, 28, 0, Math.PI * 2, 0, Math.PI * 0.43), hairM, head, [0, 0.03, 0]);
+  mPart(new THREE.SphereGeometry(0.595, 40, 28, Math.PI - 0.45, Math.PI + 0.9, Math.PI * 0.3, Math.PI * 0.22), hairM, head, [0, 0.02, 0]);
+  mPart(new THREE.SphereGeometry(0.585, 40, 28, Math.PI + 0.35, Math.PI - 0.7, Math.PI * 0.45, Math.PI * 0.27), hairM, head, [0, 0.02, 0]);
+  // Cute swooped front bangs tuft
+  const bang = mPart(new THREE.SphereGeometry(0.18, 16, 12), hairM, head, [-0.14, 0.32, 0.48], false);
+  bang.scale.set(1.5, 0.65, 0.6);
+  const bang2 = mPart(new THREE.SphereGeometry(0.15, 16, 12), hairM, head, [0.16, 0.34, 0.47], false);
+  bang2.scale.set(1.3, 0.6, 0.55);
 
+  // Cute glossy big Animal Crossing oval eyes + white sparkle catchlights
+  const eyeM = toon(0x221B18);
+  [-1, 1].forEach(s => {
+    const eye = mPart(new THREE.SphereGeometry(0.062, 16, 12), eyeM, head, [0.2 * s, 0.03, 0.52], false);
+    eye.scale.set(0.88, 1.25, 0.5);
+    mPart(new THREE.SphereGeometry(0.022, 10, 8), glow(0xFFFFFF), head, [0.2 * s + 0.02, 0.068, 0.552], false);
+    // Warm rosy cheeks
+    const blush = mPart(new THREE.CircleGeometry(0.085, 20), new THREE.MeshBasicMaterial({ color: 0xF59EA0, transparent: true, opacity: 0.42 }), head, [0.32 * s, -0.11, 0.455], false);
+    blush.lookAt(blush.position.clone().multiplyScalar(2));
+  });
+
+  // Cute tiny button nose & warm friendly smile
+  const nose = mPart(new THREE.SphereGeometry(0.048, 14, 10), skinNoseM, head, [0, -0.075, 0.555], false);
+  nose.scale.set(1.05, 0.82, 0.72);
+  const mouth = mPart(new THREE.TorusGeometry(0.072, 0.013, 8, 20, Math.PI * 0.62), toon(0x9E5A4C), head, [0, -0.165, 0.515], false);
+  mouth.rotation.z = Math.PI * 1.5 - Math.PI * 0.31;
+
+  // Neck
+  mPart(new THREE.CylinderGeometry(0.11, 0.12, 0.16, 14), skinM, root, [0, 1.94, 0]);
+
+  // Chibi Tailored Suit Torso (Navy Jacket + White Shirt V-panel + Cobalt Tie + Lapels + Buttons)
+  const torso = mPart(new THREE.CapsuleGeometry(0.36, 0.34, 8, 20), suitM, root, [0, 1.42, 0]);
+  torso.scale.set(1.02, 1, 0.78);
+  // White shirt V-front
+  mPart(rbox(0.22, 0.44, 0.06, 0.02), shirtM, root, [0, 1.63, 0.255], false);
+  // Cobalt blue necktie + knot
+  mPart(rbox(0.08, 0.07, 0.05, 0.02), tieM, root, [0, 1.81, 0.28], false);
+  mPart(rbox(0.065, 0.34, 0.04, 0.015), tieM, root, [0, 1.6, 0.282], false);
+  // Crisp suit lapels & gold pin
+  [-1, 1].forEach(s => {
+    const lap = mPart(rbox(0.12, 0.36, 0.05, 0.02), toon(0x162C54), root, [0.13 * s, 1.65, 0.265], false);
+    lap.rotation.z = -0.22 * s;
+  });
+  mPart(new THREE.SphereGeometry(0.024, 10, 8), toon(PAL.gold), root, [0.19, 1.68, 0.295], false);
+  // Suit jacket front buttons
+  mPart(new THREE.SphereGeometry(0.022, 8, 8), toon(0x0F1C36), root, [0, 1.32, 0.29], false);
+  mPart(new THREE.SphereGeometry(0.022, 8, 8), toon(0x0F1C36), root, [0, 1.18, 0.29], false);
+
+  // Cute Suit Arms with crisp white cuffs & rounded chibi hands
   const arms = [-1, 1].map(s => {
-    const p = new THREE.Group(); p.position.set(0.42 * s, 1.78, 0); root.add(p);
-    mPart(new THREE.CapsuleGeometry(0.105, 0.42, 6, 12), suitM, p, [0.04 * s, -0.33, 0]);
-    mPart(new THREE.SphereGeometry(0.095, 12, 10), skinM, p, [0.06 * s, -0.71, 0]);
+    const p = new THREE.Group(); p.position.set(0.43 * s, 1.76, 0); root.add(p);
+    const sleeve = mPart(new THREE.CapsuleGeometry(0.115, 0.4, 6, 14), suitM, p, [0.04 * s, -0.32, 0]);
+    sleeve.rotation.z = 0.08 * s;
+    mPart(new THREE.CylinderGeometry(0.105, 0.105, 0.07, 12), shirtM, p, [0.065 * s, -0.58, 0]);
+    mPart(new THREE.SphereGeometry(0.105, 14, 10), skinM, p, [0.07 * s, -0.71, 0]);
     return p;
   });
+
+  // Tailored Navy Suit Trousers & Cozy Rounded Dress Shoes
   const legs = [-1, 1].map(s => {
-    const p = new THREE.Group(); p.position.set(0.16 * s, 1.02, 0); root.add(p);
-    mPart(new THREE.CapsuleGeometry(0.13, 0.5, 6, 12), suitM, p, [0, -0.4, 0]);
-    const sh = mPart(new THREE.CapsuleGeometry(0.095, 0.16, 6, 10), shoeM, p, [0, -0.86, 0.06]);
-    sh.rotation.x = Math.PI / 2;
+    const p = new THREE.Group(); p.position.set(0.17 * s, 1.02, 0); root.add(p);
+    mPart(new THREE.CapsuleGeometry(0.145, 0.48, 6, 14), suitM, p, [0, -0.39, 0]);
+    const shoe = mPart(new THREE.CapsuleGeometry(0.105, 0.17, 6, 10), shoeM, p, [0, -0.86, 0.06]);
+    shoe.rotation.x = Math.PI / 2;
+    shoe.scale.set(1.15, 1, 0.85);
     return p;
   });
+
   return { root, head, arms, legs };
 }
 
-const av = makeAvatar();
+const av = makeAnimalCrossingSuitAvatar();
 const player = new THREE.Group();
 player.add(av.root);
 av.root.scale.setScalar(0.62);
@@ -4044,7 +3907,6 @@ function closeViewer() {
 document.getElementById('vClose').addEventListener('click', closeViewer);
 viewerEl.addEventListener('pointerdown', e => { if (e.target === viewerEl) closeViewer(); });
 
-// Fast View Setup
 let fastRendered = false;
 function openFast() {
   unlock();
@@ -4077,7 +3939,7 @@ document.getElementById('fShare').addEventListener('click', async () => {
   catch (_) { toast('브라우저 주소창의 URL을 복사해 공유하세요.'); }
 });
 
-// NPC Dialogue System
+// NPC Dialogue
 let dlgOpen = false, dlgNPC = null, dlgList = [], dlgIdx = 0, dlgFull = '', dlgShown = 0, typing = false;
 const dlgEl = document.getElementById('dlg'), dlgNameEl = document.getElementById('dlgName');
 const dlgTextEl = document.getElementById('dlgText'), dlgNextEl = document.getElementById('dlgNext');
@@ -4096,7 +3958,6 @@ function openDialog(npc, branchKey = null) {
   document.body.classList.add('dlgopen');
   showDlgStep();
 }
-
 function showDlgStep() {
   const step = dlgList[dlgIdx];
   dlgFull = step.t; dlgShown = 0; typing = true;
@@ -4105,7 +3966,6 @@ function showDlgStep() {
   dlgChoicesEl.style.display = 'none';
   dlgChoicesEl.innerHTML = '';
 }
-
 function finishTyping() {
   typing = false;
   dlgShown = dlgFull.length;
@@ -4119,7 +3979,6 @@ function finishTyping() {
     dlgNextEl.style.display = 'block';
   }
 }
-
 function pickChoice(i) {
   const step = dlgList[dlgIdx];
   if (!step || !step.choices || !step.choices[i]) return;
@@ -4139,7 +3998,6 @@ function pickChoice(i) {
     closeDialog();
   }
 }
-
 function dlgAdvance() {
   if (!dlgOpen) return;
   if (typing) { finishTyping(); return; }
@@ -4149,7 +4007,6 @@ function dlgAdvance() {
   if (dlgIdx >= dlgList.length) closeDialog();
   else showDlgStep();
 }
-
 function closeDialog() {
   dlgOpen = false; dlgNPC = null;
   dlgEl.style.display = 'none';
@@ -4168,15 +4025,12 @@ function updateFloorUI(f) {
   floorNavBtns.forEach((b, i) => b.classList.toggle('cur', i === f));
   panelBtns.forEach((b, i) => b.classList.toggle('cur', i === f));
 }
-
 function moveLightsTo(f) {
   floorLights.forEach(l => {
     if (l.userData.by === undefined) l.userData.by = l.position.y;
     l.position.y = l.userData.by + FY[f];
   });
 }
-
-// Instant 1-Click Floor Jump (ideal for sales demos & client exploration)
 function jumpToFloor(f) {
   if (riding || f < 0 || f > 4) return;
   if (sitting) standUp();
@@ -4201,11 +4055,7 @@ function jumpToFloor(f) {
   playDing();
   toast(`${FLOORS_INFO[f].k} ${FLOORS_INFO[f].n}으로 이동했습니다.`);
 }
-
-floorNavBtns.forEach(btn => btn.addEventListener('click', () => {
-  initAudio();
-  jumpToFloor(+btn.dataset.floor);
-}));
+floorNavBtns.forEach(btn => btn.addEventListener('click', () => { initAudio(); jumpToFloor(+btn.dataset.floor); }));
 panelBtns.forEach(btn => btn.addEventListener('click', () => goFloor(+btn.dataset.f)));
 
 function showPanel(v) {
@@ -4223,7 +4073,6 @@ function rideTo(to) {
     rideAnim = { from: cab.position.y, to: FY[to] - FY[0], t: 0, dur: 0.8 + 1.5 * Math.abs(to - curFloor), startF: curFloor, toF: to, res };
   });
 }
-
 async function goFloor(i) {
   if (riding) return;
   if (i === curFloor) { toast(`현재 ${FLOORS_INFO[i].k}입니다.`); showPanel(false); panelReq = false; return; }
@@ -4241,14 +4090,14 @@ async function goFloor(i) {
   toast(`${FLOORS_INFO[i].k} ${FLOORS_INFO[i].n}에 도착했습니다.`);
 }
 
-// Sitting & 1st-Person Camera/Telescope Modes
-let sitting = false, curSeat = null, firstPerson = false;
+// Sitting & 1st-Person Camera/Telescope
+let sitting = false, curSeat = null, seatT = 0, firstPerson = false;
 function sitDown(seat) {
-  sitting = true; curSeat = seat;
+  sitting = true; curSeat = seat; seatT = 0;
   player.position.copy(seat.pos);
   heading = seat.heading;
   camYaw = seat.camYaw;
-  toast('의자에 앉았습니다. 이동 키를 누르면 일어납니다.', 2000);
+  toast('편안하게 앉았습니다! 이동 키를 누르면 일어납니다.', 2200);
 }
 function standUp() {
   if (!sitting) return;
@@ -4314,7 +4163,6 @@ function toggleView() {
 document.getElementById('viewBtn').addEventListener('click', toggleView);
 document.getElementById('pView').addEventListener('click', () => { toggleView(); hidePause(); });
 
-// Low-spec Mode
 function setLite(v) {
   LITE = !!v;
   try { localStorage.setItem('aflow_lite', LITE ? '1' : '0'); } catch (_) {}
@@ -4332,7 +4180,6 @@ document.getElementById('liteChk').addEventListener('change', e => setLite(e.tar
 document.getElementById('pLite').addEventListener('click', () => setLite(!LITE));
 setLite(LITE);
 
-// Start & Pause Overlays
 const startEl = document.getElementById('start');
 const pauseEl = document.getElementById('pause');
 function showPause() { paused = true; pauseEl.classList.add('show'); for (const k in keys) keys[k] = false; }
@@ -4380,26 +4227,19 @@ document.addEventListener('keydown', e => {
 document.addEventListener('keyup', e => { const k = keyOf(e); if (k) keys[k] = false; }, true);
 addEventListener('blur', () => { for (const k in keys) keys[k] = false; });
 
-// Smooth Drag-to-Look + Click-to-Interact on 3D Canvas (Accessible for Non-Gamer Clients!)
 let camYaw = 0, camPitch = 0.24, camDist = 4.9;
-let dragId = null, downX = 0, downY = 0, lastX = 0, lastY = 0, movedDist = 0;
-const clickRay = new THREE.Raycaster();
-const pointerNDC = new THREE.Vector2();
+let dragId = null, lastX = 0, lastY = 0, movedDist = 0;
+const clickRay = new THREE.Raycaster(), pointerNDC = new THREE.Vector2();
 
 cv.addEventListener('pointerdown', e => {
   if (viewerOpen || fastOpen || dlgOpen || paused) return;
   initAudio();
-  dragId = e.pointerId;
-  downX = lastX = e.clientX;
-  downY = lastY = e.clientY;
-  movedDist = 0;
+  dragId = e.pointerId; lastX = e.clientX; lastY = e.clientY; movedDist = 0;
 });
-
 addEventListener('pointermove', e => {
   if (document.pointerLockElement === cv) {
     const sc = recMode ? (recFov / 55) * 0.0028 : 0.003;
-    camYaw -= e.movementX * sc;
-    camPitch += e.movementY * sc;
+    camYaw -= e.movementX * sc; camPitch += e.movementY * sc;
     return;
   }
   if (e.pointerId !== dragId) return;
@@ -4407,15 +4247,12 @@ addEventListener('pointermove', e => {
   movedDist += Math.hypot(dx, dy);
   lastX = e.clientX; lastY = e.clientY;
   const sc = recMode ? (recFov / 55) * 0.0045 : 0.0055;
-  camYaw -= dx * sc;
-  camPitch += dy * sc;
+  camYaw -= dx * sc; camPitch += dy * sc;
 });
-
 addEventListener('pointerup', e => {
   if (e.pointerId !== dragId) return;
   dragId = null;
   if (movedDist < 8 && !viewerOpen && !fastOpen && !dlgOpen && !paused && !recMode) {
-    // Raycast click on 3D exhibits or NPCs
     pointerNDC.x = (e.clientX / innerWidth) * 2 - 1;
     pointerNDC.y = -(e.clientY / innerHeight) * 2 + 1;
     clickRay.setFromCamera(pointerNDC, camera);
@@ -4427,14 +4264,12 @@ addEventListener('pointerup', e => {
     }
   }
 });
-
 cv.addEventListener('wheel', e => {
   if (viewerOpen || fastOpen) return;
   if (recMode) { lookZoom(e.deltaY < 0 ? 1 : -1); return; }
   camDist = Math.max(2.4, Math.min(8.5, camDist + e.deltaY * 0.0035));
 }, { passive: true });
 
-// Mobile Virtual Joystick
 const joyEl = document.getElementById('joy'), knobEl = document.getElementById('knob');
 let jid = null, jv = { x: 0, y: 0 };
 joyEl.addEventListener('pointerdown', e => { e.stopPropagation(); jid = e.pointerId; joyEl.setPointerCapture(jid); moveJoy(e); });
@@ -4451,7 +4286,6 @@ function moveJoy(e) {
   jv.x = dx / maxR; jv.y = dy / maxR;
 }
 
-// Prompt Action Trigger
 let currentAction = null;
 const promptEl = document.getElementById('prompt'), promptText = document.getElementById('promptText');
 function act() { if (currentAction && currentAction.fn) currentAction.fn(); }
@@ -4484,38 +4318,13 @@ function collide(p) {
   }
 }
 
-function animateBot(bot, npc, bubble, baseY, dt, t, floorIdx) {
-  const hover = Math.sin(t * 2.3) * 0.05;
-  bot.body.position.y = 1.05 + hover;
-  bot.head.position.y = 1.98 + hover;
-  bot.arms.forEach(a => a.position.y = 1.32 + hover);
-  bot.glow.material.opacity = 0.25 + Math.sin(t * 2.3) * 0.1;
-
-  const toP = Math.atan2(player.position.x - bot.root.position.x, player.position.z - bot.root.position.z) - bot.root.rotation.y;
-  const near = playerFloor === floorIdx && player.position.distanceTo(bot.root.position) < 7.5;
-  const hy = near ? Math.max(-0.9, Math.min(0.9, Math.atan2(Math.sin(toP), Math.cos(toP)))) : Math.sin(t * 0.6) * 0.35;
-  bot.head.rotation.y += (hy - bot.head.rotation.y) * Math.min(1, dt * 4);
-  const blink = (t % 3.4) < 0.12 ? 0.15 : 1;
-  bot.eyes.forEach(e => e.scale.y = blink);
-
-  npc.waveT = Math.max(0, (npc.waveT || 0) - dt);
-  const talking = dlgOpen && dlgNPC === npc && typing;
-  bot.arms[1].rotation.z = npc.waveT > 0 ? 2.2 + Math.sin(t * 14) * 0.35 : (talking ? 0.35 + Math.sin(t * 10) * 0.2 : bot.arms[1].rotation.z * 0.88);
-  bot.arms[0].rotation.z = talking ? -0.35 - Math.sin(t * 10) * 0.2 : -0.1;
-
-  bubble.visible = !npc.talked;
-  bubble.position.set(bot.root.position.x, baseY + 2.2 + Math.sin(t * 3) * 0.06, bot.root.position.z);
-}
-
 function update(dt, t) {
-  // Typewriter dialogue tick
   if (dlgOpen && typing) {
     dlgShown += dt * 48;
     if (dlgShown >= dlgFull.length) finishTyping();
     else dlgTextEl.textContent = dlgFull.slice(0, Math.floor(dlgShown));
   }
 
-  // Movement
   let fwd = 0, strafe = 0;
   if (keys.f) fwd += 1; if (keys.b) fwd -= 1;
   if (keys.r) strafe += 1; if (keys.l) strafe -= 1;
@@ -4547,28 +4356,70 @@ function update(dt, t) {
   player.position.z = Math.max(-28, Math.min(28, player.position.z));
   player.rotation.y = heading;
 
-  // Walk / Sit Animation
+  // Animal Crossing bouncy walk / happy sit animations!
   const moving = amt > 0.05;
   walkW += ((moving ? 1 : 0) - walkW) * Math.min(1, dt * 10);
   walkPhase += dt * (running ? 14 : 9.5) * Math.max(0.3, amt);
   const sw = Math.sin(walkPhase) * (running ? 1.3 : 1);
   if (sitting) {
-    av.legs[0].rotation.x = av.legs[1].rotation.x = -1.35;
-    av.arms[0].rotation.x = av.arms[1].rotation.x = -0.3;
-    av.root.position.y = 0;
+    seatT += dt;
+    const ex = Math.max(0, 1 - Math.max(0, seatT - 2.0) / 0.5);
+    const kick = Math.sin(t * 14) * 0.4 * ex + Math.sin(t * 2.2) * 0.1 * (1 - ex);
+    av.legs[0].rotation.x = -1.35 + kick; av.legs[1].rotation.x = -1.35 - kick;
+    av.arms[0].rotation.z = -0.12 - 2.1 * ex; av.arms[1].rotation.z = 0.12 + 2.1 * ex;
+    av.head.rotation.z = Math.sin(t * 8) * 0.14 * ex;
+    av.root.position.y = Math.abs(Math.sin(t * 10)) * 0.05 * ex;
+    noteSprite.visible = ex > 0.05 && !firstPerson;
+    if (noteSprite.visible) {
+      noteSprite.position.set(player.position.x + 0.45, player.position.y + 2.05 + Math.abs(Math.sin(t * 4)) * 0.16, player.position.z + 0.1);
+    }
   } else {
-    av.legs[0].rotation.x = sw * 0.58 * walkW; av.legs[1].rotation.x = -sw * 0.58 * walkW;
-    av.arms[0].rotation.x = -sw * 0.48 * walkW; av.arms[1].rotation.x = sw * 0.48 * walkW;
-    av.root.position.y = Math.abs(Math.sin(walkPhase)) * 0.045 * walkW + Math.sin(t * 2) * 0.005 * (1 - walkW);
+    noteSprite.visible = false;
+    av.head.rotation.z = 0;
+    av.arms[0].rotation.z = -0.06; av.arms[1].rotation.z = 0.06;
+    av.legs[0].rotation.x = sw * 0.6 * walkW; av.legs[1].rotation.x = -sw * 0.6 * walkW;
+    av.arms[0].rotation.x = -sw * 0.5 * walkW; av.arms[1].rotation.x = sw * 0.5 * walkW;
+    av.root.position.y = Math.abs(Math.sin(walkPhase)) * 0.05 * walkW + Math.sin(t * 2) * 0.006 * (1 - walkW);
+    av.head.rotation.y = Math.sin(t * 0.7) * 0.1 * (1 - walkW);
   }
 
-  // NPCs, Lab Conveyor, Fireworks
-  animateBot(concierge, NPC_CONCIERGE, conciergeBubble, 0, dt, t, 0);
-  animateBot(aiBot, NPC_AIBOT, aiBubble, Y4, dt, t, 3);
+  // Bear Concierge animation
+  {
+    const toP = Math.atan2(player.position.x - bear.root.position.x, player.position.z - bear.root.position.z);
+    const near = playerFloor === 0 && player.position.distanceTo(bear.root.position) < 7.5;
+    const hy = near ? Math.max(-0.9, Math.min(0.9, toP)) : Math.sin(t * 0.55) * 0.3;
+    bear.head.rotation.y += (hy - bear.head.rotation.y) * Math.min(1, dt * 4);
+    const talking = dlgOpen && dlgNPC === NPC_CONCIERGE && typing;
+    bear.root.position.y = Math.abs(Math.sin(t * (talking ? 9 : 2))) * (talking ? 0.04 : 0.015);
+    NPC_CONCIERGE.waveT = Math.max(0, (NPC_CONCIERGE.waveT || 0) - dt);
+    bear.arms[1].rotation.z = NPC_CONCIERGE.waveT > 0 ? 2.3 + Math.sin(t * 14) * 0.35 : bear.arms[1].rotation.z * 0.86;
+    bear.arms[0].rotation.z = -0.1;
+    conciergeBubble.visible = !NPC_CONCIERGE.talked;
+    conciergeBubble.position.y = 2.35 + Math.sin(t * 3) * 0.06;
+  }
+
+  // 4F Cute AI Bot animation
+  {
+    const hover = Math.sin(t * 2.2) * 0.05;
+    aiBot.body.position.y = 1.05 + hover; aiBot.head.position.y = 1.95 + hover;
+    aiBot.arms.forEach(a => a.position.y = 1.3 + hover);
+    aiBot.glow.material.opacity = 0.25 + Math.sin(t * 2.2) * 0.1;
+    const toP = Math.atan2(player.position.x - aiBot.root.position.x, player.position.z - aiBot.root.position.z) - aiBot.root.rotation.y;
+    const near = playerFloor === 3 && player.position.distanceTo(aiBot.root.position) < 7.5;
+    const hy = near ? Math.max(-0.9, Math.min(0.9, Math.atan2(Math.sin(toP), Math.cos(toP)))) : Math.sin(t * 0.6) * 0.35;
+    aiBot.head.rotation.y += (hy - aiBot.head.rotation.y) * Math.min(1, dt * 4);
+    const blink = (t % 3.2) < 0.12 ? 0.15 : 1;
+    aiBot.eyes.forEach(e => e.scale.y = blink);
+    NPC_AIBOT.waveT = Math.max(0, (NPC_AIBOT.waveT || 0) - dt);
+    aiBot.arms[1].rotation.z = NPC_AIBOT.waveT > 0 ? 2.3 + Math.sin(t * 14) * 0.35 : aiBot.arms[1].rotation.z * 0.88;
+    aiBubble.visible = !NPC_AIBOT.talked;
+    aiBubble.position.set(aiBot.root.position.x, Y4 + 2.18 + Math.sin(t * 3) * 0.06, aiBot.root.position.z);
+  }
+
   updateLab(dt);
   updateRoof(dt);
 
-  // Automatic Glass Entrance Doors (auto-slide open when approaching!)
+  // Automatic Glass Entrance Doors
   const p = player.position;
   const nearDoor = playerFloor === 0 && Math.hypot(p.x, p.z + 0.2) < 3.1;
   if (nearDoor) doorOpen = true;
@@ -4585,7 +4436,7 @@ function update(dt, t) {
     h.doors[0].position.x = -0.62 - o * 1.18;
     h.doors[1].position.x = 0.62 + o * 1.18;
     h.col.on = o < 0.8;
-    h.btn.material.color.set(f === curFloor && (elTarget || riding) ? 0x38BDF8 : 0x94A3B8);
+    h.btn.material.color.set(f === curFloor && (elTarget || riding) ? 0xF7D070 : 0x93C5FD);
   });
   {
     const o = rideAnim ? 0 : elOpen;
@@ -4627,7 +4478,7 @@ function update(dt, t) {
   const nearSofa = onLobby && Math.hypot(p.x - SOFA_SEAT.spot.x, p.z - SOFA_SEAT.spot.z) < 1.6;
   const nearCam = playerFloor === 2 && Math.hypot(p.x - CAM_SPOT.x, p.z - CAM_SPOT.z) < 1.65;
   const nearScope = playerFloor === 4 && Math.hypot(p.x - SCOPE_SPOT.x, p.z - SCOPE_SPOT.z) < 1.5;
-  const nearConveyor = playerFloor === 3 && Math.abs(p.x) < 4.5 && Math.abs(p.z + 5.8) < 1.85;
+  const nearConveyor = playerFloor === 3 && Math.abs(p.x) < 4.4 && Math.abs(p.z + 5.8) < 1.85;
   let nearRoofSeat = null;
   if (playerFloor === 4 && !sitting) {
     let bd = 1.1;
@@ -4637,15 +4488,15 @@ function update(dt, t) {
 
   if (dlgOpen || viewerOpen || paused) currentAction = null;
   else if (recMode) currentAction = { label: lookKind === 'scope' ? '망원경에서 나오기' : '라이브 카메라에서 나오기', fn: exitRec };
-  else if (nearCam) currentAction = { label: '라이브 스튜디오 카메라 들여다보기', fn: enterRec };
+  else if (nearCam) currentAction = { label: '라이브 스튜디오 카메라 보기', fn: enterRec };
   else if (nearScope) currentAction = { label: '옥상 망원경 보기', fn: enterScope };
   else if (ex) currentAction = { label: `${ex.title} 자세히 보기`, fn: () => openViewer(ex) };
   else if (nearConveyor) currentAction = { label: lab.auto ? '일반 수동 물류 속도와 비교하기' : 'AFLOW 스마트 3PL 다시 켜기', fn: toggleLabAuto };
   else if (sitting) currentAction = { label: '일어나기', fn: standUp };
-  else if (nearConcierge) currentAction = { label: 'AI 컨시어지 FLOW와 대화하기', fn: () => openDialog(NPC_CONCIERGE) };
-  else if (nearAiBot) currentAction = { label: 'AI 어시스턴트 A-I와 대화하기', fn: () => openDialog(NPC_AIBOT) };
-  else if (nearSofa) currentAction = { label: '로비 소파에 앉기', fn: () => sitDown(SOFA_SEAT) };
-  else if (nearRoofSeat) currentAction = { label: '스카이 라운지 의자에 앉기', fn: () => sitDown(nearRoofSeat) };
+  else if (nearConcierge) currentAction = { label: '안내 매니저 FLOW에게 말 걸기', fn: () => openDialog(NPC_CONCIERGE) };
+  else if (nearAiBot) currentAction = { label: 'AI 매니저 A-I에게 말 걸기', fn: () => openDialog(NPC_AIBOT) };
+  else if (nearSofa) currentAction = { label: '라운지 소파에 앉기', fn: () => sitDown(SOFA_SEAT) };
+  else if (nearRoofSeat) currentAction = { label: '스카이 가든 의자에 앉기', fn: () => sitDown(nearRoofSeat) };
   else if (nearBtn && elOpen > 0.5) currentAction = { label: panelShown ? '층 선택 패널 닫기' : '층 선택 패널 열기', fn: () => { panelReq = !panelReq; } };
   else if (nearEl && !riding && elTarget === 0) currentAction = { label: '엘리베이터 호출하기', fn: () => { elTarget = 1; playDing(); } };
   else if (nearEl && !riding && elTarget === 1 && !inCabin) currentAction = { label: '엘리베이터 문 닫기', fn: () => { elTarget = 0; } };
@@ -4667,7 +4518,6 @@ function update(dt, t) {
   };
 
   if (document.getElementById('start')) {
-    // Cinematic slow architectural orbit hero view while Start card is displayed
     const ang = Math.sin(t * 0.22) * 0.36;
     want = new THREE.Vector3(Math.sin(ang) * 21, 7.2, 19.5);
     look = new THREE.Vector3(0, 7.5, -2.5);
@@ -4758,7 +4608,6 @@ addEventListener('resize', () => {
   renderer.setSize(innerWidth, innerHeight);
 });
 
-// Expose debug handle for automated verification
 window.__aflow = { jumpToFloor, openViewer, closeViewer, openFast, closeFast, EXHIBIT_MAP, player, get floor() { return playerFloor; } };
 
 window.__aflowReady = true;
