@@ -2228,8 +2228,9 @@ scene.fog = new THREE.Fog(0xCBE8FA, 44, 96);
 
 const camera = new THREE.PerspectiveCamera(55, innerWidth / innerHeight, 0.12, 220);
 
-// Bright, sunny, cheerful daylight (ZERO dimness!)
-scene.add(new THREE.HemisphereLight(0xFFFFFF, 0xF5E8D5, 1.85));
+// Bright, sunny, cheerful daylight (ZERO dimness!) + smooth Sunset/Night transition
+const hemiLight = new THREE.HemisphereLight(0xFFFFFF, 0xF5E8D5, 1.85);
+scene.add(hemiLight);
 const sun = new THREE.DirectionalLight(0xFFF9EE, 1.85);
 sun.castShadow = true;
 sun.shadow.mapSize.set(2048, 2048);
@@ -2584,11 +2585,20 @@ function makeCityCar({ col = 0x60A5FA, roofCol = 0xFFFFFF, isVan = false, x = 0,
     add(rbox(1.72, 0.66, 1.44, 0.24), roofM, [-0.12, 1.32, 0], { parent: body });
     add(rbox(1.52, 0.46, 1.48, 0.12), glassCarM, [-0.1, 1.3, 0], { parent: body, cast: false });
   }
-  // Headlights (+x) & Taillights (-x)
+  // Headlights (+x) & Taillights (-x) + Night Headlight Beams
   const fx = isVan ? 1.81 : 1.58, bx = -fx;
+  const beams = [];
   [-0.5, 0.5].forEach(sz => {
     add(rbox(0.08, 0.2, 0.28, 0.04), glow(0xFFF6C2), [fx, 0.72, sz], { parent: body, cast: false });
     add(rbox(0.08, 0.18, 0.28, 0.04), glow(0xFF6B6B), [bx, 0.74, sz], { parent: body, cast: false });
+    const bm = new THREE.Mesh(
+      new THREE.ConeGeometry(0.55, 2.6, 12, 1, true),
+      new THREE.MeshBasicMaterial({ color: 0xFFF3B0, transparent: true, opacity: 0, side: THREE.DoubleSide, depthWrite: false })
+    );
+    bm.rotation.z = Math.PI / 2;
+    bm.position.set(fx + 1.32, 0.62, sz);
+    body.add(bm);
+    beams.push(bm);
   });
   // Bumpers
   add(rbox(0.14, 0.22, 1.56, 0.06), toon(0xE2E8F0), [fx - 0.02, 0.46, 0], { parent: body, cast: false });
@@ -2605,7 +2615,7 @@ function makeCityCar({ col = 0x60A5FA, roofCol = 0xFFFFFF, isVan = false, x = 0,
     wheels.push(wg);
   });
 
-  return { g, body, wheels, dir, baseSpeed: speed, curSpeed: speed, z };
+  return { g, body, wheels, beams, dir, baseSpeed: speed, curSpeed: speed, z };
 }
 
 const streetCars = [
@@ -3091,6 +3101,9 @@ scene.add(conciergeBubble);
 clickTargets.push({ mesh: bear.body, floor: 0, onClick: () => openDialog(NPC_CONCIERGE) });
 
 // 3D Sculpted Growth Monument on Warm Oak Plinth (25억 → 50억 → 160억 → 2026 목표 500억)
+// Easter Egg #2: Clicking or pressing E near the 500억 bar triggers Golden Surge + Confetti!
+const SPOT_500B = { x: -3.25, z: -9.4 };
+const bar500State = { active: false, t: 0, mesh: null, labelMesh: null, labelTex: null, baseH: 2.25, baseY: 0.3 };
 {
   const bx = -4.5, bz = -9.4;
   add(rbox(3.8, 0.26, 1.45, 0.1), toon(PAL.oakLight), [bx, 0.13, bz]);
@@ -3099,20 +3112,98 @@ clickTargets.push({ mesh: bear.body, floor: 0, onClick: () => openDialog(NPC_CON
     { x: -1.25, h: 0.55, col: 0xCBD5E1, yr: '2023', val: '25억' },
     { x: -0.42, h: 0.95, col: 0x93C5FD, yr: '2024', val: '50억' },
     { x: 0.42,  h: 1.72, col: PAL.blue, yr: '2025', val: '160억' },
-    { x: 1.25,  h: 2.25, col: PAL.cyan, yr: '2026목표', val: '500억' },
+    { x: 1.25,  h: 2.25, col: PAL.cyan, yr: '2026목표', val: '500억', is500: true },
   ];
   bars.forEach(b => {
-    add(rbox(0.46, b.h, 0.46, 0.08), toon(b.col), [bx + b.x, 0.3 + b.h / 2, bz]);
+    const barMesh = add(rbox(0.46, b.h, 0.46, 0.08), toon(b.col), [bx + b.x, 0.3 + b.h / 2, bz]);
     const lb = textTexture((g, W, H) => {
-      g.fillStyle = '#FFFFFF'; roundRect(g, 4, 4, W - 8, H - 8, 22); g.fill();
-      g.strokeStyle = '#DBEAFE'; g.lineWidth = 4; roundRect(g, 6, 6, W - 12, H - 12, 20); g.stroke();
-      g.fillStyle = b.col === PAL.blue ? '#1644A0' : (b.col === PAL.cyan ? '#0284C7' : '#334155');
-      g.textAlign = 'center'; g.font = `900 44px ${FONT}`; g.fillText(b.val, W / 2, 58);
-      g.fillStyle = '#64748B'; g.font = `700 24px ${FONT}`; g.fillText(b.yr, W / 2, 98);
-    }, 220, 120);
-    add(new THREE.PlaneGeometry(0.76, 0.42), new THREE.MeshBasicMaterial({ map: lb }), [bx + b.x, 0.62 + b.h, bz + 0.05], { cast: false });
+      const gold = b.is500 && bar500State.active;
+      g.fillStyle = gold ? '#FEF3C7' : '#FFFFFF'; roundRect(g, 4, 4, W - 8, H - 8, 22); g.fill();
+      g.strokeStyle = gold ? '#F59E0B' : '#DBEAFE'; g.lineWidth = gold ? 7 : 4; roundRect(g, 6, 6, W - 12, H - 12, 20); g.stroke();
+      g.fillStyle = gold ? '#B45309' : (b.col === PAL.blue ? '#1644A0' : (b.col === PAL.cyan ? '#0284C7' : '#334155'));
+      g.textAlign = 'center'; g.font = `900 ${gold ? 36 : 44}px ${FONT}`; g.fillText(gold ? '🎉 500억!' : b.val, W / 2, 58);
+      g.fillStyle = gold ? '#92400E' : '#64748B'; g.font = `800 23px ${FONT}`; g.fillText(gold ? '2026 돌파!' : b.yr, W / 2, 98);
+    }, 240, 124);
+    const labelMesh = add(new THREE.PlaneGeometry(0.82, 0.44), new THREE.MeshBasicMaterial({ map: lb }), [bx + b.x, 0.62 + b.h, bz + 0.05], { cast: false });
+    if (b.is500) {
+      bar500State.mesh = barMesh;
+      bar500State.labelMesh = labelMesh;
+      bar500State.labelTex = lb;
+      clickTargets.push({ mesh: barMesh, floor: 0, onClick: () => trigger500B() });
+      clickTargets.push({ mesh: labelMesh, floor: 0, onClick: () => trigger500B() });
+    }
   });
   solid(bx, bz, 3.9, 1.55);
+}
+
+// 1F Golden Confetti Particle System for 500억 Easter Egg
+const conf = { geo: null, N: 320, live: [] };
+{
+  const pos = new Float32Array(conf.N * 3), col = new Float32Array(conf.N * 3);
+  const geo = new THREE.BufferGeometry();
+  geo.setAttribute('position', new THREE.BufferAttribute(pos, 3));
+  geo.setAttribute('color', new THREE.BufferAttribute(col, 3));
+  const sq = textTexture((g, W, H) => {
+    g.fillStyle = '#FFFFFF'; roundRect(g, 8, 16, W - 16, H - 32, 8); g.fill();
+  }, 64, 64);
+  const pts = new THREE.Points(geo, new THREE.PointsMaterial({ size: 0.24, map: sq, vertexColors: true, transparent: true, depthWrite: false }));
+  pts.frustumCulled = false;
+  scene.add(pts);
+  conf.geo = geo;
+  for (let i = 0; i < conf.N; i++) { pos[i * 3 + 1] = -999; conf.live.push({ v: new THREE.Vector3(), life: 0 }); }
+}
+const CONF_COLS = [0xF5C24C, 0xFDE68A, 0x1644A0, 0x38BDF8, 0x8ED8C3, 0xFFFFFF];
+function playFanfare() {
+  [523.25, 659.25, 783.99, 1046.5].forEach((f, i) => setTimeout(() => playChime(f, 0.28, 0.055), i * 85));
+}
+function trigger500B() {
+  initAudio();
+  playFanfare();
+  bar500State.active = true;
+  bar500State.t = 0.001;
+  if (bar500State.mesh) bar500State.mesh.material.color.setHex(PAL.gold);
+  if (bar500State.labelTex) bar500State.labelTex.redraw();
+  NPC_CONCIERGE.waveT = 2.8;
+  const pos = conf.geo.attributes.position.array, col = conf.geo.attributes.color.array;
+  for (let i = 0; i < conf.N; i++) {
+    const a = Math.random() * Math.PI * 2, spd = 1.2 + Math.random() * 2.8;
+    conf.live[i].v.set(Math.cos(a) * spd, 2.2 + Math.random() * 2.6, Math.sin(a) * spd);
+    conf.live[i].life = 2.4 + Math.random() * 1.4;
+    pos[i * 3] = SPOT_500B.x + (Math.random() - 0.5) * 0.6;
+    pos[i * 3 + 1] = 3.1 + Math.random() * 0.4;
+    pos[i * 3 + 2] = SPOT_500B.z + (Math.random() - 0.5) * 0.6;
+    const c = new THREE.Color(CONF_COLS[(Math.random() * CONF_COLS.length) | 0]);
+    col[i * 3] = c.r; col[i * 3 + 1] = c.g; col[i * 3 + 2] = c.b;
+  }
+  conf.geo.attributes.position.needsUpdate = true;
+  conf.geo.attributes.color.needsUpdate = true;
+  toast('🎉 2026년 거래액 500억 돌파! 에이플로우가 귀사와 함께 만들어갑니다!', 3600);
+}
+function update500B(dt) {
+  if (bar500State.active && bar500State.mesh) {
+    bar500State.t += dt;
+    const p = Math.min(1, bar500State.t / 0.65);
+    // Elastic surge upward to 1.32x height
+    const elastic = p < 1 ? 1 + 0.32 * (1 - Math.pow(1 - p, 3)) + Math.sin(p * Math.PI * 2.5) * 0.08 * (1 - p) : 1.32;
+    bar500State.mesh.scale.y = elastic;
+    bar500State.mesh.position.y = bar500State.baseY + (bar500State.baseH * elastic) / 2;
+    if (bar500State.labelMesh) {
+      bar500State.labelMesh.position.y = 0.62 + bar500State.baseH * elastic + Math.sin(bar500State.t * 5) * 0.04;
+    }
+  }
+  const pos = conf.geo.attributes.position.array;
+  let any = false;
+  for (let i = 0; i < conf.N; i++) {
+    const L = conf.live[i]; if (L.life <= 0) continue;
+    any = true; L.life -= dt;
+    L.v.y -= 3.2 * dt;
+    L.v.x *= 0.985; L.v.z *= 0.985;
+    pos[i * 3] += L.v.x * dt;
+    pos[i * 3 + 1] += L.v.y * dt;
+    pos[i * 3 + 2] += L.v.z * dt;
+    if (pos[i * 3 + 1] < 0.05 || L.life <= 0) { L.life = 0; pos[i * 3 + 1] = -999; }
+  }
+  if (any) conf.geo.attributes.position.needsUpdate = true;
 }
 
 // Startup Lounge Sofa + Pastel Throw Pillows + Coffee Table (Left front, interactive sit!)
@@ -3796,6 +3887,131 @@ add(new THREE.PlaneGeometry(14.4, 12.8), toon(0xFFFFFF, { map: deckTex }), [0, Y
   addPlant(5.8, YR, -11.0, { potCol: PAL.pot, s: 1.1 });
 }
 
+// Easter Egg #1: Rooftop String-Light Switch Box (Day → Seongsu Sunset → Starry Night!)
+const LIGHT_SWITCH_SPOT = { x: 6.45, z: -1.1 };
+let switchBtnMat = null;
+{
+  const swX = 6.56, swZ = -0.92;
+  const swBox = add(rbox(0.28, 0.42, 0.14, 0.04), toon(0xFFFFFF), [swX, YR + 1.32, swZ]);
+  swBox.rotation.y = -Math.PI * 0.75;
+  switchBtnMat = new THREE.MeshBasicMaterial({ color: 0xFDE047 });
+  const swBtn = add(new THREE.CylinderGeometry(0.065, 0.065, 0.05, 18), switchBtnMat, [0, 0.04, 0.075], { parent: swBox, cast: false });
+  swBtn.rotation.x = Math.PI / 2;
+  const swPlate = textTexture((g, W, H) => {
+    g.fillStyle = '#1644A0'; roundRect(g, 0, 0, W, H, 18); g.fill();
+    g.fillStyle = '#FFFFFF'; g.textAlign = 'center'; g.textBaseline = 'middle';
+    g.font = `800 32px ${FONT}`; g.fillText('SKY LIGHT', W / 2, H / 2);
+  }, 220, 70);
+  add(new THREE.PlaneGeometry(0.22, 0.07), new THREE.MeshBasicMaterial({ map: swPlate }), [0, -0.1, 0.074], { parent: swBox, cast: false });
+  clickTargets.push({ mesh: swBox, floor: 4, onClick: () => cycleTimeOfDay() });
+  clickTargets.push({ mesh: swBtn, floor: 4, onClick: () => cycleTimeOfDay() });
+}
+
+// Sky Atmosphere System: Stars, Setting Sun & Glowing Moon (Shared across scene)
+const TIME_MODES = [
+  {
+    name: '낮',
+    nextLabel: '🌇 조명 스위치: 성수동 노을 켜기',
+    toast: '☀️ 상쾌한 성수동 낮 모드로 돌아왔습니다!',
+    sky: new THREE.Color(0xCBE8FA),
+    hemiSky: new THREE.Color(0xFFFFFF),
+    hemiGnd: new THREE.Color(0xF5E8D5),
+    hemiInt: 1.85,
+    sunCol: new THREE.Color(0xFFF9EE),
+    sunInt: 1.85,
+    winCol: new THREE.Color(0xD2EEFF),
+    starOp: 0,
+    beamOp: 0,
+    switchCol: 0xFDE047
+  },
+  {
+    name: '노을',
+    nextLabel: '🌌 조명 스위치: 성수동 야경 켜기',
+    toast: '🌇 감성적인 성수동 노을 모드로 전환되었습니다!',
+    sky: new THREE.Color(0xF6AE86),
+    hemiSky: new THREE.Color(0xFFD6B8),
+    hemiGnd: new THREE.Color(0xD18A73),
+    hemiInt: 1.48,
+    sunCol: new THREE.Color(0xFF9654),
+    sunInt: 2.05,
+    winCol: new THREE.Color(0xFFE0A8),
+    starOp: 0.2,
+    beamOp: 0.14,
+    switchCol: 0xFB923C
+  },
+  {
+    name: '야경',
+    nextLabel: '☀️ 조명 스위치: 낮으로 돌아가기',
+    toast: '🌌 반짝이는 성수동 야경 모드! 옥상과 거리를 둘러보세요 ✨',
+    sky: new THREE.Color(0x13203E),
+    hemiSky: new THREE.Color(0x5E7CC2),
+    hemiGnd: new THREE.Color(0x283759),
+    hemiInt: 1.05,
+    sunCol: new THREE.Color(0x9BC2FF),
+    sunInt: 0.95,
+    winCol: new THREE.Color(0xFFE699),
+    starOp: 0.95,
+    beamOp: 0.34,
+    switchCol: 0x38BDF8
+  }
+];
+let timeModeIdx = 0;
+
+// Starfield & Moon / Sunset Sun Dome
+const skyExtras = new THREE.Group();
+scene.add(skyExtras);
+const starMat = new THREE.PointsMaterial({ size: 0.75, color: 0xFFFFFF, transparent: true, opacity: 0, depthWrite: false });
+{
+  const SN = 260, sp = new Float32Array(SN * 3);
+  for (let i = 0; i < SN; i++) {
+    const th = Math.random() * Math.PI * 2, ph = Math.random() * Math.PI * 0.44 + 0.08, rad = 82 + Math.random() * 14;
+    sp[i * 3] = Math.cos(th) * Math.cos(ph) * rad;
+    sp[i * 3 + 1] = Math.sin(ph) * rad + 12;
+    sp[i * 3 + 2] = Math.sin(th) * Math.cos(ph) * rad;
+  }
+  const sg = new THREE.BufferGeometry();
+  sg.setAttribute('position', new THREE.BufferAttribute(sp, 3));
+  skyExtras.add(new THREE.Points(sg, starMat));
+}
+const moonMat = new THREE.MeshBasicMaterial({ color: 0xFFF9D6, transparent: true, opacity: 0 });
+const moonOrb = new THREE.Mesh(new THREE.SphereGeometry(2.6, 24, 18), moonMat);
+moonOrb.position.set(-28, 46, -54);
+skyExtras.add(moonOrb);
+
+const sunsetSunMat = new THREE.MeshBasicMaterial({ color: 0xFFD17A, transparent: true, opacity: 0 });
+const sunsetSunOrb = new THREE.Mesh(new THREE.SphereGeometry(4.2, 24, 18), sunsetSunMat);
+sunsetSunOrb.position.set(24, 24, -64);
+skyExtras.add(sunsetSunOrb);
+
+function cycleTimeOfDay() {
+  initAudio();
+  timeModeIdx = (timeModeIdx + 1) % TIME_MODES.length;
+  const m = TIME_MODES[timeModeIdx];
+  playChime(timeModeIdx === 2 ? 493.88 : (timeModeIdx === 1 ? 587.33 : 783.99), 0.25, 0.05);
+  if (switchBtnMat) switchBtnMat.color.setHex(m.switchCol);
+  toast(m.toast, 3000);
+}
+
+function updateSkyAtmosphere(dt, t) {
+  const m = TIME_MODES[timeModeIdx];
+  const k = Math.min(1, dt * 2.4);
+  scene.background.lerp(m.sky, k);
+  scene.fog.color.lerp(m.sky, k);
+  hemiLight.color.lerp(m.hemiSky, k);
+  hemiLight.groundColor.lerp(m.hemiGnd, k);
+  hemiLight.intensity += (m.hemiInt - hemiLight.intensity) * k;
+  sun.color.lerp(m.sunCol, k);
+  sun.intensity += (m.sunInt - sun.intensity) * k;
+  winGlassMat.color.lerp(m.winCol, k);
+  starMat.opacity += (m.starOp - starMat.opacity) * k;
+  moonMat.opacity += ((timeModeIdx === 2 ? 0.96 : 0) - moonMat.opacity) * k;
+  sunsetSunMat.opacity += ((timeModeIdx === 1 ? 0.92 : 0) - sunsetSunMat.opacity) * k;
+  skyExtras.rotation.y = t * 0.008;
+  for (const c of streetCars) {
+    if (c.beams) c.beams.forEach(bm => { bm.material.opacity += (m.beamOp - bm.material.opacity) * k; });
+  }
+}
+
 // Cozy Café Parasol Table & Chairs (Interactive Sit!)
 const ROOF_SEATS = [];
 {
@@ -4334,9 +4550,9 @@ cv.tabIndex = 0; cv.style.outline = 'none';
 const keys = {};
 const KEYMAP = {
   KeyW: 'f', ArrowUp: 'f', KeyS: 'b', ArrowDown: 'b', KeyA: 'l', ArrowLeft: 'l', KeyD: 'r', ArrowRight: 'r',
-  KeyE: 'e', KeyV: 'v', ShiftLeft: 'run', ShiftRight: 'run',
-  w: 'f', s: 'b', a: 'l', d: 'r', e: 'e', v: 'v',
-  'ㅈ': 'f', 'ㄴ': 'b', 'ㅁ': 'l', 'ㅇ': 'r', 'ㄷ': 'e', 'ㅍ': 'v'
+  KeyE: 'e', KeyV: 'v', KeyT: 't', ShiftLeft: 'run', ShiftRight: 'run',
+  w: 'f', s: 'b', a: 'l', d: 'r', e: 'e', v: 'v', t: 't',
+  'ㅈ': 'f', 'ㄴ': 'b', 'ㅁ': 'l', 'ㅇ': 'r', 'ㄷ': 'e', 'ㅍ': 'v', 'ㅅ': 't'
 };
 const keyOf = e => KEYMAP[e.code] || KEYMAP[(e.key || '').toLowerCase()];
 
@@ -4407,6 +4623,7 @@ document.addEventListener('keydown', e => {
   e.preventDefault();
   if (k === 'e') { if (!e.repeat) { if (dlgOpen) dlgAdvance(); else act(); } return; }
   if (k === 'v') { if (!e.repeat) toggleView(); return; }
+  if (k === 't') { if (!e.repeat) cycleTimeOfDay(); return; }
   keys[k] = true;
 }, true);
 
@@ -4604,6 +4821,8 @@ function update(dt, t) {
 
   updateRoof(dt);
   updateStreetLife(dt, t);
+  update500B(dt);
+  updateSkyAtmosphere(dt, t);
 
   // Automatic Glass Entrance Doors
   const p = player.position;
@@ -4660,10 +4879,12 @@ function update(dt, t) {
   wasInCabin = inCabin;
 
   const nearConcierge = onLobby && Math.hypot(p.x - CONCIERGE_SPOT.x, p.z - CONCIERGE_SPOT.z) < 2.1;
+  const near500B = onLobby && Math.hypot(p.x - SPOT_500B.x, p.z - SPOT_500B.z) < 2.25;
   const nearAiBot = playerFloor === 3 && Math.hypot(p.x - AIBOT_SPOT.x, p.z - AIBOT_SPOT.z) < 2.1;
   const nearSofa = onLobby && Math.hypot(p.x - SOFA_SEAT.spot.x, p.z - SOFA_SEAT.spot.z) < 1.6;
   const nearCam = playerFloor === 2 && Math.hypot(p.x - CAM_SPOT.x, p.z - CAM_SPOT.z) < 1.65;
   const nearScope = playerFloor === 4 && Math.hypot(p.x - SCOPE_SPOT.x, p.z - SCOPE_SPOT.z) < 1.5;
+  const nearLightSwitch = playerFloor === 4 && Math.hypot(p.x - LIGHT_SWITCH_SPOT.x, p.z - LIGHT_SWITCH_SPOT.z) < 2.2;
   let nearRoofSeat = null;
   if (playerFloor === 4 && !sitting) {
     let bd = 1.1;
@@ -4674,7 +4895,9 @@ function update(dt, t) {
   if (dlgOpen || viewerOpen || paused) currentAction = null;
   else if (recMode) currentAction = { label: lookKind === 'scope' ? '망원경에서 나오기' : '라이브 카메라에서 나오기', fn: exitRec };
   else if (nearCam) currentAction = { label: '라이브 스튜디오 카메라 보기', fn: enterRec };
+  else if (nearLightSwitch) currentAction = { label: TIME_MODES[timeModeIdx].nextLabel, fn: cycleTimeOfDay };
   else if (nearScope) currentAction = { label: '옥상 망원경 보기', fn: enterScope };
+  else if (near500B) currentAction = { label: '✨ 2026년 500억 목표 터치하기!', fn: trigger500B };
   else if (ex) currentAction = { label: `${ex.title} 자세히 보기`, fn: () => openViewer(ex) };
   else if (sitting) currentAction = { label: '일어나기', fn: standUp };
   else if (nearConcierge) currentAction = { label: '안내 매니저 FLOW에게 말 걸기', fn: () => openDialog(NPC_CONCIERGE) };
